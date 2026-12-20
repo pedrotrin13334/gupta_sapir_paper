@@ -11,6 +11,9 @@ Family checks are allowed only when they do one of:
 
 Every family result must be abstracted into the criterion registry below; if no new criterion/gate test results, do not keep generating variants of that family.
 
+## 1b. Cross-route interconnection
+Before selecting a tick target, consult `docs/cross_route_transfer_matrix.md`: every proved criterion/lemma is mapped to other routes/gates it can rule out or inform. New results must be added to the matrix with a cross-route implication (or marked route-local). This prevents siloed family work and lets criteria such as `K_d`/matched-cost lifting, root-swap coboundary, weighted-cycle obstruction, and quotient obstructions be reused across all routes.
+
 ## 2. Universal decision/sieve tree (apply in order)
 
 Given a finite-state automaton group G:

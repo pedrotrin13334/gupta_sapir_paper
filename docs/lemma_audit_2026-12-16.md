@@ -976,7 +976,7 @@ hypotheses).
 
 
 ## Audit addendum 2026-12-17: Route D5
-- **Growth correction:** verified Grigorchuk infinite group is intermediate growth in `results/atlas/grigorchuk_infinite_growth.md`; withdraw earlier exponential label for Grigorchuk (and FG). No impact on T (implication for exponential word growth), and GS3/Basilica/Hanoi exponential labels retained.
+- **Growth correction:** verified Grigorchuk infinite group is intermediate growth in `results/atlas/grigorchuk_infinite_growth.md`; withdraw earlier exponential label for Grigorchuk (and FG). No impact on T (implication for exponential word growth), and Basilica/Hanoi labels retained. **2026-12-20 correction:** the retained GS3 exponential label is also withdrawn; Bartholdi arXiv:math/0201293 v3 was withdrawn in 2017 and explicitly leaves GS3 growth (intermediate vs exponential) open; D35-8 conflict resolved in favour of OPEN.
 - **D5-1 (PROVED):** uses uniform-in-level type-poor definition (D report). First-appearance `s_l≤tau_n(l)≤e^{εl}`; converse `tau_n(R)≤Σ_{l≤R}s_l≤R e^{εR}≤e^{2εR}`. Valid.
 - **D5-3 scope:** proves depth-1 localization+multiset wall cannot yield exponential types from type-poorness; not a proof that no other D-C argument exists. D-C open.
 - **D5-4/D5-5 (PROVED):** arguments valid; binary Goursat restatement, d≥3 abstract subdirect example checked.
@@ -1698,5 +1698,47 @@ hypotheses).
 - D51-1 only proves clean template cannot persist, correctly caveated; D51-2 tail disjointness follows from D50-1; D51-3 finite counts labeled diagnostic without conjuncy invariant. No errors; d>1 open.
 
 
+## Audit addendum 2026-12-20: Route D52
+- D52-1 literature-based: Petschick-Rajeev Lemma 7.3(i) + Francoeur Thm4.10; terminology transfer weak regular branch flagged; conclusion no quotient to exp-growth group valid under literature hypotheses. D52-2 finite screens labeled. No proof error; class growth open.
+
+
+## Independent core audit 2026-12-20
+- Report `docs/agent_audit_core_2026-12-20.md`. No invalidating errors in core chains A31/A37,A36,C22/C31/C35/C38,B41/B42/B43/RB113,D32/D37/D38,D42-D48,D52. Independent checks passed; only citation/wording caveats logged in proof_ledger §10 (B/B' literature label, C38 C description, D43/D44 tuple display, D47 direction, D52 G non-VN sentence).
+
+
 ## Final dump/audit pass (2026-12-20)
 - Independent re-checks during dump: D42 K6 base (70 balanced length8 words → 8 values; K6(ab)=K6(ba)); D43 base multisets for p=2,3,5,7; D44 base multisets m=2..4,s=2..4; D48 virtual abelianity identities depth2,3 both d=A/B; D49/D50 T and segment criterion logic; D47 isomorphism algebra; D37 Lemma C/Φ drop. No new errors found. D50/D51 finite screens not independently rerun (agent computational); caveats recorded in gupta-sapir/AUDIT_REPORT.md.
+
+
+## Audit addendum 2026-12-20: Route D53
+- **D53-1 checked:** cycle-product conjugation telescoping formula verified; start-point conjugacy valid; D41 `ab~ba` equality checked under sections `(1,ba)`/`(a,b)` and product `ba`. No abelianized-leaf invariance claimed.
+- **D53-2 checked:** recurrence fixed point and trichotomy valid under stated threshold; wording caveat: `δ>q` excludes unbounded/iterable families, not bounded/trivial protocols. Fink specialization `δ=d,q=dM` correct.
+- **D53-3 checked:** GS3 rank-3 code vectors/three constraints and diagonal `(t,t,t)` membership verified; Hanoi eight Schreier parity vectors have rank4, five constraints have rank5, all vectors and diagonal satisfy constraints; preimage conclusion follows from regular-branch inclusions `(G')³≤L`, `(H')³≤L` (literature hypotheses).
+- **D53-4 checked:** reported positive parents independently verified by free-product section transducer: `taTAtAtAtATatA` gives `(t,t,t)` under C3*C3 reduction, `ababcbcacbcb` gives `(ab,ab,ab)`. Hanoi length identity and cancellation-free diagonal obstruction valid; finite-quotient exclusion scripts audited structurally. Minor display caveat: GS3 syllable count should be `R=m+n=2m+ε, |ε|≤1` (m=n allowed); capacity proof uses only `m≤(R+1)/2`. No invalidating error; U2 class growth/distortion remain OPEN.
+- **Literature correction:** Bartholdi arXiv:math/0201293 v3 (2017) withdrawn ⇒ GS3 word growth OPEN; earlier D5 GS3-exponential label withdrawn. Fink Thm4.3/Bondarenko branch lower bounds recorded; no exponential-class theorem for branch groups found.
+
+
+## Audit addendum 2026-12-20: Route D54
+- **D54-1 checked:** finite subgroups of `Aut(T_2)` are 2-groups; finite-normal `N` gives nonzero `Ω_1(Z(N))`, action factors through 2-group quotient `G/St(n)`, fixed nonzero vector gives central involution; all-vertex section-surjectivity induction valid; central section `a=z|_v` gives central root swap `(u,u^{-1})σ`; centrality equations force `S` graph `(x,uxu^{-1})`; `G≅S×C2≅G×C2` contradicts f.g. abelianization. No gap found. D54-1A finite-rigid `K_i=G ⇒ R_i=1` follows via Goursat; valid.
+- **D54-2 checked:** van Limbeek Theorem1.1/Corollary1.15 fetched from arXiv:1710.02179 and match hypotheses (normal finite-index isomorphic chain; intersection finite ⇒ virtually abelian). Normality of iterates indeed not automatic; sharp obstruction correctly stated. Scale-invariance from D38 Prop3.13 applies under binary finite-state + `K_i=G` + trivial rigid.
+- **D54-4 checked:** continuity criterion proof follows compactness and tree filtration; Bellaterra `β` factor swap checked from Schreier sections. Finite `m=4..7` checks not independently rerun; computational only; D54-B all-n open.
+- **Caveat logged:** D54-3(5) "index-2 self-embedding" wording for proper `K_i` should be "index-2 subgroup `S≅K_i`"; no self-embedding of `G` unless `K_i≅G`. M1/M2/L1 otherwise remain OPEN; D-A′ general OPEN.
+
+
+## Audit addendum 2026-12-20: Route D55
+- **D55-1 checked:** Schreier/root-stabilizer structure consistent with proved A29/A36 finite orders; non-containment `G'×G'⊄L` at level4 logically rules out infinite inclusion and any full abelianization preimage; `H×H≤L` valid from projections/subdirectness. Finite indices and m=5 Goursat deductions labeled computational.
+- **D55-2 checked:** level4 size comparison `64<256` validly refutes regular-branch inclusion `K×K≤ψ(K)` for `K=<<V>>`; A36 identity does not supply it.
+- **D55-3 checked:** independently recomputed symbolic sections: `q0=(q1,1)σ`, `q1=(q2,1)σ`, `q2=(1,q3)σ`, `q3=(1,q0)σ`, and `q1q2²q1`/`q2q1²q2` both have root id and sections `(bC,aCbA)`. Reverse peel argument for unordered equal-length block pairs is valid. Iterability not claimed.
+- **D55-5:** classification match from arXiv:0803.3555 checked by agent against tables; quotient sequences match; no growth verdict. Finite K/cycle-type counts diagnostic only. No invalidating error; U3 remains OPEN.
+
+
+## Audit addendum 2026-12-20: Route D56
+- **D56-1/2 checked:** root-fixing multiset invariant and section-image conjugator obstruction valid; D41 cycle-product rule respected; K-multiset distinctness safe.
+- **D56-3/4/5/6 checked:** Hanoi group-metric parity argument valid (`H_ab=C2^3`, each generator odd total parity), giving `|w|=Σ|s_i|+2c`; GS3 syllable bound valid; linear code algebra verified. `bababa` sections `(ab,ba,ba)` rechecked; `ab~ba` by conjugation with `b`.
+- **D56-7 checked:** counting `|T_L|≤N_{3L}≤Cλ^{3L}` and cyclic class supply `Θ(2^L/L)` gives `O((λ³/8)^L L³)`. Spectral claim λ<1.70 rests on agent integer Perron certificate (not rerun); explicitly free-product/c=0 model, not group-metric obstruction. K-collapse/H2 conjugacy computational. No invalidating error; U2 class growth OPEN.
+
+
+## Audit addendum 2026-12-20: Route D57
+- **D57-1 checked:** root degree correction to 2 for Bas_2(O_2²) matches D49 recursions; Schreier abelianized image calculation gives exactly `e_{0,j}` single-coordinate plus diagonal `e_{1,j}` lattice, saturated rank d(m+1). Full-preimage upgrade valid under weak regular branch over G'. D57-1a branch obstruction proof valid.
+- **D57-2 checked:** finite-index class transfer via core/N-class splitting valid; quotient reduction `N↪Q_0^r` via finite intersection of conjugates of kernel valid; one-sided τ_k reservoir gives `C^m≤ψ(N∩St)`, not `ψ(C)`, correctly caveated.
+- **D57-3/4 checked:** K-invariant uses full cycle products (D41 compliant); counts/exponents labeled finite/computational; exact two-phase chain budget arithmetic `2.205<3.25` correct; one-rep zero-edge not claimed as obstruction. D51 raw 14-class family collapses to 5 K/G4 values; correction logged. No invalidating error; U1 OPEN.

@@ -1373,7 +1373,7 @@ Proved RB41 two-level M2 counting bound `(r_D-u_D)/F_shell≤b_D≤r_D` (M2≥(r
 
 ## Route D5 report (2026-12-17)
 See `docs/agent_routeD5_report.md`, `scripts/routeD5_audit.py`, `output/routeD5_audit.json`.
-Growth correction: Grigorchuk and FG have intermediate word growth (not exponential); exponential branch cases are GS3, Basilica, Hanoi3. Proved D5-1 (type-poor ⇔ subexponential new sphere types, H5 equivalent to type-richness), D5-4/D5-5 tame just-infinite and diagonal subdirect normal form, D5-7 a2t_0a03 section-closure loop equals G; D5-2/3/6/8 computational/conditional. D-C, D-A', D-intrans remain open.
+Growth correction: Grigorchuk and FG have intermediate word growth (not exponential); exponential branch cases are Basilica, Hanoi3. **GS3 corrected 2026-12-20:** its word growth is OPEN (Bartholdi arXiv:math/0201293 v3 withdrawn 2017), not confirmed exponential. Proved D5-1 (type-poor ⇔ subexponential new sphere types, H5 equivalent to type-richness), D5-4/D5-5 tame just-infinite and diagonal subdirect normal form, D5-7 a2t_0a03 section-closure loop equals G; D5-2/3/6/8 computational/conditional. D-C, D-A', D-intrans remain open.
 
 
 ## Route D6 report (2026-12-17)
@@ -2056,3 +2056,33 @@ PROVED four-letter segment criterion, zero-coordinate obstruction, general T wei
 ## Route D51 d>1 screens report (2026-12-20)
 See `docs/agent_routeD51_report.md`.
 PROVED clean zero-tail template one-step only and tail-support disjointness t(s)+t(t)≤m. COMPT clean family near-critical 1.679<1.6818 then collapses to 0 edges; max compatible families exponential. d>1 remains OPEN; no class-poor proof.
+
+
+## Route D52 Bas_2(O_2^2) report (2026-12-20)
+See `docs/agent_routeD52_report.md`.
+PROVED (lit-based) every proper quotient of G=Bas_2(O_2²) virtually nilpotent, so no quotient transfer to Basilica/exp-class group. COMPT finite subgroup/section screens and d(G')≥10. Class growth/subgroup routes remain OPEN.
+
+
+## Route D53 cycle-product/cost report (2026-12-20)
+See `docs/agent_routeD53_report.md`.
+PROVED D53-1 general finite-depth cycle-product conjugacy invariant for self-similar actions; D53-2 branching exponent δ vs length factor q lifting criterion (δ>q no unbounded family, δ=q exponential, δ<q subexponential; Fink regular branch δ=d,q=dM needs M=1); D53-3 GS3/Hanoi section images are full preimages of finite abelianization codes W3/W2 (indices 27/32); D53-4 Hanoi length identity/diagonal obstruction/minimal parent length12, GS3 capacity q≥3/minimal parent length14, exact-word q=3 cap |S|≤6. U2 class growth and section-lift distortion at q≈3 remain OPEN; GS3 word growth remains OPEN (literature correction).
+
+
+## Route D54 D-A′ report (2026-12-20)
+See `docs/agent_routeD54_report.md`.
+PROVED D54-1 no nontrivial finite normal subgroup under binary f.g. level-transitive self-similar K0=K1=G; D54-1A finite rigid + K_i=G forces R0=R1=1, closing M2 finite-nontrivial-rigid gap. D54-2 conditional virtual abelianity if θ^n(G) normal (van Limbeek; scale-invariance); remaining M2 obstruction non-normality. D54-3 M1 reductions (Bellaterra retained); D54-4 continuity criterion for profinite rigid L1 and Bellaterra finite β(St(m))⊆St(m-3) checks m=4..7 (all-n open). General D-A′ M1/M2/L1 remain OPEN.
+
+
+## Route D55 U3 binary a3 report (2026-12-20)
+See `docs/agent_routeD55_report.md`.
+PROVED exact root-stabilizer/section data; `L=ψ(St(1))` subdirect, not abelianization-code preimage (`G'×G'⊄L` level4), `H×H≤L`; A36 normal closure not regular branch; b supports exact 4-block one-step matched-cost q=2 pair lifting for all k with collision relation, cc lacks 4-cycle. Identification b=4421~2423, cc=1554~866 in arXiv:0803.3555. Iterability/class growth, finite index of H/L remain OPEN; U3 OPEN.
+
+
+## Route D56 U2 class-level q=3 report (2026-12-20)
+See `docs/agent_routeD56_report.md`.
+PROVED root-fixing class-level invariant and L-conjugator constraint; Hanoi group-metric identity `R=Σ|s_i|+2c` and GS3 syllable bound; code line constraints. Class rotations beat exact diagonal obstruction (`bababa` gives length6 diagonal lift for Hanoi class `ab`). Free-product cancellation-free entropy bound λ<1.70 ⇒ generic triple fraction O(0.60939^L L³)→0. K-collapse/finite H2 merge kills cyclic L=8 seed; iterable K-distinct q=3 family remains OPEN; U2 OPEN.
+
+
+## Route D57 U1 Bas_2(O_2^2) report (2026-12-20)
+See `docs/agent_routeD57_report.md`.
+PROVED UNDER LIT HYP exact section image for Bas_2(O_m^d) as abelianization code (rank d(m+1)); root degree of Bas_2(O_2²) is2 not4; no finite-index regular-branch-over-itself subgroup. PROVED finite-index class transfer and quotient embedding reduction; one-sided C^m≤ψ(N) reservoir. COMPT K_n counts 1122 at length8; D51 clean14→5 K classes; K-distinct length8 graph exponent1.724, exact two-phase 17→132→516 subcritical 2.205<3.25. No exp/class-poor proof; U1 OPEN.

@@ -928,3 +928,21 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 
 
 - **Route D51 d>1 screens report (2026-12-20):** clean template one-step/tail-disjointness; near-critical local family collapses; d>1 open.
+
+
+- **Route D52 report (2026-12-20):** Bas_2(O_2²) proper quotients virtually nilpotent; no quotient transfer; class/subgroup growth open.
+
+
+- **Route D53 cycle-product/cost report (2026-12-20):** general finite-depth cycle-product conjugacy invariant; δ–q lifting criterion (Fink regular branch needs M=1 for exponential); GS3/Hanoi section-validity codes W3/W2; Hanoi exact-word q=3 cap and diagonal cost certificates; U2 class growth/distortion open, GS3 word growth open.
+
+
+- **Route D54 D-A′ report (2026-12-20):** D54-1 finite-normal exclusion under K_i=G closes finite-nontrivial-rigid M2 gap; D54-2 normal-chain conditional virtual abelianity (van Limbeek); D54-3 M1 reductions; D54-4 L1 continuity criterion + Bellaterra finite checks. M1/residual M2/L1 remain open; D-A′ open.
+
+
+- **Route D55 U3 binary a3 report (2026-12-20):** exact section image `L`/Goursat obstructions, natural branching refuted, one-step matched-cost q=2 block lifting for b (iterability open), classification IDs 2423/866; U3 type/conjugacy growth open.
+
+
+- **Route D56 U2 class-level q=3 report (2026-12-20):** class-level invariant/conjugator constraint, metric identities, class diagonal witness `bababa`, K-collapse of cyclic L=8 seed, free-product entropy bound λ<1.70; no iterable q=3 family, U2 open.
+
+
+- **Route D57 U1 Bas_2(O_2^2) report (2026-12-20):** exact abelianization-code section image (root degree2 corrected), branch/finite-index reductions, K_n counts and D51 clean-family collapse, K-distinct two-phase chain subcritical; no exp/class-poor proof; U1 open.
