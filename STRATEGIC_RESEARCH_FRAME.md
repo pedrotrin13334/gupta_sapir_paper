@@ -59,7 +59,7 @@ Use them as **tests of general mechanisms**, with explicit deliverables:
 Because A-O4/S′-NF and D-C are refuted as stated, current viable general paths are:
 1. **Route C** — C-MH1′ (kernel-ball entropy saturation/H_lift) + C-MH2a (centralizer-coset access) or C-MH2b (tree-aligned product cube).
 2. **Route B** — direct stable-limit shell inequality (B-G1) + superlinear girth/constant-chain (B-G2) + kernel product-sum (B-G3/B-G4).
-3. **Route D replacement** — direct exponential class growth for type-poor infinite-rigid groups (K_d/matched lifting generalization) + general D-A′ (M1/M2/L1).
+3. **Route D replacement** — direct exponential class growth for type-poor infinite-rigid groups (K_d/matched lifting generalization) + **D-A′ is REFUTED by D63** (`B(2,Z)⋉Z²` binary finite-state level-transitive: trivial rigid, non-VF/non-VS); D64 proves all f.g. affine `A⋉Z^d` are polynomial or exponential-class via BCLM/BC, so the affine counterexample class is harmless. New finite-rigid gate **D-E** (OPEN): exits via non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or nonlinear residual; valid conditional D32/D54/D62 lemmas retained. Quotient transfer D64-2 is a universal sieve: a T counterexample must have all quotients class-subexponential.
 4. **Route A replacement** — restricted S′-NF (finite-index regular branch/finite abelianization) + general D′-NF (A-O3).
 
 Each loop tick should name which universal gate/criterion it advances. Literature research must target that gate; audit must ask whether the result generalizes or only resolves a family.

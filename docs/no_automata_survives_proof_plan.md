@@ -27,6 +27,45 @@ T from finite-window algebra one needs either the structural dichotomy
 S' (Route A), the radius-growth / typical-fiber theorem (Route B), or a
 scaled/uniform-in-R promotion and diagonal transfer (Route C).
 
+---
+
+## RENEWED PLAN FOR T (2026-12-20)
+
+**Status.** T remains OPEN; no counterexample to T is known. Two major route-level changes:
+- **D-A′ is REFUTED (D63)** even in binary finite-state level-transitive groups by `G=B(2,Z)⋉Z²` (19-state Nekrashevych–Sidki action; trivial vertex rigid stabilizers; non-VF; non-VS). It is NOT a T counterexample because it has exponential conjugacy growth.
+- **D64 repairs the affine/linear part:** every finitely generated affine `G=A⋉Z^d` with `A≤GL_d(Z)` is either virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth (BCLM/BC). Thus the D63 counterexample class and all Nekrashevych–Pete Corollary 1.2 f.g. examples are harmless for T.
+
+### Current universal sieve (apply before any new proof attempt)
+1. **Growth:** finite/polynomial/intermediate word growth ⇒ outside T.
+2. **Quotient transfer (D64-2):** if any f.g. quotient has exponential conjugacy growth, G does. In particular, any **non-VS linear representation/quotient** gives exponential classes by BCLM (Thm 1.1/1.2) with explicit rate `c(d)`; any virtually solvable non-VN quotient gives them by BC; any non-elementary virtually free quotient gives them by D3. A T-counterexample must have **all quotients class-subexponential**.
+3. **Type-rich:** exponential cycle-type variety ⇒ exponential classes (D6).
+4. **Disqualified families/sweeps:** VF exponential (D3), VS exponential (D4/BC), type-rich (D6), Basilica/p-Basilica/Bas_s(O_m^d d=1)/odd F_k/ternary (81,2187) closed; D58–D62 exact small-state strata reduced as recorded in the dashboard/log. Do not reopen without a new invariant.
+5. **Survivor partition (the renewed Route D):**
+   - **Finite rigid stabilizers:** use **Gate D-E** (replacement for refuted D-A′): exits are (i) non-VS linear representation/quotient (BCLM + D64-2), (ii) virtually solvable (BC/D4), (iii) virtually free non-elementary (D3), or (iv) **residual: genuinely non-linear, non-VF, non-VS, finite-rigid**. Prove residual empty or class-exponential; no certified finite-state example is known in (iv). Conditional tools: D62-1 `Q=S/(R0R1)` VF/VS reduction, D62-2 proper-`K_i` normal-chain obstructions, D54-1 finite-normal exclusion, M1 proper-`K_i` testbeds, L1 profinite lifting.
+   - **Infinite rigid stabilizers:** if type-rich, D6. If type-poor, need **revised D-C′**: direct exponential class growth via `K_n`/cycle-product matched-cost lifting (D42–D57), or construction of a genuine class-poor counterexample. Open probes U1 `Bas_s(O_m^d) d>1`, U2 GS3/Hanoi/a3_094 (GS3 word growth OPEN), U3 binary a3/residual ternary/minimal-2 open classes.
+   - **Non-level-transitive:** D-intrans separate; pro-2/Bellaterra constraints and congruence quotients.
+
+### Parallel route packages still open
+- **Route A (replacement for refuted S′-NF/A-O4):** A-O1/A-O2 shallow-window type supply, general A-O3 D′-NF, A-O5 restricted Burnside/rate, A-G5.
+- **Route B:** B-G1 stable-limit shell inequality, B-G2 superlinear girth/constant-chain, B-G3/B-G4 kernel product-sum and centralizer control.
+- **Route C:** C-MH1′ kernel-ball entropy saturation/H_lift plus C-MH2a centralizer-coset access or C-MH2b tree-aligned product cube.
+- **F8:** universal F8 refuted; F8-H8 conditional repair secondary and never sufficient alone for T.
+
+### Renewed priority order for loop ticks
+1. **Gate D-E residual (new finite-rigid frontier):** test whether finite-rigid finite-state non-VF/non-VS groups necessarily have a non-VS linear quotient / VS / VF, or construct a residual example; also push the concrete proper-`K_i` testbeds (five D58 bireversible 4-state codes `16307,24429,48018,53722,56140`, D62 ternary proper-`K_i` classes) and L1.
+2. **U2/U1/U3 infinite-rigid type-poor class growth:** iterable `K_n`/matched-cost q=3 families, critical-exponent lifting, distortion obstructions; settle growth/type when needed.
+3. **Route B/C closed gates:** alternate pushing B-G1–G4 and C-MH1′/MH2a/b, since either can close T without the finite-rigid/infinite-rigid split.
+4. **Route A gates** and **D-intrans**.
+5. **F8 repair** only as secondary.
+
+### Hard stop/correction discipline
+- Never cite D-A′ as a theorem; cite only its valid conditional lemmas and D63 counterexample.
+- Every new lemma audited and labelled; integrate only after audit; update transfer matrix with cross-route implication.
+- Check quotient transfer/linearity sieve before trying to prove class-poor behavior; any T candidate must survive it.
+- No commits unless asked; keep agents single-threaded/light and shared docs synchronized.
+
+---
+
 ## The proved ladder
 
 ### Level 0: definitions
@@ -946,3 +985,24 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 
 
 - **Route D57 U1 Bas_2(O_2^2) report (2026-12-20):** exact abelianization-code section image (root degree2 corrected), branch/finite-index reductions, K_n counts and D51 clean-family collapse, K-distinct two-phase chain subcritical; no exp/class-poor proof; U1 open.
+
+
+- **Route D58 4-state binary sweep report (2026-12-20):** exact word-identity/rigid-witness/abelianity criteria; 7,276 minimal-4 classes, 7,062 nontrivial Rist(1), 62 abelian, 29 bireversible (6 VF/VS,15 open), 131 non-bireversible open; no counterexample; ordered Stage1 reduced, D-A′ open.
+
+
+- **Route D59 4-state finite-rigid Stage2 report (2026-12-20):** D59-1 no-level-transitivity finite-normal exclusion; D59-2 order tests (proof corrected); exact K_i/finite-group certificates; 3,171 infinite-witness, 1,018 K_i=G, 160 finite groups; 2,713+142 open; no counterexample, D-A′ open.
+
+
+- **Route D60 ordered sweep Stage3 3-state ternary report (2026-12-20):** exact S3 word-identity/rigid-witness/abelianity/finite-group criteria; raw 4,251,528 → 59,963 minimal-3 classes; 44,630 proved nontrivial Rist(1), 611 abelian, 353 finite nonabelian, 14,369 open (128 bireversible; no binary Prop3.9 transfer); audit fixed local-filter capacity and bireversible convention; no counterexample, D-A′ open.
+
+
+- **Route D61 ordered sweep Stage4 2-state m-ary report (2026-12-20):** exact S_m/activity-dichotomy criteria; m=2/3/4 minimal-2 classes 9/141/2144; disjoint screen 0/6/0/3, 26/36/10/69, 241/219/116/1568 (rigid/abelian/finite/open); Birev 2/12/78 with 0/2/19 open; literature scope corrections; m=2 closed by classical six groups; no counterexample, D-A′ open.
+
+
+- **Route D62 D-A′ M1 report (2026-12-20):** finite-normal quotient Q=S/(R0R1) with VF/VS equivalence, D62-2 finite-index subdichotomies, D62-3 e_n|m; exact K_i diagnostics 126/69/12 and 207/177; authorship/scope corrections (Grigorchuk–Leemann–Nagnibeda, Francoeur–Leemann); no counterexample, M1/D-A′ open.
+
+
+- **Route D63 D-A′ REFUTED (2026-12-20):** `G=B(2,Z)⋉Z²` Nekrashevych–Sidki binary action (19-state, faithful, level-transitive, trivial rigid stabilizers) is non-VF and non-VS; D-A′ withdrawn. T NOT refuted: projection to linear part B gives exponential conjugacy growth. D62-1 valid; M2 normal-chain behavior: θ²(G) nonnormal, intersection infinite; correction to D54-2 finite intersection; Route D replacement criterion OPEN.
+
+
+- **Route D64 affine/linear repair (2026-12-20):** BCLM Thm1.1/1.2 + BC: every f.g. `A⋉Z^d` (`A≤GL_d(Z)`) is VN/polynomial or exponential-class; D64-2 quotient transfer; D64-4 VN iff A virtually unipotent. D63 counterexample class and all f.g. N–P Cor1.2 examples harmless for T. Replacement gate **D-E**: finite-rigid exponential groups exit by non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or genuinely nonlinear residual OPEN (no known finite-state example). Renewed plan inserted above; T remains OPEN.

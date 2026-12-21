@@ -2086,3 +2086,38 @@ PROVED root-fixing class-level invariant and L-conjugator constraint; Hanoi grou
 ## Route D57 U1 Bas_2(O_2^2) report (2026-12-20)
 See `docs/agent_routeD57_report.md`.
 PROVED UNDER LIT HYP exact section image for Bas_2(O_m^d) as abelianization code (rank d(m+1)); root degree of Bas_2(O_2²) is2 not4; no finite-index regular-branch-over-itself subgroup. PROVED finite-index class transfer and quotient embedding reduction; one-sided C^m≤ψ(N) reservoir. COMPT K_n counts 1122 at length8; D51 clean14→5 K classes; K-distinct length8 graph exponent1.724, exact two-phase 17→132→516 subcritical 2.205<3.25. No exp/class-poor proof; U1 OPEN.
+
+
+## Route D58 4-state binary sweep report (2026-12-20)
+See `docs/agent_routeD58_report.md`.
+PROVED exact word-identity BFS, rigid-witness, abelianity certificates. Sweep of 1,048,576 raw 4-state binary automata →7,276 canonical minimal-4 classes; 7,062 proved nontrivial Rist(1); 62 abelian; 29 bireversible trivial Rist(1) (6 identified VF/VS, 15 open); 131 non-bireversible open (3 non-level-transitive). No counterexample; D-A′ OPEN. Caponi PDF inaccessible; 3-state calibration 195 vs194 convention caveat recorded.
+
+
+## Route D59 4-state finite-rigid Stage2 report (2026-12-20)
+See `docs/agent_routeD59_report.md`.
+PROVED D59-1 finite-normal exclusion without level-transitivity (root action C2 + K_i=G); D59-2 finite/infinite order tests (proof corrected via order divisibility); D59-3/4 exact K_i and finite-group certificates. Stage2 7,062: 3,171 infinite-witness, 1,018 K_i=G infinite-rigid, 160 finite groups; 2,713 remain open. D58 residual214: 44 finite groups close four codes; open146→142. No counterexample; D-A′ OPEN.
+
+
+## Route D60 ordered sweep Stage3 3-state ternary report (2026-12-20)
+See `docs/agent_routeD60_report.md`.
+PROVED exact S3 word-identity BFS, degree-3 rigid-witness, abelianity, Schreier-kernel finite-group criteria. Full exact enumeration: 4,251,528 raw → 59,963 minimal-3 canonical classes (plus 3+141 smaller classes). Partition: 44,630 proved nontrivial Rist(1), 611 exact abelian, 353 certified finite nonabelian, 14,369 OPEN (128 bireversible; root C2 1,865/C3 2,360/S3 10,144). Correct bireversible 197 (42 abelian,27 finite const,128 open); binary Prop3.7/3.9 not applied to ternary. Audit fixed reverse-adjacency capacity bug (263 false local eliminations reprocessed; 54 valid) and bireversible convention 556→197. No counterexample; D-A′ OPEN.
+
+
+## Route D61 ordered sweep Stage4 2-state m-ary report (2026-12-20)
+See `docs/agent_routeD61_report.md`.
+PROVED exact S_m word-identity, degree-m rigid witness, abelianity, finite-group criteria, minimal-2 criterion, and activity dichotomy (nonabelian 2-state m-ary ⇒ exponential activity). Enumeration m=2/3/4: 9/141/2144 minimal-2 classes; disjoint screen rigid/abelian/finite/open = 0/6/0/3, 26/36/10/69, 241/219/116/1568; bireversible 2/12/78 (open 0/2/19). Literature scopes corrected (Woryna changing alphabet; Reznykov semigroup; Klimann free semigroup); m=2 three computational survivors closed by classical six-group binary classification. No counterexample; D-A′ OPEN.
+
+
+## Route D62 D-A′ M1 quotient reduction and K_i diagnostics (2026-12-20)
+See `docs/agent_routeD62_report.md`.
+PROVED D62-1 finite-normal quotient Q=S/(R0R1)≅K_i/N_i with VF/VS equivalence to G; D62-2 finite-index proper-K dichotomies and normal-chain obstruction; D62-3 finite-level index divisibility e_n|m. Exact ternary K_i diagnostics: 69 D61 open classes → 126 exact equal/69 exact proper/12 unresolved; 128 D60 bireversible → 207 exact proper/177 unresolved. Bibliographic corrections: Grigorchuk–Leemann–Nagnibeda; Francoeur–Leemann; branch/SIP theorems inapplicable. No counterexample; M1/D-A′ OPEN.
+
+
+## Route D63 D-A′ REFUTED by affine scale-invariant counterexample (2026-12-20)
+See `docs/agent_routeD63_report.md`.
+**D-A′ is REFUTED even in binary finite-state level-transitive groups:** `G=B(2,Z)⋉Z²` with the Nekrashevych–Sidki binary action is f.g., finite-state (19-state closed section set; N–S 2004), faithful, all-level transitive, has all discrete vertex rigid stabilizers trivial, and is neither virtually free (contains Z²) nor virtually solvable (linear part B is virtually free non-elementary). The 4-ary sibling GL₂(Z)⋉Z² (15 states) also works. T is NOT refuted: projection to B separates conjugacy classes and B has exponential conjugacy growth. D62-1 remains valid; example lies in M2 (`K_i=G,R_i=1`); θ²(G)=(2Z)²⋊B nonnormal and ∩θ^n(G)={0}×B infinite, correcting D54-2 finite-intersection wording. D-A′ gate withdrawn; Route D replacement class-exponential gate OPEN; M1 proper-K remains open (five D58 bireversible codes exact strict index-2 K_i levels3/4).
+
+
+## Route D64 affine/linear repair and gate D-E (2026-12-20)
+See `docs/agent_routeD64_report.md`.
+PROVED UNDER LIT HYP (BCLM Thm1.1/1.2, BC Thm1.1): every f.g. affine `G=A⋉Z^d` with `A≤GL_d(Z)` is virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth. Thus D63 counterexample class and all N–P Cor1.2 examples are class-exponential or polynomial; D-A′ remains refuted but affine cases are harmless for T. Replacement gate **D-E** formulated: finite-rigid exponential groups exit via non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or genuinely nonlinear residual (OPEN; no known finite-state example). T remains OPEN; renewed plan drafted.

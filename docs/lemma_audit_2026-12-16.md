@@ -1742,3 +1742,45 @@ hypotheses).
 - **D57-1 checked:** root degree correction to 2 for Bas_2(O_2²) matches D49 recursions; Schreier abelianized image calculation gives exactly `e_{0,j}` single-coordinate plus diagonal `e_{1,j}` lattice, saturated rank d(m+1). Full-preimage upgrade valid under weak regular branch over G'. D57-1a branch obstruction proof valid.
 - **D57-2 checked:** finite-index class transfer via core/N-class splitting valid; quotient reduction `N↪Q_0^r` via finite intersection of conjugates of kernel valid; one-sided τ_k reservoir gives `C^m≤ψ(N∩St)`, not `ψ(C)`, correctly caveated.
 - **D57-3/4 checked:** K-invariant uses full cycle products (D41 compliant); counts/exponents labeled finite/computational; exact two-phase chain budget arithmetic `2.205<3.25` correct; one-rep zero-edge not claimed as obstruction. D51 raw 14-class family collapses to 5 K/G4 values; correction logged. No invalidating error; U1 OPEN.
+
+
+## Audit addendum 2026-12-20: Route D58
+- **D58-1/2/3 checked:** signed-section parity BFS terminates and decides identity on binary tree; rigid-witness criterion valid; exact commutator abelianity certificate valid. No overclaim from caps (aborted/inconclusive only).
+- **Sweep logic:** 96 symmetry transformations (state/alphabet/inversion) preserve generated group up to isomorphism/same subgroup; bisimulation minimization removes duplicate tree actions; coverage claim sound. `7,062` eliminations prove `Rist(1)≠1` via exact witnesses; 62 abelian exact; 29 bireversible use binary finite-state literature only. 214 breakdown consistent.
+- **Caveats:** Caponi PDF inaccessible (not used); 3-state 195 vs194 convention discrepancy; finite level≤6 data diagnostic only; 15+131 remain open. No invalidating error; D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D59
+- **D59-1 checked:** D54-1 proof uses root action onto C2 + K0=K1=G + finite generation + self-similarity; no level-transitivity. Root action C2 applies to nontrivial minimal-4 automata. Valid.
+- **D59-2 checked:** infinite-order criterion conclusion valid; repeated-path formula wrong, corrected via order divisibility (M even ⇒ ord(u^M)≤T/2 vs ord(u^r)=T). Nonfixed equality counterexample valid; fixed-vertex requirement retained.
+- **D59-3/4 checked:** strict finite-level image proves proper K_i; exact word-identity membership proves equality; Schreier-kernel exact identities prove finiteness. Finite-level surjectivity kept diagnostic.
+- **Stage2 counts:** output reproduces D58; 3,171 infinite witnesses, 1,018 K_i=G eliminations, 160+44 finite groups; 2,713+142 open. No counterexample. Caponi still inaccessible; no invalidating error beyond corrected infinite-order proof.
+
+
+## Audit addendum 2026-12-20: Route D60 (ternary Stage3)
+- **D60-1 checked:** S3 signed inverse formula `(-q)|_a=-(q|_{\pi_q^{-1}(a)})`, sequential nonabelian root permutation product, BFS section recursion and cap-as-inconclusive all sound. D60-2 rigid witness (two exact identity sections in degree3) valid. D60-3 pairwise commutators valid. D60-4 Schreier-kernel finite certificate valid; finite-cert failure only diagnostic, not infiniteness.
+- **Scale/scope checked:** `162^3=4,251,528`; raw/minimal counts sum correctly; 72 symmetries valid; minimized classes 3/141/59,963; disjoint partition sums 44,630+611+353+14,369=59,963; bireversible 42+27+128=197; root counts sum 14,369.
+- **Corrections verified in report:** reverse-adjacency overflow fixed (capacity max indegree `d|Q|=9`); 263 false local eliminations reprocessed, final 54 valid; bireversible convention corrected 556→197; independent checks 0 failures. **Cautions:** ternary bireversible does NOT imply trivial Rist(1) by binary Prop3.7/3.9; no binary-to-ternary transfer; open remainder not proved infinite or trivial-rigid. No counterexample; general D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D61 (Stage4 2-state m-ary)
+- **D61-1–4 checked:** signed S_m word-identity BFS/section recursion correct; degree-m rigid witness requires m-1 exact identity sections (valid); one-commutator abelianity and Schreier-kernel finite cert valid; minimal-2 iff root permutations distinct, and if both states nontrivial every section of every vertex is a state, giving α(n)=m^n (dichotomy valid). If one state trivial, group cyclic/abelian.
+- **Counts checked:** raw/min2 counts 64/32, 2304/1920, 147456/141312 correct; canonical 9/141/2144; disjoint sums 0+6+0+3=9, 26+36+10+69=141, 241+219+116+1568=2144; bireversible 2/12/78 splits consistent; open root-group counts sum correctly.
+- **Audit clarification:** D61 leaves 3 m=2 classes computationally open, but classical 2-state binary classification covers all 2-state binary automata by the six groups (trivial,C2,C2^2,Z,D∞,C2 wr Z), all VF/VS; hence m=2 is closed under literature hypotheses (mapping not done). Literature scopes corrected (Woryna changing alphabet; Reznykov semigroup; Klimann free semigroup). Caps/levels diagnostic; no counterexample; D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D62 (D-A′ M1 reduction)
+- **D62-1 checked:** θ:S↪K0×K1 subdirect; kerπ0=R1, kerπ1=R0; N0=π0(R0), N1=π1(R1); θ(R0R1)=N0×N1; S/(R0R1)≅Q; root swap makes F=R0R1 normal of order r²; VF/VS equivalence via finite kernel/extension and finite-by-free splitting; finite index formula [G:K_i]=2|R_{1-i}| correct. K_i=G⇒F=1 via D59-1 valid.
+- **D62-2/3 checked:** finite-index proper-K subcase analysis correct; Bellaterra m=2 pattern; van Limbeek normal-chain condition correctly restricted; e_n formula/divisibility/monotonicity valid.
+- **Diagnostics/calibration checked:** 207=126+69+12 and 384=207+177 counts consistent; class splits sum; exact membership vs finite-level strict image separated; caps inconclusive; no binary theorem transfer to ternary. **Bibliographic corrections:** Grigorchuk–Leemann–Nagnibeda arXiv:2006.16121; Francoeur–Leemann HAL hal-03058573/arXiv:2011.13310; branch/SIP/structure-lattice hypotheses fail for infinite finite-rigid M1 groups. No counterexample; M1/D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D63 — D-A′ REFUTED
+- **Counterexample audited:** `G=B(2,Z)⋉Z²` (B upper-right entry even, index3 in GL₂(Z)) with Nekrashevych–Sidki binary action. Independently verified the 19-state section closure under the report's formula; N–S/Brunner–Sidki theorem (arXiv:1710.04745 §4; N–S 2004) establishes faithful finite-state transitive binary-tree action. All-level transitivity lattice proof `V_{2k}=2^kZ²`, `V_{2k+1}=2^{k+1}Z×2^kZ`, index 2^n is correct. `St_G(1)=H` and both section maps are isomorphisms, so all discrete rigid stabilizers are trivial (exact, not finite-level). Contains Z² (non-VF) and virtually-free-non-elementary B (non-VS). Therefore D-A′ false even in the binary finite-state level-transitive trivial-rigid case; 4-ary sibling valid.
+- **T not refuted:** projection to B sends conjugacy to B-conjugacy; B has exponential conjugacy growth (D3), so G does. D54-2 finite-intersection caveat: natural θ²(G) nonnormal and intersection {0}×B infinite; verified algebra. D62-1 intact; example in M2 not M1.
+- **Scope/audit:** source N–S theorem and NP Theorem1.1/Cor1.2 checked; F wr Z/BS(1,m) VS; arbitrary A affine may not be finite-state but B(2,Z) is. Five D58 bireversible classes exact proper K_i levels3/4 computational only. **Outcome:** D-A′ gate WITHDRAWN/REFUTED; Route D package needs replacement class-exponential gate; T remains OPEN.
+
+
+## Audit addendum 2026-12-20: Route D64 affine/linear repair
+- **D64-1–4 checked:** affine embedding faithful/multiplicative; quotient transfer lifts words with no splitting; metric transfer exact; VN iff A virtually unipotent proof uses Kolchin + nilpotent action and converse iterated commutators on finite-index lattice—valid (finite A has trivial unipotent finite-index subgroup).
+- **D64-5 checked:** BCLM Thm1.1 applies to f.g. linear non-VN groups (finite-generation in standing setup/Cor1.3); non-VS χ-separation gives conjugacy classes since GL-conjugate elements have equal characteristic polynomials; VS non-VN uses BC because χ is only polynomial there. Subtle A=⟨diag(2,1)⟩ case G VS non-VN covered by BC, not projection to A. **D64-6:** all N–P f.g. Cor1.2 examples are polynomial or class-exponential; N–P Cor1.2(3) non-f.g. quantifier caveat noted. **D-E:** exits i–iii proved, residual open, no known finite-state example certified; D-A′ not restored. No counterexample to T; T OPEN.

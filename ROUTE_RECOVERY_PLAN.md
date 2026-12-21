@@ -78,11 +78,11 @@ Purpose: reset each route after recent refutations (D37/C/D-C and A-O4/S'-NF; D4
 ---
 
 ## Route D recovery plan — direct exponential class growth for type-poor infinite-rigid groups
-**Why reset:** D-C type-richness is refuted by Basilica; D-A′ still open generally. But Basilica itself is now disqualified by D42 direct class growth. New route D′: classify finite/infinite rigid and prove exponential classes directly when not type-rich.
+**Why reset:** D-C type-richness is refuted by Basilica; **D-A′ is REFUTED by D63 (2026-12-20)** even for binary finite-state level-transitive groups (`B(2,Z)⋉Z²` with trivial rigid stabilizers, non-VF/non-VS, exponential classes via linear quotient). D64 proves every f.g. affine `A⋉Z^d` with `A≤GL_d(Z)` is VN/polynomial or exponential-class (BCLM/BC), so the affine counterexample class is harmless for T. Basilica is disqualified by D42 direct class growth. New route D′: classify finite/infinite rigid and prove exponential classes directly for all non-VF/non-VS groups.
 
 **Objectives**
 1. Prove revised D-C′: exponential-growth groups with infinite rigid stabilizers and not VS have exponentially many conjugacy classes (allowing type-poorness), using direct invariants like `K_d`/cycle-product/multiset lifting, or identify a genuine class-poor counterexample.
-2. Finish D-A′ general: M1 proper K_i, M2 non-VF non-solvable exclusion, L1 profinite rigid lifting; extend beyond binary ≤3-state trivial rigid.
+2. ~~Finish D-A′ general~~ **Gate D-E (replacement; OPEN)**: finite-rigid exponential finite-state groups exit via (i) non-VS linear representation/quotient (BCLM Thm1.1/1.2 + D64-2 quotient transfer), (ii) VS (BC/D4), (iii) VF non-elementary (D3), or residual (iv) genuinely nonlinear non-VF/non-VS. Exits i–iii proved; prove residual empty/class-exponential or construct example. Keep valid conditional lemmas D32/D54/D62 and M1 proper-K_i/L1 testbeds.
 3. Handle D-intrans (non-level-transitive pro-2 quotients) and specific groups GS3, Hanoi3, a3_094.
 
 **Literature reconnaissance**
@@ -90,12 +90,12 @@ Purpose: reset each route after recent refutations (D37/C/D-C and A-O4/S'-NF; D4
 
 **Attack sequence**
 - D1: Generalize D42 `K_d` + balanced lifting to regular branch/weakly branch groups with exponential growth (e.g. GS3, Hanoi3, a3_094); prove exponential conjugacy lower bounds or find obstruction.
-- D2: D-A′ M1/M2: classify finite-rigid binary/d-ary automaton groups; use D32 Goursat/Euler, D38 3-state classification, Bellaterra/`F_3`/`F_2×Z` countermodels; L1 profinite lifting via explicit compatible rigid elements or counterexample.
+- D2: finite-rigid Gate D-E: linear/affine class already killed by BCLM+D64-2; attack residual genuinely nonlinear finite-rigid groups, M1 proper-K_i quotient extraction/normal chain (D62-2), five D58 bireversible proper-K_i testbeds, d≥3 finite-rigid, L1 profinite lifting.
 - D3: `Bas_s(O_m^d)` d>1 restricted lifting critical exponent / class-poor; D52 structural transfer.
 - D4: Non-level-transitive `D-intrans` and pro-2 quotient bounds.
 
-**Gates targeted:** revised D-C′, D-A′ (M1/M2/L1), D-intrans, Basilica-like d>1.
-**Success/refutation:** prove revised D-C′+D-A′ for level-transitive exponential groups (closes T via Route D), or find genuine subexponential-class finite-state group.
+**Gates targeted:** revised D-C′, finite-rigid class-exponential replacement (D-A′ refuted by D63), D-intrans, Basilica-like d>1.
+**Success/refutation:** prove revised D-C′ + class-exponential theorem for all finite-rigid non-VF/non-VS groups (closes T via Route D), or find genuine subexponential-class finite-state group.
 
 ---
 
@@ -114,6 +114,14 @@ The following are the concrete unresolved automaton families/cases; every loop t
 ### U3 — General/unclassified finite-state towers and residual families (binary a3 candidates, remaining ternary small cases, arbitrary finite-state automata)
 - Current status: binary a3 candidates proved non-solvable/non-VF with all-`n` `ell(G_n)≥1+floor(n/2)` and D′-NF-compatible; D55 proves exact section image/Goursat obstructions (`G'×G'⊄L`, `H×H≤L`), refutes natural regular branching, gives exact 4-block one-step matched-cost q=2 lifting for candidate `b` (mixed-alphabet iterability open; `cc` lacks 4-cycle), and identifies them as groups 2423/866 of arXiv:0803.3555; type/class growth open. Ternary residual small-order cases unresolved though small screens show no exponential candidate; general finite-state automata are the target of Routes A–D.
 - Tasks: (a) extend direct conjugacy invariant `K_d`/lifting methods beyond single-ray/Basilica structures; (b) test type-poorness/type-richness on binary a3 candidates; (c) prove/refute general structural gates A-O3/D-A′/C-MH1′; (d) systematically screen remaining small-alphabet/small-state automata for class-poor/exponential clues.
+
+**Ordered \(n\)-state/\(m\)-alphabet sweep (user-directed, 2026-12-20):**
+1. **Stage 1 (D58 completed, reduced):** 4-state binary trivial-`Rist(1)` stratum. Raw `1,048,576` → `7,276` canonical minimal-4 classes. `7,062` proved nontrivial `Rist(1)` via exact rigid witnesses; `62` exact abelian; `29` bireversible (trivial `Rist(1)` under binary finite-state lit), of which `6` identified VF/VS, leaving `15` nonabelian bireversible open and `131` non-bireversible open (`3` non-level-transitive). No counterexample; exact word-identity/rigid-witness/abelianity criteria reusable. Caponi PDF inaccessible; 3-state calibration 195 vs194 convention caveat. Next focus within Stage1: resolve 15+131 open classes (higher-length rigid witnesses, finite presentations/group classification, D54 tests); Caponi full text if accessible.
+2. **Stage 2 (D59 completed, reduced):** 4-state binary finite-rigid / D-A′ survivors. Of 7,062 nontrivial-Rist(1) classes: 3,171 proved infinite-order rigid witnesses, 1,018 exact K_i=G ⇒ infinite rigid (D59-1), 160 proved finite groups (orders 8–512, proper K_i); **2,713 remain OPEN** (435 finite-witness: 242 proper + 193 surj5; 2,278 unresolved: 564 proper + 1,714 surj5). D58 residual 214: 44 proved finite groups orders4–16 (closing codes 3423/4074/14719/15339), so D58 open 146→142. D59-1 removes level-transitivity (root action C2); D59-2 proof corrected via order divisibility. Next: resolve 2,713 Stage2 open classes and 142 D58 open classes.
+3. **Stage 3 (D60 completed, reduced):** 3-state ternary exact screen. Raw `4,251,528` (`162^3`) → `59,963` minimal-3 canonical classes plus `3` size1 and `141` size2. Of 59,963: `44,630` proved nontrivial `Rist(1)` via exact degree-3 witnesses; `611` exact abelian; `353` certified finite nonabelian (orders 6–216; total finite remainder 784 incl 431 abelian); **`14,369` OPEN** (root C2 1,865/C3 2,360/S3 10,144; 128 bireversible). Correct bireversible count `197` (42 abelian+27 finite nonab+128 open); binary Prop3.7/3.9 NOT applied to ternary. Audit fixed reverse-adjacency capacity (3→9, 263 false local eliminations reprocessed) and bireversible convention (556→197). Next: resolve 128 open ternary bireversible and guarded K_i/longer searches on open codes.
+4. **Stage 4 (D61 completed, reduced):** 2-state \(m\)-ary exact screen (m=2,3,4) plus general-m activity dichotomy. Minimal-2 canonical classes: 9/141/2144. Disjoint rigid/abelian/finite/open: 0/6/0/3, 26/36/10/69, 241/219/116/1568; bireversible 2/12/78 (open 0/2/19). m=2 three computational survivors closed by classical six-group binary classification; no binary Prop3.7/3.9 transfer to m≥3. General m≥5 symbolic families remain open (m=5 raw 14,745,600 not enumerated). Next: resolve 2+19 open 2-state bireversible, 69 ternary open classes, and reversible/finite-certificate searches.
+5. **Stage 5 (in progress, D62/D63):** D62 reduces binary M1 via finite-normal quotient Q=S/(R0R1)≅K_i/N_i with VF/VS equivalence, finite-index subdichotomies, normal-chain obstruction, and exact K_i index sieve (e_n|m). Exact ternary diagnostics: 126 equal/69 proper/12 unresolved on 69 D61 open; 207 proper/177 unresolved on 128 D60 bireversible. **D63 REFUTES D-A′ even in binary finite-state level-transitive groups** via `B(2,Z)⋉Z²` (trivial rigid, non-VF/non-VS, 19-state N–S binary action); T unaffected because linear quotient B gives exponential classes. Stage5 replacement gate: class-rule finite-rigid non-VF/non-VS groups (affine/scale-invariant class via virtually-free quotient first) plus remaining proper-K M1 testbeds and L1. D-A′ must not be cited as open/true.
+Each stage must produce either a reusable structural criterion or a genuine counterexample/open candidate; finite classification data alone are labelled computational/literature.
 
 ---
 

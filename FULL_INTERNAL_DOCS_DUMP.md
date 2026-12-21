@@ -50,6 +50,7 @@ This group-datum cloud shows that within the cyclic fixed-free scalar
 family, the `C_11⋉F_2^10` seed is isolated: only it meets both stage-1
 ball growth and `E_cl≤16`.
 
+---
 
 # FILE: docs/agent_audit_33_68_report.md
 
@@ -243,6 +244,7 @@ and `docs/no_automata_survives_proof_plan.md`. No shared docs were edited.
 - Small spot check: class-2 formula Cor 53.1 on `Q8` gives
   `|M|+3*1=2+3=5=K(Q8)` on `B=Q`, matching the five Q8 classes.
 
+---
 
 # FILE: docs/agent_audit_core_2026-12-20.md
 
@@ -523,6 +525,7 @@ None found.
 - D32 Bellaterra finite-level computations and D52 finite-level screens are
   computational only, as labelled.
 
+---
 
 # FILE: docs/agent_g1_sparse_orbit_report.md
 
@@ -653,6 +656,7 @@ Files touched: `scripts/g1_sparse_orbit_splitting_check.py`,
 `docs/agent_g1_sparse_orbit_report.md`. No main worklog/status/plan/
 audit files were modified.
 
+---
 
 # FILE: docs/agent_g1d_report.md
 
@@ -922,6 +926,7 @@ computationally but not proved here.
 - `output/g1d_m11_abelianization_check.json`
 - `docs/agent_g1d_report.md`
 
+---
 
 # FILE: docs/agent_g1e_report.md
 
@@ -1125,6 +1130,7 @@ families is proved here (GOAL).
   listed cases; no unproved assertion of a uniform `C_{m^2}` formula
   for arbitrary T is made.
 
+---
 
 # FILE: docs/agent_g1f_report.md
 
@@ -1479,6 +1485,7 @@ rank-one large-degree cases are covered analytically by Lemmas G1f-D/E.
   support-size nonvanishing `|T|!=0 mod m`, and the previously audited
   17-power abelian tariff G2b-2. No heuristic step is used.
 
+---
 
 # FILE: docs/agent_g1g_report.md
 
@@ -1872,6 +1879,7 @@ splitting remains **GOAL** (G3e-O3 residual).
   general G3e-O3 decorated/arbitrary-generating-set variants; even-`m`
   sparse extensions.
 
+---
 
 # FILE: docs/agent_g1h_report.md
 
@@ -2334,6 +2342,7 @@ full arbitrary-generating-set + decorated-column statement remains
   column splitting (G3e-O3/O4).
 - m=2 degenerate cyclic case outside F8 window.
 
+---
 
 # FILE: docs/agent_g1i_report.md
 
@@ -2658,6 +2667,7 @@ After G1h/G1i, G3e-O3's unresolved content is:
   actions for nonabelian sparse groups; decorated orbit column
   splitting (shared G3e-O4); delayed-kernel/slack gates O2/O6.
 
+---
 
 # FILE: docs/agent_g1j_report.md
 
@@ -2953,6 +2963,7 @@ Combining G1h/G1i/G1j:
 - General decorated depth-(m-1) orbit column splitting for tight
   non-finite O4 (beyond tested two-orbit non-twin cases).
 
+---
 
 # FILE: docs/agent_g1k_report.md
 
@@ -3268,6 +3279,7 @@ well within limits (G1k scripts total a few seconds each).
 - Even-m two-orbit d=2/even d=1 residual; general decorated-column O4
   beyond two-orbit and standard-root scope.
 
+---
 
 # FILE: docs/agent_g1l_report.md
 
@@ -3565,6 +3577,7 @@ non-orbit-preserving decorated columns.
   arbitrary partial supports in multi-orbit templates.
 - Uniform monomial d=4,5 all-table dichotomy.
 
+---
 
 # FILE: docs/agent_g1m_report.md
 
@@ -3831,6 +3844,7 @@ kernel length<=16 branch by Lemma G1m-B.
 - General transitive-orbit decorated O4 with arbitrary sections.
 - Monomial d=4,5 kernel length<=16 branch uniform dichotomy.
 
+---
 
 # FILE: docs/agent_g1n_report.md
 
@@ -4048,6 +4062,7 @@ proof that some level-truncation quotient or other invariant yields
 - General decorated transitive O4 with arbitrary sections/generating
   pairs (and monomial/affine/other sparse P).
 
+---
 
 # FILE: docs/agent_g1o_report.md
 
@@ -4234,6 +4249,7 @@ roots/sections/generating pairs.
 - Uniform all-shape/all-m proof exceptional regular splits.
 - General transitive decorated O4 / arbitrary generating pairs.
 
+---
 
 # FILE: docs/agent_g1p_report.md
 
@@ -4557,6 +4573,7 @@ Thus D3 natural arbitrary tables contain genuine F8 counterexamples.
   counterexamples; uniform monomial all-table dichotomy; uniform
   all-shape/all-m regular exception proof; general sparse P.
 
+---
 
 # FILE: docs/agent_g1q_report.md
 
@@ -4789,6 +4806,7 @@ of larger `P`/arbitrary decorated actions remains **GOAL**.
   proof remain GOAL; short-kernel branch outside H8 needs separate
   classification.
 
+---
 
 # FILE: docs/agent_g1r_report.md
 
@@ -4868,6 +4886,7 @@ Delayed global-H8 attempt: arbitrary sections preserve global H8 if root generat
 **GOAL**
 - F8-H8 with m>=2 (or global H8): prove E_cl>=17 or construct a delayed-kernel/girth>8 counterexample; close tight and non-tight delayed 9..16 branches.
 
+---
 
 # FILE: docs/agent_g1s_report.md
 
@@ -4964,6 +4983,7 @@ F8-H8 (with `m>=2` and/or global H8, and `E_P(B8(P))<=16`) remains **GOAL**:
 3. **Root classification:** the short-presentation criterion only eliminates root pairs with `N8=ker`; A7/A9/PSL2(11) window pairs have infinite `F/N8`. A complete classification of `E_P<=16` window root pairs or a universal class-splitting theorem for non-cyclic section modules is still missing.
 4. **Scope caveat:** literal level-local `m=1` F8-H8 remains refuted by G1r; any repair must retain `m>=2` and/or global H8.
 
+---
 
 # FILE: docs/agent_g2_delayed_kernel_report.md
 
@@ -5186,6 +5206,7 @@ Open:
   >=17 must be checked or proved in general; for standard T0 q11/q9/C5
   audits it is 22/21/26).
 
+---
 
 # FILE: docs/agent_g2b_report.md
 
@@ -5369,6 +5390,7 @@ Consequences:
 - **Files:** `scripts/g2b_relation_module_audit.py`,
   `output/g2b_relation_module_audit.json`, this report.
 
+---
 
 # FILE: docs/agent_g2c_report.md
 
@@ -5527,6 +5549,7 @@ reported earlier.
   edge; exact full-class checks for q=11 large groups remain
   infeasible (order ~3e15) beyond cycle-type/LB screens.
 
+---
 
 # FILE: docs/agent_g2d_report.md
 
@@ -5871,6 +5894,7 @@ extra-state q=5 realizations the small-order abelian edge remains a
 
 No shared docs were edited.
 
+---
 
 # FILE: docs/agent_g2e_report.md
 
@@ -6343,6 +6367,7 @@ The last command takes ~266 s and writes the full 386-root scan
 All scripts deterministic; GAP calls use finite permutation groups and
 symmetric balls. No shared docs edited.
 
+---
 
 # FILE: docs/agent_g2f_report.md
 
@@ -6721,6 +6746,7 @@ python3 scripts/g2f_q5_edge_boundary.py        # ~7.4 s, tiny GAP calls
 All scripts deterministic, single-threaded, small finite computations.
 Shared docs untouched by this fork.
 
+---
 
 # FILE: docs/agent_g2g_report.md
 
@@ -7064,6 +7090,7 @@ python3 scripts/g2g_q5_edge_finiteness.py       # ~0.0 s
 ```
 All scripts deterministic. Shared docs untouched by this fork.
 
+---
 
 # FILE: docs/agent_g2h_report.md
 
@@ -7310,6 +7337,7 @@ python3 scripts/g2h_q9_discrete.py      # ~0.3 s
 ```
 All deterministic, single-threaded. Shared docs untouched by this fork.
 
+---
 
 # FILE: docs/agent_g3_state_alphabet_report.md
 
@@ -7487,6 +7515,7 @@ quotient conjugacy-class concentration). Open goals: G3-goal 1
 (uniform g3 threshold), G3-goal 2 (decorated-orbit class splitting,
 shared with G1), G3-goal 3 (bound conjugate state generators).
 
+---
 
 # FILE: docs/agent_g3b_report.md
 
@@ -7685,6 +7714,7 @@ G2.
 - `output/g3b_high_g3_probe.json`
 - `docs/agent_g3b_report.md`
 
+---
 
 # FILE: docs/agent_g3c_report.md
 
@@ -7860,6 +7890,7 @@ The residual decorated-orbit splitting statement must therefore include:
 - `scripts/g3c_state_orbit_audit.py`
 - `output/g3c_state_orbit_audit.json`
 
+---
 
 # FILE: docs/agent_g3d_report.md
 
@@ -8094,6 +8125,7 @@ unconditional tight-budget `g_3` threshold without non-finiteness.
   * small-rank `p=2,3` p-group quotient families after the rank
     bounds.
 
+---
 
 # FILE: docs/agent_g3e_report.md
 
@@ -8755,6 +8787,7 @@ or structural `g_3` threshold in the full stage window, non-tight slack
 inflation, and sparse large-orbit decorated-orbit splitting shared with
 G1). G3 itself remains OPEN; F8 is not closed by this fork.
 
+---
 
 # FILE: docs/agent_g3f_report.md
 
@@ -9261,6 +9294,7 @@ decorated-orbit class splitting under tight+stage+non-finite
 (shared G1); O1/O7 genuine non-finite structural `g_3` threshold.
 G3/F8 remain open.
 
+---
 
 # FILE: docs/agent_g3g_report.md
 
@@ -9969,6 +10003,7 @@ bounds repeated orbit types.
 - `scripts/g3g_o2_o4_structure.py` -> `output/g3g_o2_o4_structure.json`
 - `docs/agent_g3g_report.md` (this file)
 
+---
 
 # FILE: docs/agent_routeA10_report.md
 
@@ -10299,6 +10334,7 @@ missing statement would be a depth inequality for the images
   (orders <=512); a2t_a15 level-8 data from the recorded Route A9 GAP
   run (single-threaded, short timeout).
 
+---
 
 # FILE: docs/agent_routeA11_report.md
 
@@ -10607,6 +10643,7 @@ standard regular branch subgroup), which closes RA33 with linear
   binary candidates <=4096 and the order-48 presentation); the
   level-8 a2t_a15 and level-5/6 binary data are recorded exact runs.
 
+---
 
 # FILE: docs/agent_routeA12_report.md
 
@@ -10845,6 +10882,7 @@ alone has not been converted into a derived-depth increment).
   `results/atlas/automata3_sweep.json`,
   `results/atlas/automata_3_3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA13_report.md
 
@@ -11110,6 +11148,7 @@ not been converted into a derived-depth increment. WB-R remains
   `results/atlas/automata3_sweep.json`,
   `results/atlas/automata_3_3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA14_report.md
 
@@ -11345,6 +11384,7 @@ increment: `WB-R` (`ell_{n+3}>=ell_n+2`) remains **GOAL**.
   a short 8s attempt at the presentation order and FR preimage
   quotient-map timed out and is not used.
 
+---
 
 # FILE: docs/agent_routeA15_report.md
 
@@ -11547,6 +11587,7 @@ type). Status **COMPUTATIONAL/GOAL**.
 - GAP level-7/8 derived lengths for a3_cafed from a short tiny-group
   run.
 
+---
 
 # FILE: docs/agent_routeA16_report.md
 
@@ -11732,6 +11773,7 @@ SLP root oddness through `k=16/24`).
   `results/atlas/automata3_sweep.json`,
   `results/atlas/automata2t_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA17_report.md
 
@@ -11928,6 +11970,7 @@ counterexample to `Q_fixed=0` exists through `k=10`.
   `results/atlas/automata3_sweep.json`,
   `results/atlas/automata2t_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA18_report.md
 
@@ -12108,6 +12151,7 @@ Status: **COMPUTATIONAL / GOAL**.
   `results/atlas/automata3_sweep.json`,
   `results/atlas/automata2t_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA19_report.md
 
@@ -12287,6 +12331,7 @@ Because `G'≤K` with `[K:G']` nontrivial, `K''≠1` does not imply
 - Read-only sources: `output/routeA18_followup.json`,
   `results/atlas/automata3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA20_report.md
 
@@ -12489,6 +12534,7 @@ finiteness of bounded order) is found.
 - Read-only sources: `output/routeA19_a3cafed_structure.json`,
   `results/atlas/automata3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA21_report.md
 
@@ -12680,6 +12726,7 @@ What is missing for a proof:
 - Read-only sources: `output/routeA20_a3cafed_derived.json`,
   `results/atlas/automata3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA22_report.md
 
@@ -12954,6 +13001,7 @@ GOAL).
 - Read-only sources: `results/atlas/automata3_sweep.json`,
   `output/routeA21_a3cafed_diag.json`.
 
+---
 
 # FILE: docs/agent_routeA23_report.md
 
@@ -13259,6 +13307,7 @@ No new idea attempted; statuses unchanged:
 - Read-only sources: `output/routeA22_a3cafed_sections.json`,
   `results/atlas/automata3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA24_report.md
 
@@ -13573,6 +13622,7 @@ No new proof was obtained:
   `docs/agent_routeA10_report.md` (RA37),
   `docs/agent_routeA13_report.md` (parity law).
 
+---
 
 # FILE: docs/agent_routeA25_report.md
 
@@ -13788,6 +13838,7 @@ logarithmic `ell_n` pattern all `n`. All three remain open; at present
   `output/routeA9_ra32_and_tame.json`,
   `results/atlas/automata2t_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA26_report.md
 
@@ -14012,6 +14063,7 @@ D'-NF counterexample candidates, unlike the logarithmic-edge
   `docs/agent_routeC12_report.md`, `docs/agent_routeA11_report.md`,
   `results/atlas/automata3_sweep.json`.
 
+---
 
 # FILE: docs/agent_routeA27_report.md
 
@@ -14354,6 +14406,7 @@ degree `2^8=256`, light):
   `results/atlas/automata3_sweep.json`, FR package
   `GuptaSidkiGroups(3)`, `FabrykowskiGuptaGroup`, `GrigorchukGroup`.
 
+---
 
 # FILE: docs/agent_routeA28_report.md
 
@@ -14808,6 +14861,7 @@ non-solvable/non-VF.  The verdict remains **PROVED UNDER HYPOTHESES
   `docs/agent_routeA27_report.md`, FR package
   `GrigorchukGroup`, `BranchingSubgroup`.
 
+---
 
 # FILE: docs/agent_routeA29_report.md
 
@@ -15341,6 +15395,7 @@ Proved reductions (ledger A8/A9, still valid):
   `docs/agent_routeC12_report.md`, `docs/agent_routeA8_report.md`,
   `docs/agent_routeA9_report.md`, `docs/proof_ledger.md`.
 
+---
 
 # FILE: docs/agent_routeA2_report.md
 
@@ -15529,6 +15584,7 @@ and no atlas table was modified.
   preservation, but the ordered support encoding and linear-diameter Cover
   remain open.
 
+---
 
 # FILE: docs/agent_routeA31_report.md
 
@@ -15643,6 +15699,7 @@ One inline GAP run (single-threaded, `nice -n 10`, degree `<=64`) built `G_m`, `
 
 Status: A-O3 Basilica WB-R **PROVED**; A29 projection hypothesis **PROVED**; exact `P_n` values/upper bounds and general D'-NF gate remain **OPEN**.
 
+---
 
 # FILE: docs/agent_routeA32_report.md
 
@@ -15807,6 +15864,7 @@ different finite-index subgroup remains OPEN; finite weak branching over
 `A32`) prints all `ABEL`, `SECT`, commutator-pair, `CLOS` and branch checks
 used above.  No shared files were modified.
 
+---
 
 # FILE: docs/agent_routeA33_report.md
 
@@ -15981,6 +16039,7 @@ is exactly the plateau case of A32's hypothesis / all-n `ell_n`.
 5. No shared docs edited; no long or parallel computations; only this
    report was written.
 
+---
 
 # FILE: docs/agent_routeA34_report.md
 
@@ -16135,6 +16194,7 @@ plateau was obtained.
    report were written. Computations single-threaded, degree <=128,
    under two minutes total nice time.
 
+---
 
 # FILE: docs/agent_routeA35_report.md
 
@@ -16209,6 +16269,7 @@ Under D'-NF, a non-solvable non-virtually-free tower satisfies `ell_n>=c sqrt n`
 6. **Cover dichotomy is one-sided.** Lemma A35.6 eliminates a tower only when an upper bound `o(sqrt n)` is already proved (or a sub-`sqrt` order bound). It gives no lower bound on Cover or `ell_n` for branch groups; RA35 does not cover no-linear-Cover/branch towers.
 7. **No Route A closure.** None of the attempts yields a new proved asymptotic rate for A-O5/A-G5. Concrete remaining targets: (a) determine `beta(d)` mod `d^2` / construct or exclude mixed-prime linear-bit slow-`ell` towers; (b) prove a branch/no-CSP rate outside derived containment (e.g. weak-branch Basilica mechanism); (c) supply a uniform containment for a class `C` not excluded by Lemma A35.5.
 
+---
 
 # FILE: docs/agent_routeA36_report.md
 
@@ -16453,6 +16514,7 @@ statements rest on Sections 1-2.
   binary D'-NF-compatibility `delta(k)<=2k` is proved.  Other A-O3
   branching/classification items are unchanged.
 
+---
 
 # FILE: docs/agent_routeA37_report.md
 
@@ -16796,6 +16858,7 @@ Attempted two directions:
 - Eick-Horn ICMS 2010 proceedings (search hit; fetch failed):
   http://newweb.cecm.sfu.ca/CAG/proceedings/ICMS2010.pdf
 
+---
 
 # FILE: docs/agent_routeA3_report.md
 
@@ -17506,6 +17569,7 @@ length in the fixed rank/prime-support universe.
   exponent-3 searches; Bellaterra levels 1..12 orders/derived lengths;
   regular-action small examples).
 
+---
 
 # FILE: docs/agent_routeA4_report.md
 
@@ -18218,6 +18282,7 @@ Mechanisms that could realize this, ordered by plausibility/obstruction:
 12. **No shared docs edited.** New files are exactly the two scripts,
     two JSON outputs, and this report.
 
+---
 
 # FILE: docs/agent_routeA5_report.md
 
@@ -18918,6 +18983,7 @@ What is missing:
   Basilica n4) and RA24 witness (Bellaterra n5), base-d subset-sum
   checks, RA15 threshold correction table, RA26 cap comparison.
 
+---
 
 # FILE: docs/agent_routeA6_report.md
 
@@ -19673,6 +19739,7 @@ bounds on `o` cannot be strong.
   scans (run again with `--full-census` to recompute the order-`<=200`
   block).
 
+---
 
 # FILE: docs/agent_routeA7_report.md
 
@@ -20314,6 +20381,7 @@ Proposed open-gate amendments (not applied by this report):
 - No shared docs were edited; only new `docs/agent_routeA7_report.md`,
   `scripts/routeA7_*.py`, `output/routeA7_*.json` were created.
 
+---
 
 # FILE: docs/agent_routeA8_report.md
 
@@ -20797,6 +20865,7 @@ Route A through RA20.
   constraint and are recorded with provenance in the JSON; they are
   not recomputed by the script.
 
+---
 
 # FILE: docs/agent_routeA9_report.md
 
@@ -21263,6 +21332,7 @@ Route A9 refines this into three explicit statements:
   job; its exact output is recorded in the JSON provenance and is not
   recomputed by the script.
 
+---
 
 # FILE: docs/agent_routeA_report.md
 
@@ -21479,6 +21549,7 @@ read-only from `results/atlas/atlas.sqlite`:
    solvable`):** still the central open theorem; RA1+RA6+RA8 sharpen its
    regular-like side but do not prove it.
 
+---
 
 # FILE: docs/agent_routeB10_report.md
 
@@ -21822,6 +21893,7 @@ TI (though exact through `D=6`). The B9 minimum claim is explicitly refuted.
 All B10 audit checks pass (`output/routeB10_audit.json`). No result closes
 B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB11_report.md
 
@@ -22156,6 +22228,7 @@ parity rule (RB51.1); the script checks the rule and schedules through
 computations. All B11 audit checks pass (`output/routeB11_audit.json`).
 None of the results closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB12_report.md
 
@@ -22522,6 +22595,7 @@ families (verified through `D=100`); RB55.2 and RB56.1 are proved
 counting identities. All B12 audit checks pass
 (`output/routeB12_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB13_report.md
 
@@ -22851,6 +22925,7 @@ counting/monotonicity facts. GAP centralizer invariants come from bounded
 exact finite-group queries. All B13 audit checks pass
 (`output/routeB13_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB14_report.md
 
@@ -23207,6 +23282,7 @@ arguments. R13 enumeration, section checks, GAP subgroup sizes, and
 kernel-girth intervals are exact finite computations. All B14 audit checks
 pass (`output/routeB14_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB15_report.md
 
@@ -23506,6 +23582,7 @@ word enumeration, GAP subgroup membership, and girth intervals are exact
 finite computations. All B15 audit checks pass
 (`output/routeB15_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB16_report.md
 
@@ -23786,6 +23863,7 @@ open problem.
 R15 probe is explicitly non-exhaustive. All B16 audit checks pass
 (`output/routeB16_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB17_report.md
 
@@ -24054,6 +24132,7 @@ statements. Weighted Dijkstra counts and R14 universal lifting census are
 exact finite computations. All B17 audit checks pass
 (`output/routeB17_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB18_report.md
 
@@ -24304,6 +24383,7 @@ prior outputs. No new claim is made.
 `W_3` orders are exact bounded GAP computations. All B18 audit checks pass
 (`output/routeB18_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB19_report.md
 
@@ -24564,6 +24644,7 @@ construct a finite-state exponential-growth shell counterexample.
 B19 audit checks pass (`output/routeB19_audit.json`). No result closes
 B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB20_report.md
 
@@ -24876,6 +24957,7 @@ exact finite computations; surjectivity is explicitly only verified at
 `D=2,3`. All B20 audit checks pass (`output/routeB20_audit.json`). No result
 closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB21_report.md
 
@@ -25152,6 +25234,7 @@ counting; RB80.2 is proved by exhaustive exact lift test on a generating
 set; `K_2^α` ball counts are exact BFS. All B21 audit checks pass
 (`output/routeB21_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB22_report.md
 
@@ -25379,6 +25462,7 @@ exact finite computations; the finite-radius centralizer bound follows from
 RB77.6 and exact counts. All B22 audit checks pass
 (`output/routeB22_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB23_report.md
 
@@ -25632,6 +25716,7 @@ test with exact `A_n` conjugacy; RB86 bounds and sparsity data are exact.
 All B23 audit checks pass (`output/routeB23_audit.json`). No result closes
 B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB24_report.md
 
@@ -25844,6 +25929,7 @@ probe uses exact finite permutation and `A_{10}` conjugacy computations.
 All B24 audit checks pass (`output/routeB24_audit.json`). No result closes
 B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB25_report.md
 
@@ -26079,6 +26165,7 @@ surjectivity. Auxiliary finite checks for D1-4 and L=3,9,27 all pass
 (`output/routeB25_audit.json`). No result closes B-G1, B-G2, B-G4, T, or
 F8.
 
+---
 
 # FILE: docs/agent_routeB26_report.md
 
@@ -26321,6 +26408,7 @@ commuting-power check is exact algebra; lamplighter layers and fibers are
 exact finite BFS. All B26 audit checks pass
 (`output/routeB26_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB27_report.md
 
@@ -26566,6 +26654,7 @@ finite-state exponential shell counterexample is found.
 an exact cycle enumeration through D6. All B27 audit checks pass
 (`output/routeB27_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB28_report.md
 
@@ -26779,6 +26868,7 @@ finite-state exponential shell counterexample.
 exact DP counts; RB101 is exact finite BFS. All B28 audit checks pass
 (`output/routeB28_audit.json`). No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB29_report.md
 
@@ -27104,6 +27194,7 @@ verified), union-find conjugation orbits generated by conjugation by
 RB104 and RB106 are exact finite computations. No result closes
 B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB2_report.md
 
@@ -27432,6 +27523,7 @@ No heuristic is promoted to a theorem. All statements labelled **PROVED**
 (RB10, RB11, RB12, RB13 identity, RB14, RB15) are finite deterministic
 counting/algebra results; the remaining bullets are open.
 
+---
 
 # FILE: docs/agent_routeB30_report.md
 
@@ -27652,6 +27744,7 @@ quotient identity; support localization alone cannot exclude these.
 identity of RB108 are proved; RB108's finite split/witness tables are
 exact. No result closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB31_report.md
 
@@ -28092,6 +28185,7 @@ T, or F8.
    pass), including agreement with B29/B30 audits, B30 split counts,
    B13 depths, and the `j=7` orbit count.
 
+---
 
 # FILE: docs/agent_routeB32_report.md
 
@@ -28572,6 +28666,7 @@ T, or F8.
    60, negative family distributions, and class-bound consistency with
    B31/B29.
 
+---
 
 # FILE: docs/agent_routeB33_report.md
 
@@ -29144,6 +29239,7 @@ RB119 and the BFS tables are diagnostics.
     level 76, B32 certificate flags, conjugate fixed counts, exact `W_5`
     seed/conjugate checks, and lamplighter saturation.
 
+---
 
 # FILE: docs/agent_routeB34_report.md
 
@@ -29631,6 +29727,7 @@ lamplighter ratio-one.
    read-only; no new finite-state data or counterexample is produced.
    B-G1, B-G4, T, F8 remain open.
 
+---
 
 # FILE: docs/agent_routeB35_report.md
 
@@ -30116,6 +30213,7 @@ and B34 h=2 witness cross-checks.
    `[21,27]`, `[21,35]`, `[21,243]` stand, and no superlinear general
    `g_j` lower bound is proved.
 
+---
 
 # FILE: docs/agent_routeB36_report.md
 
@@ -30178,6 +30276,7 @@ Using RB121 in RB117's exact-depth proof improves only the constant-partition br
 5. **RB128:** sharpens only the threshold to `J>L+3`; relies on RB121 identity stability and the empty mask at `J-2`, automatic for `J>=5`.
 6. **Gate status:** B-G4 remains open; no `c<beta/2` product bound and no counterexample. Remaining frontiers are h=4 `E=0` refinement-time control, h>=6 mask/local-identity counting, and exact-last-depth growth `m(d)`. No shared docs or scripts were edited.
 
+---
 
 # FILE: docs/agent_routeB37_report.md
 
@@ -30235,6 +30334,7 @@ Thus Basilica quotients show diagonal shell class growth `>1` at finite depths `
 
 **Gate status after B37:** B-G1 / `D_f(R)=o(R)` / RB53.2 / asymptotic finite-state exponential shell counterexample remain **GOAL**. New proved/conditional items: RB129 conditional superlinear-girth criterion; (B37.2) `+4` sharpening; (B37.4) `C>=5/16`; computational Basilica shell ratios `>1` at depths 3 and 4.
 
+---
 
 # FILE: docs/agent_routeB38_report.md
 
@@ -30306,6 +30406,7 @@ A light exact search over `h>=6` reduced words of length 21..26 in `W_4` or 21..
 5. **D_delta logic.** Only the implication from girth to `D_delta` is proved; the converse fails as a formal implication because RB107 gives a necessary, not sufficient, condition for a deficit drop.
 6. **Gate status.** B-G2 remains open: `g_j` superlinear/exponential, `D_delta=o(R)`/`O(log R)`, and exact `g_4,g_5,g_6` are all **GOAL**. No shared docs were edited; only this report was created.
 
+---
 
 # FILE: docs/agent_routeB39_report.md
 
@@ -30470,6 +30571,7 @@ RB118 fixed-point families remain covered by RB120's `o(R)` product-sum bound.
    (28 mod-35 law-like classes left), h=6 removal of `3,600/4,420` W2 mod-5 patterns plus fixed-h
    nonzero-E bound, and a rigorous parity-law separation criterion. No shared docs edited.
 
+---
 
 # FILE: docs/agent_routeB3_report.md
 
@@ -31047,6 +31149,7 @@ classes, while the computed invariant counts are lower bounds and the
 numerical `Lambda` values are diagnostics on invariant fibers. No
 heuristic is promoted to a proof of B-G1..B-G4 or T.
 
+---
 
 # FILE: docs/agent_routeB40_report.md
 
@@ -31157,6 +31260,7 @@ RB139/B36-RB127 stratify fixed-`h` sectors (`h=4,6`), bound the fixed-`h` nonzer
 5. **Unverified residual references:** RB14/17/18 factors were outside the permitted read set; only the conditional accounting via (B40.5) and (B40.7) is asserted.
 6. **Gate status:** B-G3 remains **GOAL**. New rigorous content: `c_D` recurrence and kernel order (B40.1), centralizer-ball product filtration (B40.2), high-height addressing collapse (B40.3), and reductions (B40.6)-(B40.10). Missing core: a uniform large-`h` kernel-ball product bound, or low-window synthesis plus support control.
 
+---
 
 # FILE: docs/agent_routeB41_report.md
 
@@ -31457,6 +31561,7 @@ above.
 - All conditional consequences remain conditional on `SCP(C)` and/or
   superlinear `m(d)`; B-G2 is not closed.
 
+---
 
 # FILE: docs/agent_routeB42_report.md
 
@@ -31682,6 +31787,7 @@ asymptotic counterexample. **GOAL.**
 - Correct RB62 in the ledger: replace `f_{W_D}(2D)=c_{2D}(F_2)` by
   `f_{W_D}(2D)=L(2D)`, and record the proved deficit (B42.7). B-G1 remains **OPEN**.
 
+---
 
 # FILE: docs/agent_routeB43_report.md
 
@@ -32028,6 +32134,7 @@ family found, no exact girth improvement.
 
 **B-G2 remains OPEN.**
 
+---
 
 # FILE: docs/agent_routeB4_report.md
 
@@ -32633,6 +32740,7 @@ free-conjugacy hypothesis. All numerical tower, free, fixed-degree and
 relation data are exact computations within the stated models and radii;
 none closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB5_report.md
 
@@ -33132,6 +33240,7 @@ being class-separating as in prior reports; if treated only as a class
 function, it remains a diagnostic. No numerical or conditional package is
 promoted to a proof of B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB6_report.md
 
@@ -33528,6 +33637,7 @@ proved counting. All six consolidated B6 audit checks pass, including all
 RB36 bound checks and the B5 shell identities (`output/routeB6_audit.json`).
 None of these results closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB7_report.md
 
@@ -33932,6 +34042,7 @@ bound tables are exact computations; all B7 audit checks pass
 `60` at R>=6) is incorporated. None of these results proves B-G1..B-G4, T,
 or F8.
 
+---
 
 # FILE: docs/agent_routeB8_report.md
 
@@ -34251,6 +34362,7 @@ RB39 lower-bound recomputations, and rate-matching checks pass
 equality in the enumerated balls. No numerical or conditional package is
 promoted to a proof of B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeB9_report.md
 
@@ -34588,6 +34700,7 @@ fibers) pass the consolidated B9 audit (`output/routeB9_audit.json`). No
 finite-window observation is promoted to an asymptotic theorem. None of the
 results closes B-G1..B-G4, T, or F8.
 
+---
 
 # FILE: docs/agent_routeBC_report.md
 
@@ -34833,6 +34946,7 @@ census (`alt_growing_exact_classes_d2..d6.json`) and
   metrics, Fink sigma illustration).
 - **OPEN GOALS:** B-G1..B-G4, C-G1..C-G2 as listed above.
 
+---
 
 # FILE: docs/agent_routeC10_report.md
 
@@ -35171,6 +35285,7 @@ remains **GOAL** if wanted.
    checks, and exact next-level Basilica second-derived data showing the
    failure of the `log|G_n''|=o(2^n)` trend continues through level 5.
 
+---
 
 # FILE: docs/agent_routeC11_report.md
 
@@ -35479,6 +35594,7 @@ factor recurrence would still give `log2|G_n''|>=c 2^n` with `c>0`.
    derived layers, and an all-`n` Basilica second-derived lower bound
    conditional on the standard weak-branch property.
 
+---
 
 # FILE: docs/agent_routeC12_report.md
 
@@ -35825,6 +35941,7 @@ Status summary:
    second-moment H2-o criterion, an optimal solvable `o_N=2` inner-defect
    family, and an unconditional all-`n` Basilica weak-branch proof.
 
+---
 
 # FILE: docs/agent_routeC13_report.md
 
@@ -36059,6 +36176,7 @@ Status summary:
    beyond `B_8` Basilica were attempted.
 7. **No closure.** C-MH1', C-MH2a and C-MH2b remain open.
 
+---
 
 # FILE: docs/agent_routeC14_report.md
 
@@ -36256,6 +36374,7 @@ No proof that (5) holds is obtained; **GOAL**.
    open; all new claims are conditional/computational except C14-1 and
    the elementary C14-2 deduction.
 
+---
 
 # FILE: docs/agent_routeC15_report.md
 
@@ -36450,6 +36569,7 @@ The existing status is unchanged:
    computation were performed.
 6. **No closure.** C-MH1', C-MH2a and C-MH2b remain open.
 
+---
 
 # FILE: docs/agent_routeC16_report.md
 
@@ -36628,6 +36748,7 @@ lower-central factors is obtained; **GOAL**.
    were sub-second. No higher-order search was attempted.
 7. **No closure.** C-MH1', C-MH2a and C-MH2b remain open.
 
+---
 
 # FILE: docs/agent_routeC17_report.md
 
@@ -36828,6 +36949,7 @@ compactness argument replaces the missing uniform estimates.
    mixed H2-o criterion; lower-central factor sizes remain open; no
    finite-state realization of C12-3. No shared docs and no closure.
 
+---
 
 # FILE: docs/agent_routeC18_report.md
 
@@ -36989,6 +37111,7 @@ condition.
    factors and finite-state realization of C12-3 remain open; no shared
    docs were edited.
 
+---
 
 # FILE: docs/agent_routeC19_report.md
 
@@ -37180,6 +37303,7 @@ pass. The quotient-separation caveat of C17/C18 remains:
    abelian subgroups at orders `256/512/243/81` took ~8.5 s total;
    exact but tiny levels only. No asymptotic conclusion is drawn.
 
+---
 
 # FILE: docs/agent_routeC20_report.md
 
@@ -37658,6 +37782,7 @@ obstruct naive product towers; no construction is known. **GOAL**.
    resolved `o=4` sub-question and the new C20-1/C20-2 structural
    reductions.
 
+---
 
 # FILE: docs/agent_routeC21_report.md
 
@@ -38095,6 +38220,7 @@ computation; and C11-1's kernel-ball count condition remains open.
    small word-pair BFS), single-threaded, total ~3.2 s; no shared docs
    were edited.
 
+---
 
 # FILE: docs/agent_routeC22_report.md
 
@@ -38693,6 +38819,7 @@ rigorous all-`n` upper bound (23) tends to 1.
    lower-central strata and C12-3 are unchanged GOAL; the depth-10
    `B_8` separation remains conditional on C5-5.
 
+---
 
 # FILE: docs/agent_routeC23_report.md
 
@@ -39137,6 +39264,7 @@ No new proof was obtained; all remain **GOAL**:
    (~a few hundred MB); all runs single-threaded with `nice -n 10`, total
    ≈58 s.  No level-6 or higher BFS was attempted.
 
+---
 
 # FILE: docs/agent_routeC24_report.md
 
@@ -39296,6 +39424,7 @@ particular, the gate remains **GOAL**, not proved and not refuted.
 5. No computation or scripts were used in this report; all cited
    numerical values are from C22/C23.
 
+---
 
 # FILE: docs/agent_routeC25_report.md
 
@@ -39387,6 +39516,7 @@ a positive exponential defect rate; the old `A_n`-only margin `3/8-7/24=1/12` ri
 - **FAILED / OPEN:** algebraic peeling all-`n` average bound; quotient transfer-operator spectral bound; positive-density bad-pair obstruction; centralizer-coset ball access; `A_k` ball inclusion at `k≥6`; nonabelian proper `A` center; H2/H2-o; C12-3.
 - **Audit:** induction counts use C22 S2 equal-`b` and S3 diagonal `D`; alternating `γ_m` ((5)) is forced by C22 eq. (5) and checked at `m=4,5,6`. `C^N` is taken in `N_n`, not `G_n`; the larger `C_{G_4}` (128) enters only via sections at the next level. No claim that C-MH2a is closed is made.
 
+---
 
 # FILE: docs/agent_routeC26_report.md
 
@@ -39499,6 +39629,7 @@ C25's only all-`n` word-metric lemma is monotonicity `lambda_n^B>=lambda_{n-1}^B
 - **FAILED / NO RESULT:** uniform bounded excess in `C^N_n` (`e_6^{00}>=16` via `w_5`); positive-density obstruction; localization bound for `tau_m`; all-`n` `lambda_n`; C-MH2a closure.
 - **Audit caveats:** (i) Eq. (1) uses `beta(u)=beta(v)` as recalled from C22 and matches all C25 parity factors; (ii) `rho_m` alternates `a`/`b` because generators swap under sections; (iii) centrality of `A_n` in `C^N_n` is needed for the quotient; (iv) the sum (9) omits ancestor embedding and is not a word-length bound; (v) no claim is made that `mu_n^0/2^n<1` is true/false or that centralizer-coset ball access fails.
 
+---
 
 # FILE: docs/agent_routeC29_report.md
 
@@ -39673,6 +39804,7 @@ access was found.
   have room for such a gap. (v) No claim is made that the local `2^{k/2}` scaling is
   proved, or that C-MH2a fails.
 
+---
 
 # FILE: docs/agent_routeC2_report.md
 
@@ -39878,6 +40010,7 @@ These support RC2-4/5; they do not prove any positive Route C growth.
   >= e^{cR_j}`), including MH1-MH3; this is the exact Route C bridge
   remaining.
 
+---
 
 # FILE: docs/agent_routeC30_report.md
 
@@ -40037,6 +40170,7 @@ so full coset mixing does not lower the base mean. No mixed choice helps.
   (iv) Monte-Carlo recursion is finite-sample noise only. (v) No shared docs
   edited; no G5 BFS or G6+ search run.
 
+---
 
 # FILE: docs/agent_routeC31_report.md
 
@@ -40111,6 +40245,7 @@ Let `w in St_B(10)` be nonidentity minimal. Faithful tree action gives a least l
 - **COMPUTATIONAL CERTIFICATE:** `lambda_9=16` via depth-8/9 meet-in-the-middle (`13,120` words, `7543` actions; no nonidentity `K_9` word length `<=15`; `a^{16} in K_9`, `b^{16} in K_10`).
 - **GOAL:** all-`n` exact `lambda_n` (`n>=11`, especially shorter `B'`-word at `n=11`); remaining C-MH1'/C-MH2 components.
 
+---
 
 # FILE: docs/agent_routeC32_report.md
 
@@ -40272,6 +40407,7 @@ model would not refute variance `(2)`, and success would not prove it.
   shows constants matter. (iv) The ideal variance recursion is unproved and
   its `S39` growth cannot be reported as an actual counterexample.
 
+---
 
 # FILE: docs/agent_routeC33_report.md
 
@@ -40362,6 +40498,7 @@ Audit points:
 3. The depth-2 ternary involution does not extend to depth 3 in the five natural states tested; this is computational failure, not an impossibility theorem.
 4. All GAP/Python runs respected the light budget (order <=512 groups, <=27-point permutation closures, short timeouts). C-MH2b remains OPEN.
 
+---
 
 # FILE: docs/agent_routeC34_report.md
 
@@ -40443,6 +40580,7 @@ The exponential-`[A:Z(A)]` case remains **GOAL**: (7) loses an exponential facto
 - **GOAL:** all-`n` ball access for `F_n` and the abelian center subgroup; exponential-`[A:Z]` nonabelian case; any nonabelian ratio beating `1/8`; H2/H2-o; closure of C-MH2a.
 - **Audit caveats.** (1) C34-1 uses only C22 S3 iterated and C22/C25 base facts `|N_4|=2^8`, `|Z(N_4)|=4`, `A_4` abelian order `2^6`. (2) C34-2 relies on C25's two-coset description and `E_n` recurrence as recalled in C26 and the C-MH2a row; root-swap exclusion uses `|A_{m-1}^mix|/|A_{m-1}|=4`, and parity matches C26's `gamma_m` coordinates. If a recalled C25 fact were misstated, (3)-(4) would be conditional, but no new hypothesis is introduced here. (3) (6) is finite-level only, not an all-`n` ball estimate; no claim is made on asymptotic ball fraction of `F_n`. (4) No claim is made that no nonabelian `A` beats `1/8`; only that the exhibited tower matches the abelian `1/8` global rate and bounded-`[A:Z]` nonabelian defects reduce to abelian centers. (5) No shared docs edited; no new files except this report; run time negligible.
 
+---
 
 # FILE: docs/agent_routeC35_report.md
 
@@ -40619,6 +40757,7 @@ Thus `diam(K_n)<=2^n` holds at `n=3,4`; at `n=4` the ball of radius `C2^{n-1}=8`
 - **H2/H2-o:** prove (or refute) the kernel-ball entropy saturation `log_2|K_n cap B_{C2^{n-1}}|=r_n-o(2^n)` for some `C` (equivalently `q_n(C2^{n-1})>=2^{-o(2^n)}`), using the recursive pair structure (8) and the word-metric distortion of `psi_n^{-1}`; for constant H2 need summable deficits `q_k->1`. This same lift distortion is the metric input missing in both attempts.
 - **Beyond λ_n:** C-MH2a/C-MH2b ball access and centralizer-coset criteria remain as in C25/C34; C35-5 gives a general kernel-entropy reformulation of H2/H2-o but does not supply the Basilica bound or obstruction.
 
+---
 
 # FILE: docs/agent_routeC36_report.md
 
@@ -40922,6 +41061,7 @@ a finite-state level quotient remains **GOAL**.
 
 No shared docs edited. C-MH2b remains **OPEN**.
 
+---
 
 # FILE: docs/agent_routeC37_report.md
 
@@ -41174,6 +41314,7 @@ so `K_n` ball entropy cannot be identified with `C^N_n` ball access.
 - **C-MH1'**: H_lift/kernel saturation and C35-5 remain open and separate;
   no new metric input for `lambda_n` or kernel-ball entropy was obtained.
 
+---
 
 # FILE: docs/agent_routeC38_report.md
 
@@ -41331,6 +41472,7 @@ For a one-coordinate element `w in B'\cap K_m` with sections `(1,u)`, the first 
 - **(H_lift):** open for odd `m>=9` (and already at `m=9`: target `C_9=34`, current `22<=beta_9<=34`; at `m=11`: target `C_11=66`, current `32<=beta_11<=66`). C38-2 shows explicit words of displayed length `C_m`, so a counterexample would have to be a shortening in `B` of this or another one-coordinate word.
 - **Kernel-ball entropy saturation / H2/H2-o:** unchanged and open; C35-5 still reduces it to `log_2|K_n cap B_{C2^{n-1}}|=r_n-o(2^n)` (or summable deficits for constant H2).
 
+---
 
 # FILE: docs/agent_routeC3_report.md
 
@@ -41784,6 +41926,7 @@ the standard quotient normal form (verified computationally only for
   collision/chief-layer/class-function exponential inequalities
   (MH2a/b), with geometric promotion already proved.
 
+---
 
 # FILE: docs/agent_routeC4_report.md
 
@@ -42205,6 +42348,7 @@ metabelian in several cases.
   structural proof of NF-n for the C3 lamplighter; closure of
   C-MH1'/C-MH2a/C-MH2b.
 
+---
 
 # FILE: docs/agent_routeC5_report.md
 
@@ -42603,6 +42747,7 @@ is uncontrolled, complementing C5-3.
   collision/chief-layer term or finite-state obstruction; closure of
   C-MH1'/C-MH2a/C-MH2b.
 
+---
 
 # FILE: docs/agent_routeC6_report.md
 
@@ -42895,6 +43040,7 @@ exponential classes with subexponential fusion.
   finite-state nonabelian/unipotent layer with exponential collision term
   and subexponential max fibre; closure of C-MH1'/C-MH2a/C-MH2b.
 
+---
 
 # FILE: docs/agent_routeC7_report.md
 
@@ -43172,6 +43318,7 @@ cannot work without a chief-series refinement. **GOAL.**
   subexponential `M_Q`; supercritical layers with rank superlinear in
   `n` or growing exponent; closure of C-MH1'/C-MH2a/C-MH2b.
 
+---
 
 # FILE: docs/agent_routeC8_report.md
 
@@ -43799,6 +43946,7 @@ they illustrate the looseness but are not asymptotic lower bounds.
     condition `log|G_n''|=o(R)` plus H3/H4 growth, but none of these
     proves that condition or the exponential-growth metric hypotheses.
 
+---
 
 # FILE: docs/agent_routeC9_report.md
 
@@ -44174,6 +44322,7 @@ at `n=5,10,20`), linear in `n=Theta(R)`, hence exponential in `R`.
    branch towers, a ball-local sharpening of the chief-layer bound,
    and a correction to the supercritical exponent range.
 
+---
 
 # FILE: docs/agent_routeD10_report.md
 
@@ -44351,6 +44500,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD10_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD10_report.md`
 
+---
 
 # FILE: docs/agent_routeD11_report.md
 
@@ -44516,6 +44666,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD11_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD11_report.md`
 
+---
 
 # FILE: docs/agent_routeD12_report.md
 
@@ -44683,6 +44834,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD12_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD12_report.md`
 
+---
 
 # FILE: docs/agent_routeD13_report.md
 
@@ -44864,6 +45016,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD13_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD13_report.md`
 
+---
 
 # FILE: docs/agent_routeD14_report.md
 
@@ -45156,6 +45309,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD14_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD14_report.md`
 
+---
 
 # FILE: docs/agent_routeD15_report.md
 
@@ -45400,6 +45554,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD15_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD15_report.md`
 
+---
 
 # FILE: docs/agent_routeD16_report.md
 
@@ -45750,6 +45905,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD16_dc.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD16_report.md`
 
+---
 
 # FILE: docs/agent_routeD17_report.md
 
@@ -46019,6 +46175,7 @@ type-poorness obstruction beyond the multiset wall is proved here.
   -> `output/routeD17_dc.json` (Basilica C12 identity re-check;
   multiset toy counts; D-C status).
 
+---
 
 # FILE: docs/agent_routeD18_report.md
 
@@ -46424,6 +46581,7 @@ obstruction beyond the known ones were obtained.
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD18_report.md`
   (this file).
 
+---
 
 # FILE: docs/agent_routeD27_report.md
 
@@ -46506,6 +46664,7 @@ The Bass–Serre calculation did not yield a classical ping-pong on the ternary 
 - Functions/definitions reused: `/home/pedro/Documents/code/geometry_cohomology_gap/scripts/routeD18_a2t.py` (`gen_states`, `state_section`, `state_root`, `ROOTS`, `SEC_S`, `EL_S`), output `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD18_a2t.json` (per-length scan, k≤28).
 - All Route D27 checks were short inline Python using those functions; no new output file was created. D27-1..3 are algebraic proofs; D27-4 and orbit/order data are computational/GOAL.
 
+---
 
 # FILE: docs/agent_routeD28_report.md
 
@@ -46581,6 +46740,7 @@ By D27-3, a nontrivial kernel element of `A→G` would give a nonempty reduced `
 - The final D-A′ conclusion is conditional only on the prior all-`n` reductions D27-1..3 and D18-2, not on finite-level computations.
 - **Status:** D27-4 is now **PROVED**; D28-2 and the positive `a2t_a15` D-A′ conclusion are **PROVED UNDER D27/D18 HYPOTHESES** (which are themselves recorded as PROVED in the ledger). No unresolved mathematical step remains inside D28.
 
+---
 
 # FILE: docs/agent_routeD29_report.md
 
@@ -46639,6 +46799,7 @@ No proof of (3) was obtained; it is essentially D-C localized. Without finite-in
 ## 5. Reproducibility
 Only inline Python was used (no new scripts/output written): section recursion for `A,B,C`, verification of `T=BC^{-1}`, `P=CA^{-1}=(T,1)`, and recursive order computation reproducing `q_1..q_6` orders and `A_n` orders through level 15. All computations single-threaded, `nice`, short timeouts.
 
+---
 
 # FILE: docs/agent_routeD2_report.md
 
@@ -47111,6 +47272,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD2_support_routing.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD2_reduction_audit.json`
 
+---
 
 # FILE: docs/agent_routeD30_report.md
 
@@ -47190,6 +47352,7 @@ For a vertex `v` and level `n>|v|`, let `R_n(v)≅rist_{G_n}(v)` be the elements
 
 **Status summary.** D30-1/D30-2: **PROVED** (conditional structural lemma). Scan results: **COMPUTATIONAL** only. General finite-state D-A′ and the lifting/structure gaps M1, M2, L1, L2: **GOAL/OPEN**. Stopped after three attempts; no rigorous route to the general theorem was found.
 
+---
 
 # FILE: docs/agent_routeD31_report.md
 
@@ -47308,6 +47471,7 @@ Consequently, to close D-C one must still prove **local H5**: if `K` is non-virt
 
 All experiments were inline Python (no files): recursive binary permutation model for `A,B,C`; exact `g` section word `CBABBC^{-1}B^{-1}A^{-1}B^{-2}`; verification of the D18 section word; support-depth scan at `D=16`; cycle-type and commutator computations at `D=13,15`; BFS alphabets at `D=11`; `P_m` telescoping budget test at `D=11`. Total runtime a few seconds single-threaded under `nice -n 10`.
 
+---
 
 # FILE: docs/agent_routeD32_report.md
 
@@ -47425,6 +47589,7 @@ Thus `R_n(0)≠1` for every `n≤10`, even though `rist_G(0)=1`. This rules out 
 - **M2.** Given binary finite-state self-similar `G` with finite rigid stabilizers and `K_0=K_1=G`, rule out non-solvable non-VF `G`. Trivial level-1 rigid reduces `G` to `S≅G` index 2, forcing zero Euler characteristic/all L² Betti vanish and an injective index-2 endomorphism; `F_2×Z` shows abstract obstructions stop there. Finite nontrivial `R_i` cases need a separate finite-kernel argument.
 - **L1.** For finite-state level-transitive `G`, prove or refute: infinite `\hat R(v)` implies infinite discrete `rist_G(v)`. Need either a cofinal compatible-lifting theorem or a finite-state group with finite discrete rigid and infinite `\hat R` (Bellaterra has trivial discrete rigid and `R_n≠1` through `n=10`, but its inverse limit is undecided; lamplighter has infinite trivial levels in range `n≤9`, consistent with `\hat R=1`).
 
+---
 
 # FILE: docs/agent_routeD33_report.md
 
@@ -47542,6 +47707,7 @@ This proves a general support-filtration commutator theorem explaining D31-1: fo
 
 Inline Python only: formal free-word section calculator for `a=(1,b)sigma,b=(1,a)` (root-section equality checks for all D33-5 identities); finite permutation model of Basilica at levels `2..8` for corroboration and level-4 subgroup checks; no scripts/output files written. Total runtime <1 s, single-threaded, `nice -n 10`.
 
+---
 
 # FILE: docs/agent_routeD34_report.md
 
@@ -47655,6 +47821,7 @@ C36-2/3 proves that in a tree-aligned chief layer with a ball-addressable two-co
 
 Light inline Python only: formal sections in `C_3*C_3` for the GS3 `p=3` supported commutator (reduced length 14) and in `C_2*C_2*C_2` for the three Hanoi branch witnesses; depth-2 Hanoi permutation check (`|H_2|=648`). No files or shared docs written; no heavy BFS/GAP.
 
+---
 
 # FILE: docs/agent_routeD35_report.md
 
@@ -47745,6 +47912,7 @@ Hanoi3 and `a3_094` were not reached because Attempts 1-2 already produced the c
 
 All computation was inline, single-threaded Python (numpy for finite permutation checks; recursive symbolic section cycle-type calculators with `lru_cache`; level degrees: GS3 `3^6=729` verification and symbolic depth 40; Basilica `2^8=256` verification and symbolic depth 32; no GAP, no heavy BFS beyond level-8 quotient up to word length 14). No shared docs edited; only this report written.
 
+---
 
 # FILE: docs/agent_routeD36_report.md
 
@@ -47807,6 +47975,7 @@ If **D36-H** (`μ` halves every ≤3 splits, or any logarithmic height bound for
 
 Single-threaded inline Python only: exact recursive cycle-type calculator and descriptor recursion; enumeration of canonical cyclic/dihedral words up to `L=12`; positive words up to `L=18`; count-split DP to mass `26`; random fuzz length `≤50`. No heavy BFS/GAP; no shared docs written.
 
+---
 
 # FILE: docs/agent_routeD37_report.md
 
@@ -47962,6 +48131,7 @@ D35-6 records (literature): Basilica `B` has exponential word growth (Grigorchuk
 
 All computations were inline, single-threaded Python (`nice -n 10`), no files/scripts written outside this report, no heavy BFS/GAP. Key tested quantities: section arithmetic, Lemma C exhaustive/random, Φ drop exhaustive/block random, explicit μ counterexample trace.
 
+---
 
 # FILE: docs/agent_routeD38_report.md
 
@@ -48014,6 +48184,7 @@ Counts: 6 + 8 + 2 = 16. **No listed infinite group is neither VF nor VS.** Hence
 
 **Status summary.** 3-state binary trivial-`Rist_G(1)` stratum: **PROVED UNDER LITERATURE HYPOTHESES (D-A′ positive)**. General D-A′: **GOAL/OPEN**. No shared docs modified.
 
+---
 
 # FILE: docs/agent_routeD39_report.md
 
@@ -48133,6 +48304,7 @@ For levels 2 and 3 total quotient class counts are `5` and `13`. Each quotient c
 
 All computations were inline, single-threaded Python (bytes permutations up to level 4; exhaustive canonical-tree enumeration for positive words up to length 14; memoized section recurrence). No GAP, no heavy BFS, no files written except this report. Runtime under a few seconds per script; the level-5 quotient was recognized as order `2^23` and skipped to keep the desktop light.
 
+---
 
 # FILE: docs/agent_routeD3_report.md
 
@@ -48457,6 +48629,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD3_intransitive.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD3_report.md`
 
+---
 
 # FILE: docs/agent_routeD40_report.md
 
@@ -48609,6 +48782,7 @@ which implies `f_B(R) >= exp(c R)` for all `R` with some absolute `c>0` (take `c
 
 All computations were inline single-threaded Python with exact integers; no GAP, no heavy BFS. Main checks: brute enumeration of `S°` and `T` collisions up to R=10; recurrence vs brute through R=11; base check for D40-7 across `59<=R<=119`; exact recurrence iteration to R=130 for growth diagnostics.
 
+---
 
 # FILE: docs/agent_routeD41_report.md
 
@@ -48702,6 +48876,7 @@ All on the binary tree, single nonidentity section per generator, finite-state.
 3. **Single-ray classification.** Prove exponential conjugacy growth or find class-poor behavior for odd `F_k` (`k≥3`) and ternary single-ray variants; all currently open. A class-poor candidate, if any, must avoid the root-permutation conjugate-pair mechanism and the degenerate collapses D41-5.
 4. **Ternary/single-ray p-ary with other `σ` actions**: untested beyond the p-Basilica convention.
 
+---
 
 # FILE: docs/agent_routeD42_report.md
 
@@ -48815,6 +48990,7 @@ Explicit constant: `c0=(log 2)/8≈0.08664`.
 3. Update shared ledger/docs (not edited here): close the D41 open item; record D42-1..4; D40-8 remains withdrawn as written but its conclusion is re-proved by a different invariant.
 4. No Basilica obstruction to T remains. Separate p-Basilica/other candidate questions are outside this target.
 
+---
 
 # FILE: docs/agent_routeD43_report.md
 
@@ -49014,6 +49190,7 @@ Applications: `G_p=Bas_2(O_p)` satisfies the criterion with `p` replaced by tree
 
 - J. M. Petschick, K. Rajeev, *On the Basilica operation*, Groups Geom. Dyn. 17 (2023) 331–384, arXiv:2103.05452, https://ar5iv.labs.arxiv.org/html/2103.05452 (definitions of `Bas_s(G)`, `O_m^d`, `Bas_s(O_m^d)`, abelianization and word-growth statements).
 
+---
 
 # FILE: docs/agent_routeD44_report.md
 
@@ -49212,6 +49389,7 @@ No class-poor candidate is found. The new `(27,3^8)` ternary family is the main 
 
 - D43/D42/D41/D40/D37/C38 reports and Petschick–Rajeev, *On the Basilica operation*, arXiv:2103.05452 (definitions of `Bas_s(G)`, `O_m^d`).
 
+---
 
 # FILE: docs/agent_routeD45_report.md
 
@@ -49373,6 +49551,7 @@ Thus the naive full-pair protocol is obstructed (synchronized `g3` pairs drain o
 
 - D41–D44 reports and ledger rows; trivial wreath recursion algebra; light exact Python computations (all scripts in `/tmp`, none added to the repo).
 
+---
 
 # FILE: docs/agent_routeD46_report.md
 
@@ -49455,6 +49634,7 @@ D44-4 listed 16 ternary cases with level orders `3,81=3^4,2187=3^7`; D46 rescan 
 3. Four ternary `(81,2187)` cases isomorphic to `a=(1,1,a)σ, b=(1,1,a)σ^2`: settle virtual abelianity/polynomial growth or exponential conjugacy growth.
 4. `Bas_s(O_m^d)`, `d>1` unchanged by this route.
 
+---
 
 # FILE: docs/agent_routeD47_report.md
 
@@ -49625,6 +49805,7 @@ Single-threaded GAP/Python checks, consistent with the proof:
 - Odd single-ray `F_k`, `k>=3`, is **closed**: isomorphic to Basilica, exponential conjugacy growth `f_{F_k}(R)>=2^{R/8}` for `R>=8`, `F_k^{ab}≅Z^2`.
 - Unchanged from D46 and outside this target: generalized `Bas_s(O_m^d)` with `s>2` or `d>1`; the four remaining ternary `(81,2187)` cases; and unrelated Route D/GS3 items.
 
+---
 
 # FILE: docs/agent_routeD48_report.md
 
@@ -49750,6 +49931,7 @@ matching `3^{3n-2}` at these levels. The subgroup `K_n=<c0,c1,c2>` has order `3^
 
 - D42–D47 reports and ledger rows; wreath-product recursion from D44-2/D45; light single-threaded Python/sympy and GAP checks only, scripts under `/tmp`, none added to the repository.
 
+---
 
 # FILE: docs/agent_routeD49_report.md
 
@@ -49879,6 +50061,7 @@ All computations exact, single-threaded, scripts in `/tmp`.
 
 - D41-D45 and D48 reports; ledger rows D42-D48; wreath recursion D44-2/D45; light exact Python and GAP computations only.
 
+---
 
 # FILE: docs/agent_routeD4_report.md
 
@@ -50162,6 +50345,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD4_section_pro2.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD4_report.md`
 
+---
 
 # FILE: docs/agent_routeD50_report.md
 
@@ -50264,6 +50448,7 @@ The general `T` formula and weighted-cycle critical exponent were proved; full l
 2. Extend the segment criterion or a block/macro-word construction to iterate across all four composition phases; the zero-coordinate obstruction forces an all-positive base.
 3. General `Bas_s(O_m^d)`, `d>1`: attack the critical exponent `m^{1-(d-1)/(sd)}` or find a collapse; no reduction `d>2` to `d=2` known.
 
+---
 
 # FILE: docs/agent_routeD51_report.md
 
@@ -50345,6 +50530,7 @@ All numbers above count cyclic necklaces/words; they do not yet account for poss
 2. General `Bas_s(O_m^d)`, `d>1`: no reduction to `d=2`; critical exponent `m^{1-(d-1)/(sd)}` is lower for `d>2`, but multi-coordinate synchronization is stronger. Concrete restricted lifting or class-poor proof remains open.
 3. Establish whether distinct necklaces in these positive-word families can be conjugate in `Bas_2(O_2^2)` (needed to convert any future pair-count into a conjugacy-class lower bound).
 
+---
 
 # FILE: docs/agent_routeD52_report.md
 
@@ -50418,6 +50604,7 @@ All exact, single-threaded scripts under `/tmp`; not used as infinite obstructio
 - D. Francoeur, *On maximal subgroups of infinite index in branch and weakly branch groups*, J. Algebra 560 (2020), arXiv:2004.01696 (Theorem 4.10).
 - D42–D51 reports and ledger rows; local exact scripts `/tmp/d52_*`.
 
+---
 
 # FILE: docs/agent_routeD53_report.md
 
@@ -50686,6 +50873,7 @@ Exhaustive check of all reduced root-fixing words of length `≤13` in the exact
 
 Scripts (temporary, single-threaded Python, no shared docs changed): `/tmp/d53/explore.py` (depth-4 tree group ops and generator checks), `/tmp/d53/symbolic.py` (free-product section transducers verified against tree ops), `/tmp/d53/abimage.py` + `/tmp/d53/check_W.py` (code spans and membership checks), `/tmp/d53/gs3_L_bfs.py` (minimal St-factor word for `(t,t,t)`), `/tmp/d53/gs3_minquot.py` and `/tmp/d53/hanoi_minquot.py` (finite-quotient exclusion certificates at minimal parent lengths), `/tmp/d53/hanoi_diag.py` (diagonal search), `/tmp/d53/hanoi_nocancel_lang.py` + `/tmp/d53/hanoi_ratio.py` (cancellation-free automaton counts/growth), `/tmp/d53/hanoi_clique4.py` (max clique at `L=4`), `/tmp/d53/kinv_ab.py` (refined `K_n` counts). No heavy GAP/BFS; all runs kept single-threaded and light.
 
+---
 
 # FILE: docs/agent_routeD54_report.md
 
@@ -50909,6 +51097,7 @@ Lamplighter note: D32 and the earlier GAP data give `|R_n|=1` at `n=4,6,7,8,10,1
 - **D54-2/scale-invariance obstruction** feeds Route A/D scale-invariant group analyses: normal self-copy chains imply virtual abelianity (van Limbeek), while non-normal iterates are the only escape; this is a general diagnostic for any finite-index self-embedding mechanism (D38 scale-invariant list, M1 finite-index, M2).
 - **Finite-normal exclusion** also constrains Route B/C product-cube constructions with finite kernels: in a binary `K=G` level-transitive self-similar ambient group, no nontrivial finite normal factor can supply a cheap independent finite layer.
 
+---
 
 # FILE: docs/agent_routeD55_report.md
 
@@ -51473,6 +51662,7 @@ Temporary single-threaded Python scripts (no shared files edited):
   read the classification tables and numbering; no code was executed
   from it.
 
+---
 
 # FILE: docs/agent_routeD56_report.md
 
@@ -51786,6 +51976,7 @@ Light single-threaded Python scripts in `/tmp/d56` (reusing `/tmp/d53` symbolic 
 
 No heavy GAP/BFS; all runs bounded and single-threaded.
 
+---
 
 # FILE: docs/agent_routeD57_report.md
 
@@ -52104,6 +52295,652 @@ No restricted lifting construction or class-poor proof is obtained for `d>2`. No
 
 All computations used exact single-threaded Python under `/tmp/d57` (`core.py`, `invariants.py`, `lifts.py`, `sigcompat.py`, `signedcore.py`, `reverse_signed.py`, `general_ab.py`, `phase2_24411.py`), plus finite action checks through tree level 4 only. No GAP, no heavy BFS, no shared doc edits.
 
+---
+
+# FILE: docs/agent_routeD58_report.md
+
+---
+
+# Route D58 report: D-A′ — 4-state binary trivial-rigid / essentially-free stratum (2026-12-20)
+
+Scope: focused Route D task **D58** on universal gate **D-A′** (finite rigid stabilizers ⇒ virtually free or virtually solvable inside finite-state/fixed-alphabet level-transitive groups). Read `docs/cross_route_transfer_matrix.md`, `docs/strategic_research_frame_2026-12-20.md`, `docs/route_recovery_plan_2026-12-20.md`, `docs/agent_routeD38_report.md`, `docs/agent_routeD32_report.md`, `docs/agent_routeD54_report.md`, and the D-A′/D38/D54 ledger rows. No shared docs edited; only this report written. All computations were light, single-threaded, inline Python/NumPy (bounded symmetry/minimization scans; exact finite-tuple word checks; finite quotient orders through level 6 via small permutation groups); no GAP, no heavy BFS, no parallel agents. Labels used: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **COMPUTATIONAL**, **COMPUTATIONAL CERTIFICATE**, **REFUTED**, **GOAL/OPEN**.
+
+**Headline.** General D-A′ remains **OPEN**; no counterexample and no new certified non-VF/non-VS group was found in the 4-state binary trivial-`Rist(1)` stratum. We exhaustively reduced the raw 4-state binary invertible automata space (`32^4 = 1,048,576`) under minimization/symmetry/algebraic rigid-witness filters and then analyzed the remainder:
+
+- Out of the 7,276 symmetry classes of minimal 4-state nontrivial binary automata, **7,062 canonical classes are PROVED to have nontrivial `Rist_G(1)`** (272 by the exact local trivial-section test plus 6,790 by exact algebraic rigid-stabilizer certificates/free-section Schreier-product searches; all eliminations are sound by an exact word-identity criterion). This leaves **214 canonical minimal-4 classes** not eliminated, corresponding to `214` automaton actions (with multiplicities in the raw space recorded below).
+- Among the 214 not eliminated, **62 are PROVED abelian** by exact commutator word identities (finitely generated abelian ⇒ polynomial growth, outside T; virtually solvable/VS for D-A′).
+- **29 canonical classes are bireversible** (standard binary condition checked computationally); by Grigorchuk–Savchuk Prop. 3.9 + Prop. 3.7 all 29 are **PROVED UNDER LITERATURE HYPOTHESES to satisfy `Rist_G(1)=1`** (essentially free). Of these, 21 are nonabelian; **6 nonabelian bireversible classes are computationally identified with published groups**: two with `F_4`, three with `C_2*C_2*C_2*C_2` (one being Savchuk–Vorobets `B_4`), and one with the rank-two lamplighter `(C_2)^2 wr Z` (Ahmed–Savchuk). Thus 6 + 62 = 68 canonical classes are positively ruled out from T/D-A′ as VF/VS (and outside T by D3/D4 or polynomial growth).
+- Exact open remainder: **15 nonabelian bireversible classes** (trivial `Rist(1)` proved, abstract group type still open) and **131 nonabelian non-bireversible classes** (no rigid witness found by our certified searches, but neither trivial `Rist(1)` nor a group classification is proved). The 131 include 3 non-level-transitive nonabelian automata; the 15 include 4 very high finite-quotient-growth bireversible classes whose group type is open. No new non-VF/non-VS candidate is certified; no false extension to arbitrary 4-state or `d≥3` is made.
+
+Caponi's thesis metadata and abstract were verified (USF Scholar Commons/CORE/Semantic Scholar), but the PDF itself was **not accessible** (Cloudflare HTTP 403 on all bitstream/CORE download URLs); therefore his tables of finite groups/abelian classes were **not** extracted or used for proofs. All 4-state counts below are our independently reproducible scope under the exact conventions in §2; the one-class 3-state calibration discrepancy is recorded in §6.
+
+---
+
+## 1. Literature statements used and access audit
+
+### 1.1 Grigorchuk–Savchuk (arXiv:1212.0605) — **PROVED UNDER LITERATURE HYPOTHESES**
+
+Verified from the ar5iv HTML of `arXiv:1212.0605` (R. Grigorchuk, D. Savchuk, *Self-similar groups acting essentially freely on the boundary of the binary rooted tree*):
+
+- **Prop. 3.7:** for a group generated by a finite automaton acting on the binary tree `T_2`,
+  `(G, ∂T_2) essentially free ⇔ Rist_G(1) = {1}`.
+  Scope: binary alphabet and finite-automaton (finite-state) groups. It does **not** apply to `d≥3` trees, nor to arbitrary self-similar groups, nor to finite-nontrivial rigid stabilizers.
+- **Prop. 3.9:** a group generated by a **bireversible** automaton acts topologically and essentially freely on the boundary. Combined with Prop. 3.7 in the binary finite-automaton setting, this proves `Rist_G(1)=1` for bireversible binary automata.
+- **Theorem 1.1** (3-state binary): 16 isomorphism types among groups generated by ≤3-state binary automata acting essentially freely; D38 already classified all 16 as VF or VS. This report does not re-prove Theorem 1.1.
+- **Mikhailova/Nielsen criterion** (§4 of the paper) and the paper's own caveats: the 3-state classification used 194 minimal-symmetry classes, a Reidemeister–Schreier/Mikhailova reduction, a bounded length-≤5 rigid-stabilizer search, and case-by-case group identifications; it is **not** a general decision procedure for essential freeness.
+
+### 1.2 Caponi thesis and 4-state metadata — **COMPUTATIONAL (access attempt)** / not used as theorem source
+
+- Louis Caponi, *On the Classification of Groups Generated by Automata with 4 States over a 2-Letter Alphabet*, M.A. thesis, University of South Florida, 2014, `https://digitalcommons.usf.edu/etd/4995/`.
+- Landing page and CORE API metadata (`oai:digitalcommons.usf.edu:etd-6191`, CORE records 475176644/477757876) confirm: the thesis partitions `(4,2)`-automata up to **symmetry and minimal symmetry**, completely classifies all **finite** groups generated in this class, lists all classes generating **abelian** groups, and develops a database/routines. The PDF bitstreams (`digitalcommons.usf.edu/context/etd/article/6191/viewcontent/Caponi_usf_0206M_12204.pdf`, `.../etd__4995.pdf`, and CORE download mirrors) returned Cloudflare 403 / "Just a moment..." and were not retrieved. Consequently the finite/abelian tables were not available; no claim here relies on unverified counts.
+- Secondary metadata: Klimann–Picantin arXiv:1411.0158 mentions `7421` non-symmetric 4-state invertible automata (and `7471` non-minimally-symmetric in its introduction); these are not used in our counts because their convention could not be checked against the thesis. A separate mathnet table of automata with no cycles with exit (`4, 102, 4440` for 2/3/4 states) concerns a restricted class and is not our stratum.
+
+### 1.3 Minimal-symmetry convention and calibration — **COMPUTATIONAL**
+
+For binary invertible Mealy automata with states `Q={0,1,2,3}` we encode state `q` by 5 bits `(σ_q, q|_0, q|_1)` with `σ_q∈{0,1}` (root permutation identity/swap) and `q|_i∈Q`. Symmetric transformations used: state permutation `S_4`, alphabet swap `(0↔1)` (swaps both children of every state), and inversion of all generators (`q^{-1}=(q_1^{-1},q_0^{-1})σ` if `σ=1`, else `(q_0^{-1},q_1^{-1})`). Minimization is coarsest bisimulation `q~r ⇔ σ_q=σ_r, q|_0~r|_0, q|_1~r|_1`. Minimal symmetry = canonical form of the minimized automaton under these 96 symmetry transformations.
+
+Calibration on 3-state binary automata (`18^3=5,832` raw): our procedure gives **184** classes whose minimized automaton has exactly 3 states (matching the literature's 194 classes minus its 10 classes of smaller minimized size) and **195** total minimal-symmetry classes versus the literature's **194** (our smaller-size count is 11 vs 10). The exact minimal-3 count agrees; we record the one-class convention difference explicitly and make no claim that our 4-state class count coincides with Caponi's. All proofs below use the raw automata/valid transformations, so this can only over-count classes, not miss an automaton.
+
+---
+
+## 2. Reusable exact criteria
+
+### Lemma D58-1 (exact word identity for finite-state tree automata; binary parity form) — **PROVED**
+
+Let `G` be generated by a finite binary automaton with state set `Q`. Extend the alphabet of symbols to signed states `Q± = {+q,-q}` by defining transitions of `-q` as the inverse state (for `σ_q=0`: `(-q)|_i=-(q|_i)`; for `σ_q=1`: `(-q)|_0=-(q|_1)`, `(-q)|_1=-(q|_0)`; root permutation of `-q` equals `σ_q`). For a word `w` in `Q±`, its section at input path `a∈{0,1}*` is again a word in `Q±` of length `≤|w|` (free reduction of adjacent `e,e^{-1}` is safe). Define
+`word_identity(w)` by BFS over reachable free-reduced section words: if every reachable section word has even parity `Σ_{e in u} σ_e ≡ 0 mod 2` (the root output permutation is trivial at every vertex), return `True`; if some reachable section word has odd parity, return `False`.
+
+Then `word_identity(w)` returns `True` iff `w` acts trivially on the binary rooted tree (i.e., `w=1` in `G`), and `False` iff it exhibits a finite-level vertex where `w` acts nontrivially. Termination is finite because all sections have length ≤`|w|` over `Q±` (state space at most `8^{|w|}`; free reduction shrinks it). For a general `d`-ary invertible automaton the same BFS applies with the product of output permutations in `S_d` required to be identity at every reachable tuple. This is a reusable exact word-problem/certificate tool for small-state automata screens.
+
+*Audit:* The proof uses only that sections of a product of `k` generators are products of `k` sections (each a state of the automaton), and that the action on finite words is faithful for the generated tree automorphism group. No contracting/finite-state extra hypothesis beyond finite automaton is used. The cap in implementation was only used to return inconclusive (`None`), never to claim identity.
+
+### Lemma D58-2 (rigid witness criterion) — **PROVED**
+
+Let `w∈St_G(1)` (root permutation parity even in binary). If one first-level section of `w` is the identity element of `G` (certified by Lemma D58-1) and the other section acts nontrivially on some finite level (certified by finite-level parity BFS), then `w` is a nonidentity element of `rist_G(0)` or `rist_G(1)`, hence `Rist_G(1)≠1`. In particular `G` is outside the trivial-`Rist(1)`/essentially-free stratum. If a section word is freely reduced to the empty word in `Q±`, its identity is automatic without the BFS test.
+
+*Audit:* `St_G(1)` has even root parity; a section identity on one branch means the support lies entirely in the other branch; nontrivial action on a finite level certifies nonidentity in the faithful tree action. Conversely, a finite-level nontrivial action is an exact certificate of nonidentity, not merely a diagnostic.
+
+### Lemma D58-3 (finite abelianity certificate) — **PROVED**
+
+If every commutator `[q_i,q_j]=q_i q_j q_i^{-1}q_j^{-1}` of automaton states satisfies `word_identity([q_i,q_j])=True` (exact, no cap hit), then all generators commute pairwise as tree automorphisms, so `G` is abelian. As a finitely generated abelian group, `G` has polynomial word growth (outside T) and is virtually solvable (D-A′ positive VS). This is an exact finite certificate; no finite-level approximation is used.
+
+---
+
+## 3. Exhaustive reduction of the 4-state binary space
+
+### 3.1 Scope and exact counts — **COMPUTATIONAL**
+
+Raw invertible `(4,2)`-automata: `32^4 = 1,048,576` (`32` choices per state: root permutation and two successor states).
+
+| Stage | Raw automata | Canonical classes under `S_4×S_2×inv` | Label |
+|---|---:|---:|---|
+| All raw automata | 1,048,576 | — | COMPUTATIONAL |
+| All root permutations identity (`σ_q=0`) ⇒ trivial group | 65,536 | 1 | PROVED (trivial) |
+| Nontrivial root action | 983,040 | — | COMPUTATIONAL |
+| Minimal automaton state count 1 (nonzero) | 65,536 | 1,474 | COMPUTATIONAL |
+| Minimal count 2 | 124,928 | 1,880 | COMPUTATIONAL |
+| Minimal count 3 | 205,824 | 2,856 | COMPUTATIONAL |
+| **Minimal count 4 (new 4-state stratum)** | **586,752** | **7,276** | COMPUTATIONAL |
+| Minimal-4 with local trivial-section rigid state | 22,464 | 272 | COMPUTATIONAL CERTIFICATE |
+| Minimal-4 without that local filter | 564,288 | 7,004 | COMPUTATIONAL |
+
+Groups with minimized automaton ≤3 states are already covered by D38 (if trivial `Rist(1)`) or lie outside the trivial-rigid stratum; the 396,288 nonzero raw automata with minimal count ≤3 do not create new 4-state cases. Note that minimal count 4 includes identity states that are referenced by transitions (as in the Bux–Pérez `IMG(z^2+i)` 4-state nucleus and many bireversible 4-state automata); these are genuinely minimal transducer size 4 and are not covered by D38.
+
+### 3.2 Local trivial-section filter (272 classes) — **COMPUTATIONAL CERTIFICATE**
+
+A state `q` acts trivially as a tree automorphism iff no active state (`σ=1`) is reachable from `q` along transitions (`0/1` edges). If an inactive state `q` (`σ_q=0`) has exactly one section state trivial and the other nontrivial, then `q` itself is a nonidentity element of `Rist_G(1)` (acts trivially on one branch). This exact local test eliminates 272 canonical classes (22,464 raw automata). **PROVED** by Lemma D58-2.
+
+### 3.3 Algebraic Schreier/Mikhailova rigid-witness elimination (6,790 more classes)
+
+Let `S=St_G(1)`. Choose an active state `a0`. Reidemeister–Schreier generators of `S` (as words in states/inverses) are:
+- for inactive `x`: `x` and `a0 x a0^{-1}`;
+- for active `x≠a0`: `x a0^{-1}` and `a0 x`;
+- plus `a0^2`.
+At most 7 generators. For each generator `t`, compute its section pair `(t|_0,t|_1)` as signed words. An element of `S` built from a product of these generators whose `0`-section word is free-empty (or exact identity by Lemma D58-1) and whose `1`-section is nontrivial is a rigid witness by Lemma D58-2.
+
+Running this on the 7,004 classes without local trivial-section rigid states gives exact eliminations:
+
+| Search stage (products of Schreier generators / signed letters) | Classes eliminated | Remaining |
+|---|---:|---:|
+| Generator-level empty section / equal-first-section pair (`L1/dup`) | 5,058 | 1,946 |
+| Free-empty first-section products, Schreier length `L=2` | 0 | 1,946 |
+| `L=3` (free-empty, second section nontrivial at level ≤4) | 854 | 1,092 |
+| `L=4` (free-empty, meet-in-middle) | 698 | 394 |
+| `L=5` (free-empty) | 56 | 338 |
+| `L=6` (free-empty) | 15 | 323 |
+| Exact group-identity first section (Lemma D58-1), `L=1` and `L=2` | 27 | 296 |
+| Exact identity, `L=3` | 17 | 279 |
+| Exact identity, `L=4` (level-4 permutation meet-in-middle) | 58 | 221 |
+| Targeted exact `L=5`/`L=6` for high-growth non-bireversible classes | 7 | **214** |
+
+Total: **6,790** of the 7,004 no-local classes are proved to have `Rist_G(1)≠1`; together with the 272 local-rigid classes, 7,062 of the 7,276 minimal-4 canonical classes are proved outside the trivial-rigid stratum. **All eliminations are sound by Lemmas D58-1/D58-2**; the free-empty stage needs no word-identity BFS for that section, only the finite-level nontriviality check on the other section.
+
+**Consistency check — COMPUTATIONAL.** All 29 minimal-4 canonical classes that are bireversible (computed independently from transition bijections, §4.2) survive every elimination stage. Since bireversible ⇒ essentially free (Prop. 3.9), this is a strong check against false elimination. The rank-two lamplighter bireversible automaton and the published free/free-product automata also survive.
+
+**Explicit rigid certificates for the 7 targeted high-growth eliminations — COMPUTATIONAL CERTIFICATE.** Signed state notation `0,1,2,3 = a,b,c,d`; `4,5,6,7 = a^{-1},b^{-1},c^{-1},d^{-1}`. For each listed code the word `W` has even root parity and was verified to have one section exactly identity (Lemma D58-1 BFS returns `True`) and the other section nontrivial at tree level ≤4:
+
+| Canonical code | Explicit word `W` in signed states | `|W|` | Sections |
+|---|---:|---:|---|
+| 3414 | `(2,4,2,0,6,4,6)` | 7 | one identity, other nontrivial |
+| 68892 | `(2,4,6,1,7,0,0,5)` | 8 | one identity, other nontrivial |
+| 68919 | `(0,3,4,7,6,0,0,0,5,4)` | 10 | one identity, other nontrivial |
+| 88188 | `(2,7,0,2,5,5)` | 6 | one identity, other nontrivial |
+| 121149 | `(7,6,1,0,6,1)` | 6 | one identity, other nontrivial |
+| 54735 | `(0,6,3,4,2,0,3,4,4,4)` | 10 | one identity, other nontrivial |
+| 73852 | `(0,1,4,5,2,0,1,4,5,2)` | 10 | one identity, other nontrivial |
+
+(These seven are precisely the seven classes with the largest finite-level quotient growth among non-bireversible survivors; see §4.4.)
+
+---
+
+## 4. Analysis of the 214 remaining canonical classes
+
+After the exact eliminations above, 214 canonical minimal-4 classes remain. Disjoint breakdown: 62 abelian (8 of which are also bireversible), 6 nonabelian bireversible identified with literature VF/VS groups, 15 nonabelian bireversible with open group type, and 131 nonabelian non-bireversible with unresolved `Rist(1)`/group status (62 + 6 + 15 + 131 = 214; the bireversible total is 8 + 6 + 15 = 29).
+
+### 4.1 Exact abelian classes (62) — **PROVED (Lemma D58-3)**
+
+For every one of the 221 classes before the last seven eliminations, all six state commutators were tested by exact `word_identity` (cap 4,000, no cap hits). Exactly **62** canonical classes are abelian (all commutators return `True`); the other **159** are proved nonabelian by a commutator returning `False` (a finite-level witness). None of the 62 are among the last 7 eliminated classes, so 62 of the 214 remain abelian. Consequence: outside T (polynomial growth) and D-A′ positive VS; no further classification is needed for the programme.
+
+### 4.2 Bireversible classes (29) — **COMPUTATIONAL + PROVED UNDER LITERATURE HYPOTHESES**
+
+Using the standard binary bireversible condition — output permutations bijective (automatic), transition maps `q↦q|_0`, `q↦q|_1` bijective, and the inverse/dual condition equivalently the combined map `Q×{0,1}→{0,1}×Q`, `(q,i)↦(σ_q(i),q|_i)` bijective (equivalently `A^{-1}` reversible) — enumeration over all `24×24×16 = 9,216` reversible candidates gives 2,880 raw bireversible automata and **29** canonical minimal-4 classes. All 29 survive every elimination stage, as required by Prop. 3.9 + Prop. 3.7, so all 29 satisfy `Rist_G(1)=1` (PROVED UNDER LITERATURE HYPOTHESES).
+
+Of the 29, 8 are abelian (already in §4.1) and 21 are nonabelian. Six nonabelian classes are computationally matched (canonical code equality) to published automata:
+
+| Canonical code | Published automaton (raw suffix/parenthesized states) | Group | Conclusion |
+|---:|---|---|---|
+| 14323 | Steinberg–Vorobets–Vorobets (`a=(01)(c,b), b=(01)(b,c), c=(01)(d,d), d=(a,a)`) | `F_4` | VF non-solvable; exponential classes D3 |
+| 16245 | Steinberg–Vorobets–Vorobets other admissible choice (`c` inactive, `d` active) | `F_4` | VF non-solvable; D3 |
+| 15189 | Steinberg–Vorobets–Vorobets complement (`a=(c,b), b=(b,c), c=(d,d), d=(01)(a,a)`) | `C_2*C_2*C_2*C_2` | VF non-solvable; D3 |
+| 13298 | same family, other admissible choice | `C_2*C_2*C_2*C_2` | VF non-solvable; D3 |
+| 46066 | Savchuk–Vorobets `B_4` (`a=(c,b), b=(b,c), c=(d,d)σ, d=(a,a)σ`) | `C_2*C_2*C_2*C_2` | VF non-solvable; D3 |
+| 89373 | Ahmed–Savchuk (`a=(b,d)σ, b=(d,b)σ, c=(a,c), d=(c,a)`) | `(C_2)^2 wr Z` (rank-2 lamplighter) | VS solvable; exponential classes D4 |
+
+Labels: the canonical-code matching is **COMPUTATIONAL**; the group identifications and VF/VS conclusions are **PROVED UNDER LITERATURE HYPOTHESES** (Steinberg–Vorobets–Vorobets arXiv:math/0610033; Savchuk–Vorobets J. Algebra 2011; Ahmed–Savchuk arXiv:1802.03695; combined with D3/D4 and Prop. 3.9/3.7).
+
+### 4.3 Open bireversible remainder (15 nonabelian classes) — **GOAL/OPEN**
+
+15 nonabelian bireversible classes are not identified: canonical codes
+`11996, 12029, 14075, 14199, 14291, 16307, 20987, 22011, 24429, 45786, 45910, 48018, 53722, 54746, 56140`.
+All have `Rist_G(1)=1` PROVED UNDER LITERATURE HYPOTHESES. Their abstract group type is open here (no group presentation/counterexample certified). Finite-level diagnostics (COMPUTATIONAL, not all-`n` proof): all 15 are level-transitive through level 4; finite quotient orders `|G_n|` are powers of 2; four codes `14075, 14199, 45786, 45910` have very fast growth with `log_2 |G_n|` for `n=1..6` equal to `[1,3,7,14,26,48]` (level-6 order `2^48`), while the other 11 have smaller patterns such as `o_5,o_6` `512→1024`, `4096→524288`, `2048→16384`, `2048→32768`. These 4 high-growth classes are bireversible and hence trivial-rigid; if any were non-VF/non-VS it would be a D-A′ candidate/counterexample, but no such proof exists and the 4-state free-group/free-product constructions suggest a VF interpretation. No claim of VF/VS is made without proof.
+
+### 4.4 Open non-bireversible remainder (131 nonabelian classes) — **GOAL/OPEN**
+
+These 131 canonical classes were not eliminated by exact rigid witnesses and are not abelian or bireversible. Their exact list:
+`1366 1367 1398 1399 1421 1426 1531 1710 1738 1739 1751 1756 1770 1771 1782 1789 2028 3423 3775 4074 4085 5492 7540 10934 10965 10967 11606 11655 11991 12022 12705 12735 14719 14843 15339 20837 20839 20855 21994 35180 35189 35190 35196 35499 35516 35531 35723 35829 35832 37205 37230 37237 37547 37562 37877 39253 39272 39285 39307 39595 39596 44374 44440 44496 44501 44759 45410 45429 45472 47477 47936 47951 48576 48602 48603 53602 53606 53614 53707 53711 54731 68873 69340 69341 69366 69373 69526 69527 69559 71055 71158 73613 74102 74108 86120 86254 86267 86382 86521 87144 87278 87291 87545 88183 88507 88569 88803 89206 89212 102871 107607 107613 107863 107869 118857 119256 119881 120143 120280 120919 120925 121111 122328 209337 210241 210311 210329 213313 215537 217447 247136`.
+
+Status and diagnostics (all finite-level data are **COMPUTATIONAL**, not proofs of infiniteness/finiteness):
+- `Rist(1)` status: no rigid witness found by exact Schreier-product search through `L=4` plus free-section through `L=6`, and targeted `L=5/6` for high-growth classes; however trivial `Rist(1)` is **not proved** for these 131. Some may still contain a longer rigid relation (outside searched length), some may satisfy `Rist(1)=1`.
+- Level transitivity: 128 of 131 are transitive on level 4; the three non-level-transitive nonabelian codes `3423, 14719, 15339` lie outside the usual level-transitive D-A′ domain (diagnostics: `|G_4|=8`, tiny state-order profiles; finite type unproved).
+- Finite-level quotient diagnostics: 50 of 131 have `|G_6|≤128`; only 4 plateau `|G_6|=|G_5|`; 22 have `|G_6|≥4096`, with largest values at `54735` (removed), `73852` (removed), `35190/35196/35531/35723` (`2^25`), `1710/1738/1739/1770/1771` (`2^17`), `14843/37562` (`2^15`), etc. (codes `54735,73852` and the five earlier high-growth codes were eliminated by explicit exact witnesses in §3.3). Level-4 section-image diagnostic: 123 of 131 have `K_0=K_1=G_3` at level 4; 8 have proper finite-level section image (M1-type proper-`K` diagnostic, not an all-`n` proof). No finite/infinite or solvability classification is asserted from these windows.
+- None of these 131 is proved to be a new non-VF/non-VS group; conversely none is proved VF/VS. This is the exact open finite-state remainder of the 4-state binary trivial-rigid screening.
+
+---
+
+## 5. Ordered campaign for next strata (first entry)
+
+The following ordered plan records exact inputs, criteria to test, and stop rules. Each later report should update this list rather than create a new unordered screen.
+
+1. **Next: 4-state binary finite-nontrivial rigid stabilizers (not trivial `Rist(1)`).**
+   - Inputs: the 7,062 eliminated classes of §3 plus any raw 4-state automata with nontrivial finite rigid stabilizer; reuse the exact encoding/minimization/symmetry pipeline.
+   - Tests: (a) classify rigid witnesses by finite order using exact `word_identity(w^m)` (finite rigid vs infinite order; finite-state word identity BFS gives finite certificates); (b) for finite rigid + `K_i=G`, D54-1A already forces `R_i=1`, so any finite-nontrivial-rigid counterexample must have proper `K_i` (M1): test `K_i<G` at finite levels and classify as D32 Goursat/Euler `m=2|R|` or D54-3 just-infinite exclusion; (c) finite groups: classify via Caponi if full text becomes accessible or direct exact relations/finite quotient presentations; (d) look for a finite-state non-VF/non-VS example with finite nontrivial rigid (would refute D-A′ beyond the trivial stratum).
+   - Stop when all finite-rigid 4-state binary classes are proved outside stratum / VF / VS or an explicit open candidate/counterexample is isolated.
+2. **Next: 3-state ternary (3 states, 3-letter alphabet).**
+   - Raw size `(3!·3^3)^3 = 162^3 = 4,251,528`; use Burnside/symmetry `(S_3 states × S_3 alphabet × inversion)` before any enumeration; document that `Prop. 3.7` is binary-only, so replace essential freeness by the tree local-trivializer/topological-freeness criterion (GS Prop. 3.6/3.16): test absence of nontrivial `triv_G(v)` at level 1 / local nontriviality; use exact signed-section BFS with `S_3` permutations (Lemma D58-1 general `d=3`) and rigid witnesses at level 1.
+   - Tests: D32 Goursat for degree 3 (`ker π_i = product of rigid stabilizers at other branches`; three-coordinate fiber product; Euler index relation in VF case), expected new non-binary behaviours (root action `C_3/S_3`, proper `K_i`, finite rigid); compare with known 3-state ternary/2-state ternary literature; stop on full VF/VS classification or explicit open branch/counterexample.
+3. **Next: 2-state `m`-ary / general bounded activity.**
+   - Inputs: 2-state automata over alphabet size `m` (`m` arbitrary/bounded); classify by root activity patterns (number of active states ≤2; one active/one inactive; both active) and bounded activity (states reachable with nontrivial output permutations).
+   - Tests: generalized D32 degree-`m` Goursat (coordinate kernels are products of rigid stabilizers; subdirect fiber products; Euler index `m=...` in VF), exact word-identity BFS over `2m` signed states with `S_m` parity/permutation test (Lemma D58-1 general form), local-trivializer criterion; test whether 2-state `m`-ary groups remain VF/VS or produce polynomial/exponential-class candidates; for bounded activity, combine with D43-5 matched-cost lifting/type-rich screens when exponential growth and infinite rigid occur.
+   - Stop on structural classification (VF/VS/polynomial) or explicit type-rich/class-exp reduction / counterexample; record any failure of the binary essential-freeness equivalence.
+
+**Reusable criterion map for future strata:** exact word identity (Lemma D58-1, general `d`-ary output-permutation version); rigid-witness criterion (Lemma D58-2); exact abelianity certificate (Lemma D58-3); symmetry/minimization canonicalization; bireversible ⇒ trivial `Rist(1)` screen (Prop. 3.9/3.7); D54-1A forcing `R_i=1` under `K_i=G`; D54-2 normal-chain conditional VS; D54-4 profinite continuity criterion for L1.
+
+---
+
+## 6. Adversarial audit
+
+1. **Essential-freeness equivalence scope.** Prop. 3.7 (`Rist_G(1)=1 ⇔ essentially free`) is used only for finite-state binary automata. It is **not** applied to `d≥3`, to arbitrary self-similar groups, or to groups with finite nontrivial `Rist(1)`. For eliminated automata we prove `Rist(1)≠1` directly, independent of Prop. 3.7.
+2. **Symmetry vs minimal symmetry.** Our canonicalization uses `S_4×S_2×inv` and Mealy bisimulation minimization. The 3-state calibration gives 184 exact minimal-3 classes matching literature but 195 total vs literature 194 (smaller-size convention off by one); our 4-state class counts (`7,276` minimal-4) are therefore **our reproducible convention**, not asserted equal to Caponi's/arXiv counts. Because every raw automaton maps to a canonical representative under valid symmetry/minimization, the elimination coverage is complete; only class multiplicity could differ.
+3. **Caponi non-accessibility.** The thesis PDF could not be downloaded (Cloudflare 403; CORE fulltext disabled); finite/abelian tables were not extracted. No finite-group classification or abelian count is attributed to Caponi. Our 62 abelian classes are independently certified by exact commutators; finite groups among the open 131/15 are not certified and finite-level quotient orders are explicitly diagnostics only.
+4. **Finite checks are not all-`n`.** All finite-level order/transitivity/section-image statements are labeled COMPUTATIONAL and bounded (levels ≤6). No conclusion of infiniteness, finiteness, VF/VS, or trivial `Rist(1)` is drawn from plateau/growth of finite quotients alone, except where exact word-identity certificates (Lemmas D58-1/2/3) or literature theorems apply.
+5. **Elimination soundness.** Every elimination via free-empty section or exact identity gives an actual element `w∈St_G(1)` with one section identity and the other nontrivial at a finite level; this proves `Rist_G(1)≠1` rigorously. All 29 bireversible classes survive every stage, a strong consistency check. The match caps in some L5/L6 searches were only used to mark "aborted/inconclusive", never to certify elimination; the 7 explicit witnesses in §3.3 were individually re-verified with full section computation.
+6. **Bireversible definition.** We used the standard binary condition (output perms automatic + `t0,t1` bijections + inverse-reversible/combined-map bijection); if an author uses an equivalent variant, the 29-class count could differ slightly, but all 29 satisfy the stronger checked condition and hence Prop. 3.9. The 6 literature identifications rely on our canonical-code equality computation; labels separate COMPUTATIONAL matching from literature PROVED group theorems.
+7. **No false extension.** Nothing here proves D-A′ for arbitrary 4-state binary automata, finite rigid stabilizers, 3-state ternary, or 2-state `m`-ary. The 4-state trivial-rigid stratum itself is not fully classified: 15 bireversible + 131 non-bireversible classes remain open, and the 131 have unresolved `Rist(1)` status. The three non-level-transitive nonabelian codes are outside the level-transitive D-A′ domain. No counterexample to D-A′ or T was found; no new certified non-VF/non-VS group exists in this report.
+8. **Computation compliance.** Single-threaded NumPy/inline Python, bounded scans (~1M array operations), finite word BFS caps ≤4,000, finite permutation groups through level 6; no GAP, no heavy BFS, no parallel agents, no shared docs modified.
+
+---
+
+## 7. Exact open remainder
+
+- **General D-A′:** unchanged OPEN (M1 proper `K_i`, residual M2 non-normality, L1 profinite lifting remain open; D54-1/2/3/4 still apply).
+- **4-state binary trivial-`Rist(1)` stratum:**
+  - **15 nonabelian bireversible classes** (`11996, 12029, 14075, 14199, 14291, 16307, 20987, 22011, 24429, 45786, 45910, 48018, 53722, 54746, 56140`): trivial `Rist(1)` proved under Prop. 3.9/3.7; abstract group classification (VF/VS/free product/finite/etc.) open. Four (`14075,14199,45786,45910`) have high finite-level quotient growth (`log_2|G_6|=48`) and are the highest-priority D-A′ candidate checks; literature free/free-product identifications do not yet cover them.
+  - **131 nonabelian non-bireversible classes** (list in §4.4): `Rist(1)` status open (no exact rigid witness ≤ searched length; trivial `Rist(1)` not proved), group classification open; 3 are non-level-transitive; finite-level diagnostics only. Many small-quotient ones may be finite 2-groups; Caponi's finite classification or exact finite presentations would resolve them if accessible.
+  - **Positive eliminations:** 62 exact abelian classes (outside T/VS); 6 literature-identified bireversible VF/VS classes (2 `F_4`, 3 `C_2^{*4}`, 1 rank-2 lamplighter, class-exponential by D3/D4); 6,790 canonical classes proved outside trivial-`Rist(1)` by exact rigid witnesses; 272 local trivial-section rigid classes.
+- **Next ordered tests:** §5 (4-state finite-rigid stratum; 3-state ternary; 2-state `m`-ary/bounded activity).
+
+*Report ends. No shared docs modified; only this file written.*
+
+---
+
+# FILE: docs/agent_routeD59_report.md
+
+---
+
+# Route D59 report: ordered \((n,m)\) sweep Stage 2 — 4-state binary finite-rigid / D-A′ survivors (2026-12-20)
+
+Scope: focused Route D task **D59** on universal gate **D-A′** (finite rigid stabilizers ⇒ virtually free or virtually solvable), ordered \((n,m)\) sweep **Stage 2**: the 4-state binary finite (nontrivial) rigid stabilizer stratum and D-A′ survivors. Read `docs/agent_routeD58_report.md`, `docs/agent_routeD54_report.md`, `docs/agent_routeD32_report.md`, `docs/agent_routeD38_report.md`, `docs/cross_route_transfer_matrix.md`, `docs/route_recovery_plan_2026-12-20.md`, and the D-A′ ledger rows. No shared docs edited; only this report is written. All computation was light, single-threaded Python/SymPy (finite permutation groups on at most \(2^{16}\) leaves at level 4, bounded exact word-identity BFS caps 4000–6000, no GAP, no heavy BFS, no parallel agents). Labels: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **COMPUTATIONAL**, **COMPUTATIONAL CERTIFICATE**, **REFUTED**, **GOAL/OPEN**.
+
+**Headline.** General D-A′ and the finite-rigid 4-state binary stratum remain **OPEN**, but the finite-rigid stratum is sharply reduced and exact open candidates are isolated. We independently reproduced the D58 canonical 4-state pipeline (`7,276` minimal-4 symmetry classes) and the exact split `7,062` nontrivial-`Rist(1)` classes vs `214` remaining classes.
+
+For the **7,062** classes with a certified nontrivial rigid element:
+
+- **3,035 classes** have an original rigid witness whose nonidentity branch section has **infinite order** by an exact fixed-vertex section certificate (2,503 free-word, 532 exact-group equality). A further **136 classes** have a second rigid witness of certified infinite order found by deeper search (96 fixed-free, 40 fixed-group). Total **3,171 classes are proved to have an infinite-order element in a level-1 rigid stabilizer**, hence are not finite-rigid.
+- Among the remaining 4,027 classes, **1,018** are proved to have **exact `K_0=K_1=G`** (exact membership word certificates plus D32-1 conjugacy). With a nontrivial rigid witness, the strengthened D54-1A (proved below without level-transitivity) forces the corresponding `R_i` to be **infinite**, not finite.
+- **160 classes are proved finite groups** by exact Schreier-kernel certificates at level 4 (orders 8, 16, 32, 64, 128, 256, 512; all have proper `K_i` and nontrivial rigid stabilizers). Finite ⇒ virtually free/virtually solvable; these are positive **finite-rigid** D-A′ cases, not counterexamples.
+- **2,713 classes remain exactly open in the 7,062 nontrivial-rigid stratum**: **435** have an original rigid element of exact finite order (orders 2: 360, 4: 67, 8: 8) and no infinite-order witness found (`435 = 242` with proved proper `K_i` + `193` with `K_i` only surjective at levels 3,4,5); **2,278** have an original rigid witness whose order is unresolved (`2,278 = 564` proved proper `K_i` + `1,714` `K_i` only finite-level surjective). No infinite-order rigid element was certified in these 2,713, and no finite group certificate was obtained.
+- In the D58 remaining **214** classes, **44 classes are proved finite groups** (orders 4,8,16; 40 abelian, 4 nonabelian) and all 44 have **trivial `Rist(1)`** at their faithful level; this includes four of D58's open 131 non-bireversible classes `3423, 4074, 14719, 15339` (three of them the previously non-level-transitive open codes). D58's open 146 therefore drops to **142 open classes** (15 bireversible + 127 non-bireversible).
+- No counterexample to D-A′ or T was found. Caponi's thesis PDF remained inaccessible; no finite-group count or classification is attributed to Caponi.
+
+---
+
+## 1. New/reusable exact criteria
+
+### D59-1 (D54-1 finite-normal exclusion does not need level-transitivity) — **PROVED**
+
+Re-auditing the D54-1 proof shows level-transitivity is never used. Let \(G\le\operatorname{Aut}(T_2)\) be finitely generated and self-similar (finite-state groups qualify), with root action onto \(C_2\) and \(K_0=K_1=G\), where \(K_i=\pi_i(\operatorname{St}_G(1))\). Then \(G\) has no nontrivial finite normal subgroup. Consequently D54-1A holds without level-transitivity: if \(K_0=K_1=G\) and \(R_i=\operatorname{rist}_G(i)\) is finite, then \(R_0=R_1=1\).
+
+*Proof audit.* Every finite subgroup of \(\operatorname{Aut}(T_2)\) is a 2-group: faithfulness gives some \(n\) with injective restriction to \(\operatorname{Aut}(T_{2,n})\), a finite 2-group. For \(1\ne N\triangleleft G\) finite, choose \(n\) with \(N\cap\operatorname{St}_G(n)=1\); the conjugation action of \(G\) on \(\Omega_1(Z(N))\) factors through the 2-group \(G/\operatorname{St}_G(n)\), so there is a central involution \(z\in Z(G)\). The all-vertex section-surjectivity \(\pi_v(\operatorname{St}_G(v))=G\) follows by induction from \(K_0=K_1=G\) and self-similarity alone. The remaining D54-1 argument (central root-swap section \(a=(u,u^{-1})\sigma\), centrality forcing \(S=\{(x,uxu^{-1})\}\), then \(G\cong G\times C_2\) contradicting finite generation via \(G_{\mathrm{ab}}\)) uses only \(K_0=K_1=G\), binary degree, and finite generation. There is no level-transitivity step. ∎
+
+This strengthening is what lets D54-1A eliminate arbitrary minimal-4 classes, including non-level-transitive ones, whenever \(K_i=G\) is certified.
+
+### D59-2 (finite-order test and fixed-vertex infinite-order certificate) — **PROVED**
+
+Let \(u\in G\) be a word in the 4-state binary automaton.
+
+1. **Finite order:** if exact `word_identity(u^{2^j})` is `True`, then \(u\) has order dividing \(2^j\). Binary tree torsion is always a 2-power (finite subgroups of \(\operatorname{Aut}(T_2)\) are 2-groups), so testing powers of two suffices for exact finite-order certification. Caps returning `None` are inconclusive, never identity.
+2. **Infinite order:** suppose \(M\) is even, \(u^M\) fixes a nonempty vertex \(v\) pointwise, and
+   \[
+     (u^M)|_v = u^r \quad\text{in }G,\qquad r\ \text{odd}.
+   \]
+   Then \(u\) has infinite order. Indeed, iterating along the repeated path \(v^n\) gives \((u^{M^n})|_{v^n}=u^{r^n}\). If \(u\) had finite order \(T=2^s\), choose \(n\) with \(T\mid M^n\); then \(u^{M^n}=1\), so its section is trivial, contradicting \(T\nmid r^n\). The implementation certifies the equality either by free reduction or by exact `word_identity(s(u^r)^{-1})=True`; it requires the fixed-path condition.
+
+*Refuted heuristic.* Equality of a section of a power of \(u\) to \(u^r\) at a **nonfixed** vertex does **not** imply infinite order. The global-complement automorphism \(g=(g,g)\sigma\) in the minimal-one-state automaton has order 2 and satisfies \(g|_0=g|_1=g\) at nonfixed child vertices. D59 discarded all nonfixed-section "certificates".
+
+### D59-3 (certifying \(K_i=G\) or \(K_i<G\)) — **PROVED / COMPUTATIONAL CERTIFICATE**
+
+Fix a Schreier generating set \(t_1,\dots,t_7\) of \(S=\operatorname{St}_G(1)\). Then the sections \(t_j|_i\) generate \(K_i\).
+
+- **Properness:** if the finite-level image \(H_i^{(n)}=\langle \pi_n(t_j|_i)\rangle\) is strictly contained in \(G_n=\pi_n(G)\) at some finite level \(n\) (equivalently misses the image of some state generator), then \(K_i<G\). This is an exact finite-level proof, not an assumption that finite-level behaviour persists.
+- **Equality:** if \(H_i^{(n)}=G_n\) and for every state generator \(q\) one finds a word \(w_q\) in the \(t_j|_i\) whose level-\(n\) image equals that of \(q\) and verifies `word_identity(q w_q^{-1})=True`, then \(q\in K_i\) for all \(q\), so \(K_i=G\). By D32-1(3), \(K_0\) and \(K_1\) are conjugate in \(G\), so certifying one \(K_i=G\) proves both.
+
+Finite-level surjectivity *alone* was always recorded as `surj_diag`, never as equality.
+
+### D59-4 (exact finite-group certificate by Schreier kernel) — **PROVED / COMPUTATIONAL CERTIFICATE**
+
+If at some level \(n\) the full transversal/Schreier generators of \(\operatorname{St}_G(n)\) (coming from a transversal of the finite quotient \(G_n\)) all satisfy exact `word_identity` = `True`, then \(\operatorname{St}_G(n)=1\), so \(G\) injects into \(G_n\) and \(G\cong G_n\) is finite. This is an exact finite certificate at level \(n\), not a quotient-plateau heuristic. Levels up to 4 were used; at level 4 every certified finite group was checked on all Schreier generators with word-identity cap 4000.
+
+---
+
+## 2. Reproduction of the 4-state space and witness pipeline
+
+**COMPUTATIONAL.** With the encoding `state code = σ + 2·s0 + 8·s1`, packed at 5 bits/state, the raw space is \(32^4=1{,}048{,}576\). Minimization plus canonicalization under \(S_4\) (states) × \(S_2\) (alphabet swap) × inversion reproduces exactly:
+
+- minimal-4 raw automata `586,752`, canonical minimal-4 classes **`7,276`**;
+- exact rigid-witness search reproduces **`7,062`** eliminated classes and the same remaining **`214`** classes (D58's 146 known open classes plus 62 abelian plus 6 literature-identified bireversible classes; all 29 bireversible classes survive every stage).
+
+The witness search uses: local trivial-section states; exact single-Schreier-generator identity tests; free-empty section products of signed Schreier generators through length 6; exact group-identity section products through length 4 (with length-5/6 targeting for the five D58 L5/L6 classes `68892, 68919, 54735, 73852, 121149`, all found). Every rigid elimination has a verified identity section and a nontrivial other section (finite-level parity witness or exact `word_identity=False`).
+
+---
+
+## 3. Angle 1 — orders of the exact rigid witnesses
+
+For every one of the 7,062 eliminated classes, the nontrivial branch section \(u\) of the certified rigid element was extracted and tested. The original rigid element \(W\in\operatorname{St}_G(1)\) has sections \((1,u)\) or \((u,1)\) (root action trivial), so \(\operatorname{ord}(W)=\operatorname{ord}(u)\) and an infinite-order \(u\) certifies an infinite-order element in the corresponding level-1 rigid stabilizer.
+
+| Original witness-section status on 7,062 classes | Count | Label |
+|---|---:|---|
+| Exact finite order, certified by `word_identity(u^{2^j})=True` | **904** | COMPUTATIONAL CERTIFICATE |
+| Infinite order, certified by fixed-vertex section relation (D59-2) | **3,035** | COMPUTATIONAL CERTIFICATE |
+| No finite order through tested powers and no D59-2 certificate | **3,123** | GOAL/OPEN |
+
+Finite orders found: order 2: **799**, order 4: **95**, order 8: **10** (no order 16 or higher among certified finite witnesses). Infinite certificates split into **2,503** free-word section equalities and **532** exact-group section equalities; powers \(M=2,4,8,16\) gave 2,176 / 747 / 111 / 1 certificates respectively.
+
+Unresolved witnesses: in **2,822** cases exact `word_identity` returned a finite-level `False` witness up to exponent 256 (no cap hit); in **301** cases a word-identity BFS cap was hit. The level-5 permutation order of \(u\) was 2: 85 classes, 4: 530, 8: 1,228, 16: 1,044, 32: 230, 1: 6. These classes are **not** claimed infinite: absence of a found infinite-order certificate is not a proof of finite order, and finite-level nonidentity of powers is not an infinite-order proof.
+
+A deeper search on classes with finite original witness (below) found **136 additional infinite-order rigid witnesses** (96 free-word, 40 exact-group), reducing the finite-order-witness open set as recorded in §4. This shows explicitly why a single finite-order witness cannot establish finiteness of the rigid stabilizer.
+
+*Branch audit.* An infinite-order witness supported on branch \(0\) proves \(\operatorname{rist}_G(0)\) (and the product of level-1 rigid stabilizers) infinite. It does not assert that every deeper or opposite-branch rigid stabilizer is infinite; no such overclaim is made. What is excluded is the global finite-rigid hypothesis (all vertex rigid stabilizers finite).
+
+---
+
+## 4. Angle 2 — \(K_i\), D54-1A, finite groups, and the exact finite-rigid candidates
+
+### 4.1 \(K_i\) classification on the 4,027 non-original-infinite classes (plus the 214 residual)
+
+**COMPUTATIONAL CERTIFICATES.** Using D59-3 at levels 3 (exact image/membership) and, for classes still finite-level surjective, levels 4 and 5 (SymPy permutation-group membership in degree 16 and 32; strict missing membership is exact):
+
+| \(K_i\) status (all 4,241 = 4,027 + 214) | Count | Meaning |
+|---|---:|---|
+| `K_i=G` exact certificate | **1,094** | word identities at level 3; conjugacy completes both branches |
+| `K_i<G` proved (strict finite-level image) | **1,128** | 701 at level 3, 333 at level 4, 94 further at level 5 |
+| finite-level surjective at levels 3,4,5 only (`surj5`) | **2,019** | equality/properness open |
+
+Restricted to the 4,027 classes with non-infinite original witness: `K_i=G` exact **1,018**, proved proper **1,062**, `surj5` **1,947**. (The residual 214 contribute 76 / 66 / 72.)
+
+Among the 1,018 non-original-infinite classes with exact \(K_i=G\): 173 had finite-order witnesses and 845 had unresolved-order witnesses. Because each has a certified nontrivial rigid element, D59-1/D54-1A proves the relevant rigid stabilizer is **infinite** (if finite it would be trivial). These 1,018 classes are removed from the finite-rigid stratum even where the original witness happened to have finite order.
+
+### 4.2 Finite groups proved by Schreier kernel certificates
+
+**COMPUTATIONAL CERTIFICATES.**
+
+- Among the 904 classes with finite-order original witness, **160 are proved finite groups** (faithful level-4 kernel certificate, all Schreier generators exact identity). Orders: 8 (17), 16 (43), 32 (22), 64 (12), 128 (41), 256 (24), 512 (1). All 160 have proved proper \(K_i\) (`K=G` would contradict D54-1) and, checked in the faithful level-4 permutation group, nontrivial rigid stabilizers in both branches. They are finite ⇒ VF/VS, hence **positive finite-nontrivial-rigid D-A′ cases**.
+- Among the D58 residual 214 classes, **44 are proved finite groups** (orders 4:4, 8:26, 16:14), all with **trivial `Rist(1)`** in the faithful level quotient. Forty are abelian (32 non-bireversible, 8 bireversible); four are nonabelian non-bireversible: `3423, 4074, 14719, 15339`. All four were in D58's open 131 (the first, third and fourth were the three non-level-transitive open codes). They are finite ⇒ VF and outside the finite-nontrivial-rigid stratum, but they close four Stage-1 open classes positively.
+- No finite group was certified among unresolved-witness classes with level-4 order ≤ 4096 (1,075 tested), nor among finite-witness classes with level-4 order in (512,4096] (169 tested). Classes with level-4 order 8192/16384/32768 were not given full level-4 Schreier enumeration; finiteness deeper remains open.
+
+### 4.3 Additional infinite-order rigid witnesses and the exact finite-rigid candidate set
+
+On the 571 finite-witness classes not eliminated by \(K_i=G\) or finiteness, we collected all short local/generator/pair rigid witnesses and ran D59-2; then ran free-empty products through length 6 and exact products through length 4, testing every found nontrivial section. This certified **136 further infinite-order rigid witnesses** (96 fixed-free, 40 fixed-group), leaving **435 open finite-witness classes**:
+
+- **242** have proved proper \(K_i\) (123 strict at level 3, 119 strict at level 4; finite-level indices at level 3 were mostly 2, with 4 and 8 observed).
+- **193** have \(K_i\) only finite-level surjective at levels 3,4,5 (`surj5`); exact tree equality vs proper dense image is open.
+- Original witness finite-order split: 2 (360), 4 (67), 8 (8). For 424 of the 435 every rigid witness found by the searches has exact finite order; 11 also contain an additional witness whose order remains unresolved. All 435 are transitive on level 4 (diagnostic only), nonabelian (exact commutator tests), and none is proved finite.
+
+The remaining **2,278** non-original-infinite unresolved-witness classes after removing \(K_i=G\) exact consist of:
+
+- **564** with proved proper \(K_i\) (313 at level 3, 160 at level 4, 91 at level 5);
+- **1,714** with \(K_i\) only surjective at levels 3,4,5.
+- Original witness powers were nonidentity through exponent 256 in 2,041 cases and hit a word-identity cap in 237; no infinite-order certificate was obtained.
+
+### 4.4 What D32/D54 say about the 435 finite-witness candidates
+
+Every one of the 435 has a certified nontrivial element of finite order in a level-1 rigid stabilizer, so if it is finite-rigid it is a genuine finite-nontrivial-rigid case. None has exact \(K_i=G\), so D54-1A does not eliminate the 242 proper-\(K_i\) classes. They fall in M1:
+
+- If \(G\) were finite, it would be positive VF (none certified).
+- If infinite and \(K_i\) is finite, D54-3(1) forces \(G\) finite, contradiction; hence any infinite candidate must have infinite proper \(K_i\).
+- If \(G\) is just infinite and \(K_i\) has finite index with \(R_i\ne1\), D54-3(4) forces a finite normal subgroup, contradiction; so an infinite finite-rigid counterexample cannot be just infinite with finite-index \(K_i\).
+- In the VF non-elementary finite-index case, D32-1(5) forces \([G:K_i]=2|R_{1-i}|\), now necessarily even and \(\ge4\) since \(R\ne1\) (the trivial-rigid index-2 Bellaterra saturation is not available for nontrivial \(R\)).
+- No candidate is proved VF, VS, or non-VF/non-VS; no counterexample.
+
+---
+
+## 5. Angle 3 — D58 open remainder and longer searches
+
+D58's 214-class remainder was rechecked.
+
+- **15 nonabelian bireversible open classes:** unchanged. By Grigorchuk–Savchuk Prop. 3.9 + 3.7 (binary finite-state scope only), all satisfy `Rist(1)=1` under literature hypotheses, so they are not finite-nontrivial-rigid cases; abstract group type remains open.
+- **131 non-bireversible open classes:** four are now proved finite groups with trivial `Rist(1)` (`3423, 4074, 14719, 15339`), leaving **127 open**. For these 127 we found no rigid witness in free-empty products through length 6 or exact products through length 4 (all were already in the D58 residual); a full length-5/6 exact-product sweep was not completed because small-level quotient collisions cause large bucket sizes, so it was left bounded/inconclusive rather than run past light caps. Finite-level \(K_i\) data plus the exact `K_i=G` certificates from §4.1 are available for them.
+- **62 abelian residual classes:** 40 are now proved finite groups (orders 4,8,16; trivial `Rist(1)`), 22 remain open; all 62 are outside T / D-A′ positive VS regardless.
+- **6 literature-identified bireversible VF/VS classes:** unchanged; all have trivial `Rist(1)` under Prop. 3.9/3.7.
+
+Thus the D58 open 146 (15 bireversible + 131 non-bireversible) is reduced to **142 open** (15 + 127), with four positive finite-group closures.
+
+---
+
+## 6. Ordered next stages
+
+The ordered \((n,m)\) sweep now stands as follows.
+
+1. **Stage 1 residual (parallel):** resolve the 142 open D58 classes (15 bireversible open types, 127 non-bireversible). For the 127, run collision-bounded L5/L6 exact witness search and finite-group kernel certificates at deeper levels; for the 15, only group-type classification is open (`Rist(1)=1` already by literature under binary scope).
+2. **Stage 2 (this report) residual:** 2,713 open classes in the nontrivial-rigid 4-state stratum: 435 finite-order-witness candidates (`242` proper \(K_i\), `193` `surj5`) and 2,278 unresolved-witness classes (`564` proper, `1,714` `surj5`). Priority tests:
+   - exact \(K_i=G\) vs profinitely-dense proper \(K_i\) for the 1,907 `surj5` classes (this is a concrete L1-flavoured subgroup-membership problem; finite-level surjectivity is not equality);
+   - finite-group deeper-level certificates for the high level-4 order candidates;
+   - for the 806 proved-proper-\(K_i\) candidates, test D32/D54 structural reductions (index/ Euler constraints, just-infiniteness, VF/VS screening) and search longer linear/word rigid relations;
+   - test whether any of the 435 is an infinite non-VF/non-VS group with finite nontrivial \(R_i\) (would be a D-A′ counterexample).
+3. **Stage 3 — 3-state ternary.** Raw count \((3!\cdot 3^3)^3=162^3=4{,}251{,}528\); use Burnside/orbit symmetry under \(S_3\) (states) × \(S_3\) (tree-alphabet conjugation, acting on root permutations by conjugation and permuting sections) × inversion before full enumeration. Replace binary Prop. 3.7/3.9 by the general local-trivializer/topological-freeness tests and the \(S_3\) product-permutation version of D58-1 exact word identity. Root action includes \(C_3\); finite torsion orders are no longer only powers of 2; level-1 rigid witnesses require two identity sections and one nontrivial section; generalized degree-3 Goursat coordinate-kernel constraints replace D32 binary. This tests whether binary essential-freeness/inversion phenomena and finite-rigid exclusions are special to degree 2.
+4. **Stage 4 — 2-state \(m\)-ary / bounded activity.** Raw size for 2 states is \((m!\,2^m)^2\); do not naive-enumerate large \(m\). Classify by root-activity patterns (inactive/inactive, one active, both active) and bounded activity of active states; use \(S_m\) product-permutation exact word identity; test generalized degree-\(m\) Goursat fiber-product/Euler constraints (not yet proved), and check where trivial level-1 rigid stabilizers stop implying VF/VS. This tests the fixed-state/unbounded-alphabet axis separately from Stage 3's fixed-alphabet/small-state axis.
+5. **Stage 5 — general structural gates:** prove D-A′/D-C′ structural statements directly to eliminate whole \((n,m)\) strata (M1 proper \(K_i\), residual M2 normality, L1 profinite lifting; and the Route-D′ class-growth gate).
+
+---
+
+## 7. Adversarial audit
+
+1. **Caps.** Every `word_identity` BFS call returns `None` on cap overflow; every proof path tested `is True` or `is False` explicitly. Cap hits were recorded as unresolved/inconclusive (301 original unresolved witnesses and 237 in the 2,278 open unresolved classes; other searches similarly discarded capped checks). No cap hit was promoted to identity or nonidentity.
+2. **Finite-level data are not all-\(n\).** Level-4/5 quotient orders, transitivity, finite-level \(K_i\) surjectivity (`surj5`), and finite-level index distributions are labeled **COMPUTATIONAL** diagnostics. The exact uses of finite levels are different: a strict subgroup image \(H_i^{(n)}<G_n\) proves \(K_i<G\) exactly; a Schreier-kernel identity certificate proves finiteness exactly; a state-membership word identity proves \(K_i=G\) exactly. No conclusion is drawn merely from growth or plateau of \(|G_n|\).
+3. **One witness order.** An infinite-order rigid witness proves its specific branch rigid stabilizer (and the finite-rigid hypothesis fails), not that all other branch/deeper rigid stabilizers are infinite. A finite-order witness proves only a nontrivial finite cyclic subgroup, not finiteness of the whole rigid stabilizer; 136 finite-witness classes were eliminated precisely because a second infinite-order witness was found. D54-1A is the separate nonconstructive exclusion under \(K_i=G\).
+4. **Section-equality hazard.** Nonfixed section equalities were rejected as infinite-order certificates; the global-complement order-2 counterexample is recorded. Fixed-vertex iteration in D59-2 is essential.
+5. **D54-1 strengthening.** The no-level-transitivity proof was audited step by step (§1); D54-1A therefore applies even to non-level-transitive minimal-4 classes. This does not extend D54 beyond binary degree or beyond \(K_i=G\).
+6. **Literature scope.** Grigorchuk–Savchuk Prop. 3.7/3.9 are used only for binary finite-state automata; they are not applied to ternary/m-ary, to non-finite-state groups, or to finite-nontrivial rigid stabilizers. Caponi's thesis PDF remained inaccessible (Cloudflare 403); no Caponi count is used. Finite groups here are certified independently.
+7. **Finite-group certificates.** The 160 + 44 finite-group conclusions are exact Schreier-kernel certificates at level 4 with exact word-identity BFS (cap 4000). They are not based on finite-level order stabilization alone. High-order candidates whose level-4 Schreier enumeration was not run are explicitly left open, not assumed infinite.
+8. **No extension.** Nothing here proves D-A′ in general, nor resolves M1/M2/L1, nor extends to ternary/m-ary. No counterexample to D-A′ or T was found.
+
+---
+
+## 8. Exact open remainder and cross-route reuse
+
+**Exact open remainder of the 7,062 nontrivial-rigid 4-state classes:** 2,713 classes, listed in the appendix as:
+- `open_fw_proper` (242) and `open_fw_surj` (193): finite-order rigid witness, proved proper \(K_i\) or \(K_i\) finite-level surjective at levels 3–5 respectively;
+- `open_uw_proper` (564) and `open_uw_surj` (1,714): unresolved-order rigid witness, proved proper \(K_i\) or `surj5`.
+
+Plus D58 residual/Stage-1 remainder: 142 open classes (15 open bireversible types with `Rist(1)=1` under literature hypotheses; 127 non-bireversible open types), 22 open abelian residual classes (outside T/VS), and general D-A′ M1/M2/L1 gates.
+
+**Positive finite-rigid cases proved here:** 160 finite groups among the 7,062 eliminated classes (orders 8–512, nontrivial rigid stabilizers), all VF/VS. **Positive residual finite cases:** 44 finite groups with trivial `Rist(1)` (orders 4–16), including four previously open D58 classes.
+
+**Cross-route reuse.**
+- **D59-1** (finite-normal exclusion without level-transitivity) constrains any binary self-similar f.g. group with \(K_0=K_1=G\) in Routes A/B/C/D: no finite normal factor or finite coordinate kernel can occur; in particular finite-rigid \(R_i\ne1\) forces infinite \(R_i\).
+- **D59-2** (fixed-vertex section certificate plus nonfixed counterexample audit) is a reusable exact order/infinite-order tool for any small-state automaton screen (U2/U3, finite-state towers).
+- **D59-3/D59-4** (finite-level strict image proof, exact subgroup membership certificate, Schreier kernel finiteness certificate) transfer to every finite-state classification and to Route B/C finite-quotient/fusion screens; they also give a clean separation between exact discrete subgroup claims and profinite/finite-level surjectivity diagnostics, directly relevant to L1-type problems.
+- The **2,713-code open list** gives concrete testbeds for structural D-A′ gates (proper-\(K_i\) M1, dense-vs-equal \(K_i\), finite-rigid vs infinite torsion), and the **136 finite-witness-to-infinite-witness eliminations** warn all routes that finite order of a detected rigid element is not evidence of finite rigid stabilizer.
+
+---
+
+## Appendix — exact code lists
+
+### open_fw_proper (242)
+```
+1091 1122 1391 1686 1687 1718 1719 2006 2007 2038 2039 2148 2149 2152 2160 2161 2217 2307 2415 2435
+2467 2473 2542 2554 2627 2719 3029 3060 3140 3141 3145 3152 3153 3362 3431 3439 3451 3458 3464 3490
+3682 3937 3950 4293 4325 4337 4421 4453 4493 4524 4530 4685 4741 4773 4805 4837 4849 4869 4997 5061
+5093 5316 5328 5348 5444 5476 5517 5523 5548 5740 5796 5828 5840 5860 5924 6052 6084 6116 6511 6638
+6650 7535 7547 7617 7643 7647 7649 12279 12715 12722 12723 12725 14677 14703 15719 15725 15731 15733
+15735 15737 15739 15741 21997 22003 22007 22509 22519 34916 34917 34920 34928 34929 35075 35142
+35160 35203 35235 35241 35264 35279 35395 35648 35663 35908 35909 35913 35920 35921 36130 36226
+36232 36258 36288 36315 36450 37061 37093 37105 37189 37221 37261 37292 37298 37453 37541 37573
+37605 37617 37637 37765 37861 38084 38096 38116 38212 38244 38285 38291 38316 38508 38596 38608
+38628 38692 38820 38884 39360 39375 39418 39744 39759 40384 45490 45491 47430 47445 47448 47452
+53622 53708 53714 53718 53724 69809 69953 70029 70060 70066 70149 70221 70800 71008 71053 71059
+71084 71090 71172 71204 71216 71245 71251 71276 71282 71939 72515 72808 72815 72963 72969 73000
+73155 73161 73187 73193 73539 73545 73571 73577 77988 78000 78176 78259 78341 87364 87376 102577
+102797 102803 102949 102989 102995 103776 103821 103827 103972 105762 106338 111937 112164 119141
+119153 120132
+```
+
+### open_fw_surj (193)
+```
+1422 1423 1434 1454 1455 1467 1484 1485 1490 1516 1517 1523 2775 2806 2812 3778 4549 4782 4933 5572
+5584 5604 7843 10615 11662 11724 12003 12781 13308 14832 14838 14839 14844 14845 15830 15831 15836
+37349 37701 38756 47606 47607 47612 48593 48598 48599 48604 48605 68868 68880 69039 69127 69795
+69798 69799 69800 69801 69806 69814 69816 69817 69820 70083 70135 70531 70790 70791 70792 70793
+70808 70809 70812 70968 70969 71174 71175 71176 71177 71192 71363 71369 71517 71523 72071 72077
+72103 72263 72435 72579 72804 72805 72806 72813 72819 72824 72825 72828 72997 73005 73011 73016
+73017 73112 73126 73222 73257 73286 73304 73318 73432 73606 73656 73828 77927 77933 77943 77948
+77949 78093 78605 80357 87143 88184 88240 88311 88317 88503 88509 88663 88804 88805 88808 88817
+88899 89197 89203 89208 89209 89213 89382 89395 89400 89401 102562 102566 102567 102568 102569
+102575 102584 102585 102663 102680 102882 102888 102946 102950 102951 102952 102953 102968 102969
+103144 103234 103240 103330 103336 103906 104354 105862 105894 106086 106402 107588 107589 107591
+107600 111686 111705 111709 114116 114117 114128 114129 118854 118872 119878 119879 119896 119897
+120920 121113 210373
+```
+
+### open_uw_proper (564)
+```
+1103 1106 1132 1147 1165 1170 1174 1175 1180 1196 1206 1207 1213 1231 1232 1238 1239 1244 1252 1262
+1270 1271 1275 1277 1410 1418 1419 1483 1507 1514 1515 1667 1677 1698 1744 1767 1987 2018 2030 2169
+2171 2216 2219 2225 2229 2247 2251 2255 2261 2283 2297 2298 2299 2317 2325 2404 2414 2416 2426 2472
+2480 2483 2485 2507 2531 2538 2539 2553 2555 2571 2625 2645 2724 2725 2728 2732 2733 2734 2746 2831
+2837 2901 3011 3044 3048 3052 3054 3066 3151 3271 3275 3279 3305 3307 3321 3323 3364 3367 3372 3374
+3375 3380 3387 3391 3428 3438 3457 3465 3474 3477 3529 3545 3562 3563 3579 3721 3756 3879 3883 3886
+3887 3945 3946 3947 3951 4041 4066 4078 4210 4289 4299 4309 4311 4319 4349 4450 4460 4461 4466 4481
+4531 4587 4747 4751 4779 4791 4811 4853 4861 4863 4865 4885 5003 5013 5090 5096 5111 5335 5369 5373
+5515 5522 5802 5817 5821 5847 5853 5855 5885 5942 5943 5949 6071 6073 6134 6141 6395 6397 6498 6509
+6510 6522 6579 6627 6634 6635 6651 6795 6824 6826 6827 6830 6839 6842 6859 6869 6901 6909 7051 7138
+7144 7150 7159 7162 7534 7625 7641 7658 7659 7673 7675 7862 7869 7889 7893 7897 7901 7925 7929 7933
+7971 7979 7982 7983 8041 8042 8043 8047 8113 8117 8121 8162 8174 8182 8189 10597 10709 11589 11653
+11747 11763 11764 11765 11767 11771 11773 11972 11984 12013 12015 12019 12027 12227 12228 12237
+12258 12260 12269 12644 12645 12656 12707 13282 13296 13803 13813 13815 13821 14187 14197 14205
+14251 14255 14261 14267 14325 14690 14696 14819 14827 14841 15330 15336 15714 15716 15811 16231
+16233 16235 16237 16243 16247 16253 16299 16301 16311 16354 16365 16371 16373 16375 20971 21474
+21995 22498 23525 24427 24431 24435 24546 24557 24563 24565 24573 34926 34938 34980 34984 34993
+35034 35054 35077 35085 35086 35087 35093 35098 35141 35151 35205 35232 35240 35248 35251 35275
+35290 35304 35320 35496 35598 35599 35656 35659 35662 35816 35922 35928 35930 36056 36058 36059
+36070 36078 36140 36165 36175 36177 36187 36241 36242 36290 36299 36312 36314 36448 36654 36834
+36973 36978 37084 37110 37288 37299 37443 37596 37622 37624 37628 37654 37655 37660 37782 37784
+38108 38112 38134 38211 38220 38221 38227 38274 38290 38304 38362 38574 38620 38646 39150 39162
+39164 39165 39247 39371 39386 39400 39416 39644 39672 39676 39684 39694 39695 39755 39758 39832
+40259 40268 40271 40283 40338 40386 40395 40410 40668 40886 45522 45526 45530 45532 45778 45788
+45902 45906 45916 45966 45970 45974 45978 46404 46405 46417 47427 47429 47941 47942 47944 47948
+47954 47958 47964 48012 48022 48457 48578 48600 56142 56146 68752 68879 68889 68935 68953 68964
+68976 69028 69063 69124 69746 69957 69989 69996 70002 70017 70056 70147 70157 70930 70980 70988
+70992 70994 71012 71020 71024 71040 71058 71200 71212 71218 71232 71240 71244 71937 71951 72007
+72513 72961 72975 72987 73049 73062 73211 73568 73576 73583 73905 74085 74086 74148 77985 78001
+78081 78180 78181 78240 78241 78339 80129 80352 80705 86117 86131 87140 87152 87208 87312 87319
+89437 102725 102733 102737 102757 102765 102769 102771 102789 102817 102835 103009 103021 103507
+103748 103757 103763 103780 103840 105760 105830 106336 107847 111696 111904 111941 112000 112001
+112162 113952 114112 114113 114528 118853 118865 119089 119876
+```
+
+### open_uw_surj (1714)
+```
+1111 1167 1198 1211 1229 1260 1463 1469 1494 1500 1527 1533 1678 1679 1711 1736 1742 1743 1754 1763
+1772 1773 1774 1775 1779 1787 1996 1997 2029 2166 2173 2218 2222 2228 2230 2231 2234 2235 2236 2237
+2253 2263 2288 2289 2291 2293 2294 2295 2300 2301 2319 2373 2474 2484 2486 2489 2491 2492 2509 2536
+2540 2544 2545 2547 2548 2550 2556 2575 2639 2647 2693 2701 2703 2735 2788 2789 2796 2797 2798 2803
+2811 2829 2839 2893 2903 2947 2949 3045 3053 3158 3164 3165 3277 3281 3282 3286 3287 3291 3292 3308
+3309 3310 3313 3316 3317 3318 3319 3325 3382 3383 3389 3463 3466 3471 3473 3476 3482 3484 3487 3492
+3498 3502 3508 3511 3513 3515 3527 3533 3537 3538 3540 3542 3543 3548 3549 3556 3557 3564 3569 3572
+3573 3574 3575 3581 3626 3630 3631 3639 3694 3695 3700 3709 3716 3717 3724 3725 3726 3727 3729 3737
+3739 3754 3758 3771 3785 3786 3787 3789 3791 3792 3794 3802 3804 3818 3820 3821 3822 3823 3828 3833
+3835 3837 3884 3885 3892 3893 3894 3895 3901 3948 3949 3953 3956 3959 3965 4009 4010 4012 4013 4014
+4017 4020 4023 4044 4045 4076 4077 4081 4084 4086 4202 4205 4218 4219 4221 4303 4334 4343 4367 4439
+4471 4495 4515 4522 4535 4539 4541 4567 4579 4586 4594 4595 4599 4603 4605 4695 4749 4813 4834 4840
+4842 4843 4846 4850 4879 4931 4939 5069 5071 5091 5102 5327 5339 5341 5354 5358 5366 5418 5422 5423
+5431 5452 5459 5469 5494 5501 5513 5519 5526 5529 5530 5531 5535 5558 5559 5563 5565 5579 5586 5587
+5588 5590 5591 5596 5610 5611 5612 5619 5620 5622 5623 5627 5629 5730 5738 5743 5750 5755 5757 5762
+5769 5771 5774 5779 5787 5827 5833 5834 5835 5836 5839 5843 5850 5851 5852 5858 5865 5866 5867 5868
+5870 5875 5883 5923 5930 5931 5932 5934 5935 5939 5993 5994 5995 5996 5997 5999 6003 6004 6006 6007
+6013 6050 6057 6058 6059 6060 6061 6063 6091 6092 6093 6095 6099 6107 6114 6124 6126 6131 6380 6381
+6387 6487 6519 6551 6570 6575 6583 6587 6589 6605 6643 6653 6723 6743 6797 6799 6819 6828 6861 6882
+6883 6888 6890 6891 6892 6893 6899 6906 6927 6999 7055 7149 7510 7517 7542 7549 7554 7562 7569 7570
+7571 7573 7574 7578 7579 7580 7581 7587 7595 7596 7599 7603 7611 7613 7619 7629 7633 7634 7635 7636
+7644 7645 7665 7667 7668 7669 7677 7778 7785 7786 7787 7789 7791 7797 7798 7805 7817 7819 7822 7823
+7835 7842 7849 7850 7851 7852 7853 7854 7855 7867 7875 7881 7882 7883 7884 7890 7891 7898 7899 7900
+7907 7914 7915 7917 7923 7931 7980 8044 8045 8049 8051 8052 8054 8061 8105 8106 8108 8109 8111 8115
+8123 10660 10673 10678 10693 10741 10742 10743 10749 11674 11717 11725 11728 11730 11732 11733 11735
+11740 11756 11761 11766 11973 11976 11981 11982 11983 11994 12005 12012 12014 12229 12236 12261
+12268 12278 12662 12668 12732 12733 12737 12739 12741 12743 12773 12789 12790 12793 12795 12796
+12797 12995 12997 12999 13007 13023 13029 13038 13040 13042 13045 13049 13053 13055 13123 13125
+13127 13143 13151 13185 13187 13189 13191 13251 13253 13261 13285 13293 13302 13636 13637 13649
+13655 13763 13764 13767 13777 13779 13781 13782 13783 13788 13794 13796 13797 13811 13817 13819
+14018 14019 14033 14035 14041 14042 14043 14050 14051 14053 14060 14062 14065 14067 14077 14183
+14188 14191 14193 14195 14196 14254 14259 14263 14275 14284 14306 14308 14316 14321 14326 14661
+14679 14692 14693 14701 14704 14708 14709 14710 14711 14716 14821 14829 14835 14837 15075 15081
+15083 15084 15088 15090 15093 15098 15101 15171 15173 15175 15181 15191 15235 15239 15243 15245
+15332 15340 15341 15344 15349 15350 15351 15356 15685 15697 15734 15813 15825 15827 15829 16228
+16229 16236 16241 16246 16291 16295 16300 16302 16364 20963 20985 21955 21964 21965 21970 21974
+21980 21987 21996 21998 22009 22508 23011 23013 23019 23020 23021 23025 23026 23027 23033 23035
+23363 23367 23522 23528 23532 23533 23538 23546 24421 24428 24430 24556 34935 34940 34941 34987
+34990 34997 34999 35002 35004 35005 35020 35021 35023 35024 35029 35052 35056 35062 35063 35066
+35068 35069 35095 35159 35173 35215 35221 35222 35224 35226 35238 35253 35254 35255 35259 35261
+35268 35277 35280 35285 35287 35308 35315 35317 35318 35319 35324 35325 35406 35407 35420 35493
+35500 35501 35502 35503 35512 35533 35535 35560 35566 35568 35569 35571 35581 35588 35596 35597
+35605 35660 35661 35669 35724 35725 35733 35820 35821 35824 35927 35932 36048 36049 36050 36054
+36055 36060 36061 36076 36086 36142 36196 36245 36246 36247 36248 36250 36252 36262 36304 36305
+36306 36309 36310 36311 36316 36317 36398 36470 36516 36518 36524 36526 36548 36556 36557 36558
+36559 36560 36562 36570 36652 36662 36726 36770 36772 36986 36989 37067 37079 37101 37102 37106
+37114 37134 37135 37228 37229 37234 37238 37242 37244 37270 37274 37276 37294 37304 37307 37325
+37330 37335 37352 37362 37373 37454 37455 37463 37466 37468 37539 37551 37571 37579 37581 37583
+37586 37602 37608 37611 37613 37614 37618 37626 37627 37629 37645 37646 37704 37708 37709 37714
+37763 37768 37771 37772 37773 37774 37864 37868 37870 37874 38102 38126 38190 38252 38262 38283
+38298 38300 38310 38318 38355 38358 38364 38390 38518 38595 38600 38601 38603 38606 38702 38754
+38774 38892 39148 39155 39292 39298 39310 39314 39324 39331 39336 39339 39346 39347 39355 39357
+39381 39394 39404 39410 39411 39413 39491 39499 39500 39503 39592 39598 39599 39627 39650 39659
+39660 39661 39666 39667 39674 39675 39677 39693 39757 39765 39819 39821 39822 40278 40310 40322
+40328 40331 40334 40342 40346 40348 40402 40406 40412 40428 40546 40610 40622 40642 40643 40649
+40651 40652 40658 40750 40822 44421 44432 44439 44485 44503 45412 45413 45430 45432 45434 45436
+45486 45487 45508 45509 45536 45538 45541 45542 45554 45557 45558 45559 45560 45564 45565 45762
+45763 45764 45773 45776 45783 45795 45808 45819 45820 45821 45901 45904 46050 46061 46547 46551
+46557 46562 46564 46566 46786 46803 46810 46818 46820 46822 46828 46830 46946 46948 46950 46966
+47008 47010 47012 47014 47074 47461 47472 47588 47842 47849 47856 47858 47866 47869 47949 47959
+48006 48013 48015 48484 48502 48580 48588 48594 48595 48994 48996 48998 49004 49014 49058 49062
+49068 53730 53740 54722 54733 54735 54742 54744 54754 54764 54774 55778 55784 55788 55789 55794
+55795 55800 55804 56141 56143 57186 57190 57196 57198 68743 68750 68764 68855 68877 68886 68918
+68982 68988 69007 69014 69015 69020 69021 69038 69052 69069 69079 69085 69100 69111 69116 69117
+69126 69142 69143 69175 69180 69181 69198 69206 69212 69245 69326 69327 69351 69359 69398 69462
+69495 69734 69756 69868 69874 69879 69884 69903 69911 69990 69997 70007 70008 70012 70054 70070
+70072 70077 70085 70087 70093 70115 70118 70130 70134 70137 70139 70140 70151 70159 70167 70231
+70349 70374 70375 70376 70386 70392 70395 70397 70403 70405 70413 70487 70893 70903 70909 70919
+70927 70931 70935 70939 70941 70972 70999 71005 71031 71032 71036 71037 71046 71064 71067 71101
+71108 71111 71117 71122 71123 71127 71132 71144 71155 71160 71161 71163 71165 71193 71206 71208
+71222 71223 71224 71228 71229 71239 71247 71256 71259 71270 71272 71279 71287 71288 71291 71375
+71379 71384 71387 71400 71410 71411 71419 71421 71439 71442 71443 71464 71469 71471 71474 71479
+71484 71485 71492 71495 71500 71527 71528 71532 71535 71539 71542 71543 71544 71549 71560 71567
+71579 71590 71591 71592 71596 71607 71609 71848 71858 71864 71869 71949 71959 72005 72036 72037
+72048 72069 72096 72112 72115 72119 72120 72195 72207 72215 72397 72416 72424 72428 72429 72432
+72440 72451 72453 72461 72471 72535 72589 72591 72964 72972 72973 72977 72979 72982 72985 72988
+72989 73028 73029 73041 73053 73060 73061 73072 73078 73084 73085 73093 73101 73104 73107 73110
+73113 73115 73124 73128 73134 73136 73139 73156 73165 73168 73169 73171 73177 73180 73181 73213
+73220 73228 73230 73241 73243 73245 73261 73262 73263 73270 73272 73275 73276 73277 73281 73288
+73307 73316 73320 73325 73328 73339 73341 73412 73416 73417 73420 73436 73448 73465 73467 73469
+73509 73512 73516 73520 73521 73523 73526 73533 73541 73552 73553 73558 73573 73581 73584 73587
+73597 73619 73622 73636 73640 73647 73651 73657 73659 73846 73852 73894 73911 73912 73913 74135
+74169 74173 74199 77935 77990 78008 78009 78071 78075 78103 78246 78247 78267 78273 78277 78279
+78305 78329 78331 78333 78351 78359 78529 78564 78566 78576 78589 78657 78659 78721 80100 80101
+80112 80197 80229 80257 80261 80292 80305 80449 80453 80609 80624 80625 86183 86191 86203 86248
+86439 87164 87206 87214 87215 87224 87229 87268 87272 87280 87303 87430 87431 87448 87511 87524
+87622 87782 88188 88189 88231 88239 88243 88251 88292 88293 88296 88301 88305 88312 88313 88315
+88325 88327 88335 88343 88389 88432 88449 88451 88453 88455 88484 88487 88495 88496 88497 88499
+88504 88545 88549 88552 88557 88560 88561 88563 88641 88647 88829 89200 89254 89256 89272 89273
+89275 89277 89320 89337 89339 89341 89349 89369 89371 89398 89405 89413 89433 89444 89445 89456
+89457 89469 89477 89488 89499 89501 89510 89531 89533 89553 89670 89691 89693 89725 89917 89949
+89981 102679 102681 102694 102707 102711 102712 102717 102745 102758 102776 102781 102807 102822
+102823 102840 102841 102857 102861 102865 102877 102897 102909 102985 102991 103000 103001 103014
+103017 103033 103149 103165 103208 103213 103219 103233 103238 103241 103249 103257 103281 103351
+103517 103773 103782 103815 103817 103833 103874 103881 103885 103891 103896 103908 105764 105796
+105797 105828 105857 105865 105873 105881 107876 107909 107928 111910 112007 112065 112068 112080
+112081 112088 112089 112100 112102 112166 112420 112544 113744 114020 114049 114064 114080 114276
+119078 119142 119225 119895 119901 120102 120198 120199 120216 120217 121105 121124 121137 121144
+121188 121189 121200 121201 121208 121223 121233 121328 121447 122148 122150 122212 122214 122241
+122245 122246 122249 122256 122257 122264 122265 122274 122276 122278 122305 122308 122313 122320
+122321 122470 202114 202179 202211 202216 202312 202569 202600 202608 209252 209264 209349 209392
+210180 210193 210307 210369 210385 210401 210403 210405 210417 210425 210753 210755 210756 210785
+210801 215396 215397 215408 215525 218600 221029
+```
+
+### fg (160)
+```
+1172 1183 1204 1215 1236 1247 1268 1279 1356 1748 1759 1780 1791 2241 2271 2273 2303 2369 2379 2389
+2399 2410 2431 2817 2847 3009 3019 3041 3050 3051 3265 3295 3297 3327 3393 3403 3434 3455 3873 3903
+4033 4043 4065 4075 6369 6399 6465 6475 6495 6506 6527 6785 6815 6817 6847 6849 6879 6881 6911 6913
+6943 7041 7071 7137 7146 7147 7489 7499 7519 7530 7551 7809 7839 7841 7871 7873 7903 7905 7935 7969
+7999 8097 8127 8161 8170 8171 11596 11597 14657 14667 14687 15329 15681 15691 15711 15743 16353
+16363 20844 20845 21484 35008 35040 35147 35150 35157 35162 35168 35488 35584 35808 36032 36064
+36171 36174 36192 36640 36832 39136 39243 39246 39258 39264 39584 39616 39648 39680 39808 40267
+40270 40288 40608 40640 40672 40736 40864 47436 47442 47446 47450 47456 48462 48480 53612 53613
+68929 72001 72032 73025 73056 74049 80193 80224 86177 87200 105793 105824 107841 113985 114016
+```
+
+### extra_inf (136)
+```
+1191 1220 2157 2224 2407 2529 2563 2881 2911 3444 3449 3553 3566 3713 3957 4200 4209 4321 4351 4355
+4463 4529 4821 4895 4993 5023 5343 5375 5410 5520 5732 5951 6607 6625 6818 6855 6887 6977 6991 7047
+7631 7662 8033 8046 11757 12021 12031 12720 15732 20847 22013 34925 34985 34992 35916 36166 36237
+36268 36303 36334 36386 36704 36962 36968 36977 37123 37253 37297 37361 37445 38080 38178 38222
+38288 38372 38500 38688 38816 39392 39406 40399 40411 40430 40678 40870 45475 68742 68837 68903
+69006 69068 69735 69752 69807 69810 69811 69815 69819 70213 70351 70467 70799 70803 70807 70811
+70950 71268 72423 72812 72814 72822 72829 73021 73167 73551 78003 78275 78287 78313 78573 78669
+78723 86373 89190 102721 102850 102856 102959 102981 103138 104036 111687 112072 112482 112546
+122312
+```
+
+### res_finite (44)
+```
+1355 1364 1375 1386 1396 1407 1674 1675 1695 1706 1716 1727 1995 2004 2026 2027 2036 3423 4074 10612
+10613 10623 11221 11585 11604 11605 11615 12225 12245 12257 12277 14719 15339 20842 20853 20863
+21451 21473 21483 21493 22475 22507 44373 53621
+```
+
+
+
+---
 
 # FILE: docs/agent_routeD5_report.md
 
@@ -52360,6 +53197,2322 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD5_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD5_report.md`
 
+---
+
+# FILE: docs/agent_routeD60_report.md
+
+---
+
+# Route D60 report: ordered \((n,m)\) sweep Stage 3 — 3-state ternary exact screen (2026-12-20)
+
+Scope: focused Route D task **D60** on universal gate **D-A′** (finite rigid stabilizers ⇒ virtually free or virtually solvable) and the ordered \((n,m)\) sweep **Stage 3**: 3-state, 3-letter (ternary) invertible Mealy automata. Read `docs/route_recovery_plan_2026-12-20.md`, `docs/strategic_research_frame_2026-12-20.md`, `docs/cross_route_transfer_matrix.md`, `docs/agent_routeD58_report.md`, and `docs/agent_routeD59_report.md`. No shared docs were edited; only this report is written. All computations were light, single-threaded Python/C (no parallel processes, no GAP, bounded memory/time; temporary reproducible C helpers under `/tmp/d60`). Labels: **PROVED**, **COMPUTATIONAL**, **COMPUTATIONAL CERTIFICATE**, **OPEN**, **REFUTED (audit correction)**.
+
+**Headline.** General D-A′ remains **OPEN**; no counterexample to D-A′ or T and no certified non-VF/non-VS group was found in the 3-state ternary minimal-3 stratum. We give exact reusable degree-3 criteria (signed-state \(S_3\)-word identity BFS, two-identity-section rigid witnesses, exact commutator abelianity, exact finite-group Schreier-kernel certificates), perform a full exact enumeration/orbit reduction of all \(162^3=4{,}251{,}528\) raw ternary 3-state automata under the full 72-element symmetry group, and screen all **59,963** canonical minimal-3 automaton classes.
+
+- **44,630** of the 59,963 minimal-3 canonical classes are **PROVED** to have nontrivial \(\operatorname{Rist}_G(1)\) by exact rigid witnesses (word in \(\operatorname{St}_G(1)\) with two sections exactly identity and the remaining section nontrivial at a finite tree level). Every elimination is certified by the exact word problem; capped BFS calls were never used as identity or elimination.
+- In the remaining **15,333** classes, **611 are PROVED abelian** by exact commutator identities (outside T by polynomial growth; positively virtually solvable for D-A′), **353 nonabelian classes are certified finite groups** (positive virtually free cases, orders 6–216), and **14,369 classes are the exact open remainder**. The remainder is disjoint from the abelian and finite-certified categories: \(44{,}630+611+353+14{,}369=59{,}963\).
+- **Correct bireversible scope (ternary caution).** Under the standard *bireversible* definition (forward transition maps \(q\mapsto q|_a\) bijective for every \(a\), and the combined map \((q,a)\mapsto(\pi_q(a),q|_a)\) bijective), there are **197** bireversible classes among all 59,963 minimal-3 classes. All **197** survive every rigid-witness elimination (0 proved to have nontrivial \(\operatorname{Rist}(1)\)): **42** are in the exact abelian category, **27** are certified finite nonabelian, and **128** lie in the open remainder. Because Grigorchuk–Savchuk Prop. 3.7/3.9 are stated for binary trees/finite-state groups and explicitly warn that non-binary local nontriviality is not formulated via rigid stabilizers, we **do not** infer trivial \(\operatorname{Rist}(1)\) for any ternary bireversible class from bireversibility; their status remains computational/open.
+- **Exact trivial groups:** 0 trivial groups occur in the minimal-3 stratum (proved: a trivial group has all root permutations identity, hence all states bisimilar, so minimal size 1). Across the full raw 3-state space, the 19,683 raw all-root-identity automata form 638 raw 72-symmetry orbits, all minimizing to the single trivial 1-state automaton. Minimalized smaller-state counts are 3 classes of minimal size 1 and 141 classes of minimal size 2.
+- No published full classification of 3-state ternary automaton groups was used or claimed. Klimann–Mairesse–Picantin, arXiv:1310.4856, is cited only as context (computational enumeration of 233,339 invertible-or-reversible 3-letter 3-state Mealy automata, 14,089 detected finite (semi)groups with a \(>4000\) cutoff and conjectural stopping rule, 335 bireversible classes up to equivalence); those are neither exact classification proofs nor our conventions.
+
+---
+
+## 1. Conventions and literature scope
+
+### 1.1 Encoding and symmetry group — **COMPUTATIONAL**
+
+States are \(Q=\{0,1,2\}\). A state \(q\) is encoded by a root permutation \(\pi_q\in S_3\) and section triple \((q|_0,q|_1,q|_2)\in Q^3\). Using the lexicographic permutation list
+\[
+\pi_0=(0,1,2),\ \pi_1=(0,2,1),\ \pi_2=(1,0,2),\ \pi_3=(1,2,0),\ \pi_4=(2,0,1),\ \pi_5=(2,1,0),
+\]
+the state code is
+\[
+\mathrm{sc}(q)=27\,\mathrm{ind}(\pi_q)+9(q|_0)+3(q|_1)+(q|_2)\in\{0,\ldots,161\},
+\qquad
+\mathrm{code}=\mathrm{sc}(0)+162\,\mathrm{sc}(1)+162^2\mathrm{sc}(2).
+\]
+Words are read left-to-right: an automorphism acts by \(\pi_q\) at the root and then by the section at the input symbol. For a word \(w=e_1\cdots e_k\), the root permutation is the sequential product
+\(\pi_{e_1}\pi_{e_2}\cdots\) under the convention \((\pi\tau)(x)=\tau(\pi(x))\). This noncommutative convention is essential in degree \(3\) (unlike the binary parity case).
+
+The 72 symmetry transformations are:
+1. state relabeling by \(S_3\) (6);
+2. alphabet relabeling by \(\tau\in S_3\) (6), acting as \(\pi'_q=\tau^{-1}\pi_q\tau\), \(s'_{q,a}=s_{q,\tau(a)}\);
+3. global inversion of all generators (2), where \(q^{-1}\) has root \(\pi_q^{-1}\) and sections \((q^{-1})|_b=(q|_{\pi_q^{-1}(b)})^{-1}\) (as generator labels in the inverted automaton: index \(s_{q,\pi_q^{-1}(b)}\)).
+
+Minimization is the coarsest Mealy bisimulation partition by \((\pi_q,\text{classes of }q|_0,q|_1,q|_2)\).
+
+### 1.2 Literature statements and scope warnings
+
+- No published full classification of 3-state 3-letter automaton groups was found. Klimann–Mairesse–Picantin (`https://arxiv.org/html/1310.4856v1`, arXiv:1310.4856) report a computational enumeration of 233,339 invertible-or-reversible 3-letter 3-state Mealy automata, 14,089 detected finite (semi)groups, a \(>4000\)-element cutoff, a conjectural stopping rule, and 335 bireversible 3-state ternary automata up to equivalence. These depend on their reduction conventions and are not exact classification proofs; none of our counts use them.
+- Grigorchuk–Savchuk arXiv:1212.0605 Prop. 3.7 (`Rist(1)=1` iff essentially free) and Prop. 3.9 (bireversible ⇒ essentially free) are formulated for binary-tree finite-state groups. Their text explicitly notes that for non-binary trees local nontriviality cannot be formulated via rigid stabilizers. We therefore assert **no** binary-to-ternary transfer of Prop. 3.7/3.9; all ternary rigid-stabilizer conclusions below are direct exact witnesses in degree 3.
+- The binary finite-normal exclusion D59-1 (root action onto \(C_2\)) is not assumed in degree 3; the exact finite-group certificate D60-4 and exact word-problem lemmas are degree-independent.
+
+---
+
+## 2. Reusable exact degree-3 criteria
+
+### D60-1 (exact word identity for ternary finite-state tree automata) — **PROVED**
+
+Let \(A\) be a 3-state ternary invertible automaton and form the signed alphabet \(Q^\pm=\{+0,+1,+2,-0,-1,-2\}\). Define root maps and sections of signed letters by
+\[
+\pi_{+q}=\pi_q,\quad (q)|_a=q|_a;
+\qquad
+\pi_{-q}=\pi_q^{-1},\quad (-q)|_a=-(q|_{\pi_q^{-1}(a)}).
+\]
+For a word \(w\in(Q^\pm)^*\), its action is the sequential composition of its signed letters. The section word \(w|_a\in(Q^\pm)^*\) is computed left-to-right: maintain the current input symbol \(c\) (initially \(a\)); for each signed letter \(e\), append \(-e\)'s section letter determined by \(e|_c\), then update \(c\mapsto\pi_e(c)\). Free reduction deletes adjacent \(e,e^{-1}\).
+
+Define `word_identity(w)` by BFS over all reachable free-reduced section words starting at \(w\): at every reachable word \(u\), compute the sequential product of all signed root permutations in \(S_3\); if any such product is not the identity permutation, return `False` (a finite-level vertex witness); if the reachable set is exhausted with all products identity, return `True`; if a search cap is hit, return `None` (inconclusive only).
+
+**Claim.** `word_identity(w)=True` iff \(w\) acts trivially on the full ternary rooted tree, i.e. \(w=1\) in \(G\). `False` is an exact finite-level nonidentity certificate. Termination is finite because every section word has length \(\le |w|\) over the six signed letters.
+
+*Proof.* The section recursion follows from \(g(a v)=\pi_g(a)\cdot(g|_a)(v)\) and the inverse formula \(g^{-1}(b v)=\pi_g^{-1}(b)\cdot(g|_{\pi_g^{-1}(b)})^{-1}(v)\). If every reachable section word has identity root permutation, induction on word length shows \(w\) fixes every vertex at every finite level; conversely any nontrivial tree automorphism moves some finite vertex, whose section word has nonidentity root permutation. Faithfulness of the action on finite ternary words gives the group statement. ∎
+
+*Reuse:* same proof works for any finite \(d\)-ary finite-state automaton, replacing \(S_3\) by \(S_d\). It is a reusable exact word-problem/certificate tool for every finite-state screen.
+
+### D60-2 (degree-3 rigid-witness criterion) — **PROVED**
+
+Let \(w\in\operatorname{St}_G(1)\) (root permutation identity). If two of its three first-level sections \(w|_0,w|_1,w|_2\) are exactly the identity element of \(G\) (each certified by D60-1, or freely empty) and the remaining section \(w|_v\) is nontrivial (certified by a finite-level witness or D60-1 `False`), then \(w\ne1\) and \(w\in\operatorname{rist}_G(v)\), so \(\operatorname{Rist}_G(1)\ne1\).
+
+*Proof.* Root identity and identity sections on two branches mean \(w\) acts trivially outside the subtree rooted at \(v\); nontriviality of \(w|_v\) implies \(w\) is nonidentity on a finite level. Hence \(w\in\operatorname{rist}_G(v)\setminus\{1\}\). ∎
+
+*Local special case:* if a state \(q\) has root permutation identity and exactly one of its three section states acts nontrivially at a finite level while the other two act trivially (decidable exactly by reachability of nonidentity root permutations from a state), then \(q\) itself is a rigid witness. (See audit correction in §6: the reverse-reachability array must allow indegree up to \(3\cdot3=9\).)
+
+### D60-3 (exact abelianity certificate) — **PROVED**
+
+If for all \(0\le i<j\le2\) the commutator \([q_i,q_j]=q_i q_j q_i^{-1}q_j^{-1}\) satisfies `word_identity=True` (no cap hit), then \(G\) is abelian. As a finitely generated abelian group it has polynomial word growth (outside T) and is virtually solvable (positive D-A′ VS). If any commutator returns `False`, \(G\) is proved nonabelian by a finite-level witness.
+
+### D60-4 (finite-group / order / \(K_i\) adapters; only finite-group certificates applied broadly here) — **PROVED / COMPUTATIONAL CERTIFICATE**
+
+1. **Exact finite-group certificate.** Fix level \(n\), let \(G_n\le\operatorname{Sym}(\{0,1,2\}^n)\) be the finite quotient generated by the three state permutations. Choose transversal words \(\tau_h\) for all \(h\in G_n\) and form the positive Schreier kernel generators
+   \(\tau_h\,s\,\tau_{hs}^{-1}\) for \(h\in G_n\), \(s\in\{0,1,2\}\).
+   If every nontrivial such word satisfies exact `word_identity=True`, then \(\operatorname{St}_G(n)=1\), so \(G\cong G_n\) is finite of order \(|G_n|\). If any returns `False`, this only shows \(\operatorname{St}_G(n)\ne1\) (a deeper nonidentity element); it does not prove infiniteness. Caps are inconclusive. Levels \(n=2,3,4\) were used (level-4 cap \(|G_n|\le2048\), identity cap 2000).
+2. **\(K_i\) adapters.** The D59-3 logic is degree-independent: strict finite-level image \(H_i^{(n)}<G_n\) proves \(K_i<G\); a state-membership word identity proves \(K_i=G\); finite-level surjectivity alone is only a diagnostic. Full \(K_i\) classification was not run over the 14,369-class open remainder.
+3. **Finite order.** Finite subgroups of \(\operatorname{Aut}(T_3)\) have order \(2^a3^b\); an exact finite-order test would test powers \(2^a3^b\) by D60-1. D59-2's fixed-vertex iteration proof also works in any finite degree, but was not used for the bulk screen.
+
+---
+
+## 3. Exhaustive ternary enumeration and Stage 3 screen
+
+### 3.1 Raw/minimal-state strata — **COMPUTATIONAL**
+
+Per state there are \(6\cdot 3^3=162\) choices, so the raw space is \(162^3=4{,}251{,}528\). Full 72-symmetry orbit reduction was feasible via a visited bitset; no partial-coverage shortcut was needed for enumeration. Minimization and symmetry preserve minimal state count (0 failures in 4,933,440 transformed checks).
+
+| Minimal state count | Raw automata | Raw 72-symmetry orbits | Minimized automaton classes up to symmetry | Label |
+|---|---:|---:|---:|---|
+| 1 | 118,098 | 3,010 | 3 | COMPUTATIONAL |
+| 2 | 303,750 | 5,547 | 141 | COMPUTATIONAL |
+| 3 (new 3-state stratum) | **3,829,680** | **59,963** | **59,963** | COMPUTATIONAL |
+| Total | 4,251,528 | 68,520 | 60,107 | COMPUTATIONAL |
+
+Notes: for minimal count 3 each raw automaton is already minimal, so raw 72-orbits are exactly automaton classes under \(S_3(\text{states})\times S_3(\text{alphabet})\times\) inversion. For counts 1 and 2, the raw-orbit column counts unminimized 3-state representatives and differs from minimized automaton classes (minimal size 1: root cycle types identity/transpositions/3-cycles give 3 classes; minimal size 2: 1,920 raw 2-state automata with distinct root perms give 141 classes under \(S_2\times S_3\times\mathrm{inv}\)). The all-root-identity trivial raw automata (19,683) form 638 raw 72-orbits; all minimize to the unique trivial 1-state automaton. No trivial group occurs in the minimal-3 stratum.
+
+Stage 3 analysis below is on the **59,963 canonical minimal-3 classes**.
+
+### 3.2 Exact elimination of nontrivial \(\operatorname{Rist}(1)\) — **COMPUTATIONAL CERTIFICATES**
+
+For each automaton we generated the Schreier generators of \(\operatorname{St}_G(1)\) from a transversal of the root-permutation image \(H\le S_3\) (at most \(18\) positive Schreier generators; signed list at most 36 before exact deduplication), computed their three section words, and searched products whose two section words are exact identity while the third is nontrivial. Finite-level permutation filters (depth 2 or 3, on \(9\) or \(27\) leaves) were used **only** to find candidates; every elimination was confirmed by D60-1 exact word identity (or free reduction) and finite-level/root nontriviality of the third section. BFS caps returned inconclusive and were never used to eliminate.
+
+| Elimination stage (in order) | Classes eliminated | Running survivor count | Cap/inconclusive notes |
+|---|---:|---:|---|
+| True local trivial-section rigid witness | 54 | 59,909 | fixed reachability screen |
+| Single signed Schreier generator, two exact identity sections | 4,866 | 55,043 | BFS cap 600; no capped result used |
+| Length-2 free-empty two sections | 10,714 | 44,329 | exact free reduction |
+| Length-3 free-empty two sections | 7,632 | 36,697 | exact free reduction |
+| Length-2 exact identity (depth-2 filtered) | 1,523 | 35,174 | cap 1200; caps recorded inconclusive |
+| Length-3 exact identity (depth-2 filtered MITM) | 1,466 | 33,708 | 40 candidate cap events |
+| Length-4 free-empty two sections (MITM) | 11,861 | 21,847 | 18 candidate cap events |
+| Length-4 exact identity (depth-3 filtered MITM) | 2,363 | 19,484 | 6,678 candidate cap events |
+| Length-5 free-empty two sections | 3,418 | 16,066 | 70 cap events |
+| Length-6 exact identity for \(ng\le8\) generators (exact-deduplicated triples, depth-3 filtered) | 733 | **15,333** | 121,278 cap events |
+| **Total proved nontrivial \(\operatorname{Rist}(1)\)** | **44,630** | | |
+
+Here \(ng\) is the number of distinct signed Schreier generators after exact group-element deduplication. Length-6 exact search was run only for \(ng\le8\); for larger \(ng\) no length-6 exact search was performed. Length-5 exact search was not run in the final cascade. Deeper/longer witnesses may remain in the open remainder; the open count is not a proof of trivial \(\operatorname{Rist}(1)\).
+
+**Consistency check.** All 197 correct-bireversible minimal-3 classes survive every elimination stage, as expected heuristically (though not a theorem in degree 3; see §1.2). Previously, with an erroneous one-sided bireversible test, the count was wrongly 556; corrected test gives 197 and zero eliminations.
+
+### 3.3 Exact abelian, trivial, and finite classes — **COMPUTATIONAL CERTIFICATES**
+
+- **Abelian:** among all 59,963 minimal-3 classes, exact commutator tests give **883 abelian** classes; 272 of these were already eliminated by exact rigid witnesses, leaving **611 abelian** classes in the post-rigid remainder. All 611 are outside T by polynomial growth and positive virtually solvable for D-A′. Root action sizes: \(546\) classes with root group \(C_2\), \(65\) with root group \(C_3\); none with root \(S_3\).
+- **Trivial:** 0 minimal-3 classes; 1 minimized 1-state trivial class (638 raw 72-orbits of all-root-identity raw automata).
+- **Finite groups certified:** among the post-rigid remainder, **784** classes are certified finite by exact Schreier-kernel word identities at level 4 (with levels 2/3 also checked; order cap 2048, identity cap 2000). Of these, 431 are abelian and **353 are nonabelian**, with orders:
+  \(6(30),8(35),12(47),16(64),18(24),24(27),36(24),48(64),54(8),64(1),72(6),108(14),216(9)\).
+  All finite ⇒ virtually free/outside T and positive D-A′ cases. Finite groups with larger faithful level/order or not caught by level-4 cap remain in the open remainder; no claim that open classes are infinite.
+- **Bireversible (correct two-condition definition):** 197 total minimal-3 classes; 42 abelian, 27 certified finite nonabelian, 128 open; 0 rigid-eliminated. No binary theorem is applied to infer trivial \(\operatorname{Rist}(1)\).
+
+### 3.4 Final disjoint partition of 59,963 minimal-3 classes
+
+| Category | Count | Label |
+|---|---:|---|
+| (a) Proved nontrivial \(\operatorname{Rist}_G(1)\) via exact rigid witness | **44,630** | COMPUTATIONAL CERTIFICATE / PROVED |
+| (b) Exact abelian (in remainder) | **611** | PROVED / COMPUTATIONAL CERTIFICATE |
+| (c) Bireversible (overlap, not disjoint category; see below) | 197 total: 42 abelian + 27 finite nonab + 128 open | COMPUTATIONAL + OPEN |
+| (d) Certified finite nonabelian (in remainder) | **353** | COMPUTATIONAL CERTIFICATE |
+| (e) Exact open remainder (nonabelian, not finite-certified, no witness found) | **14,369** | OPEN |
+| Total | **59,963** | |
+
+Disjoint sum: \(44{,}630+611+353+14{,}369=59{,}963\). Among the open remainder: root group \(C_2\): 1,865; \(C_3\): 2,360; \(S_3\): 10,144; bireversible: 128. Every open class is exact nonabelian (a commutator finite-level witness exists) and failed all finite-cert attempts at level-4 cap 2048; it is not claimed infinite or trivial-rigid.
+
+---
+
+## 4. Cross-route implications and transfer
+
+- **D60-1 (exact signed \(S_d\)-word identity)** transfers verbatim to D-A′ M1/M2, U2/U3 finite-state candidates, F8/G3, Route B/C finite-quotient screens, and Stage 4 2-state \(m\)-ary automata. For \(d\ge3\) root permutations are nonabelian: one must multiply full \(S_d\) permutations in the correct sequential order; binary parity/XOR is insufficient.
+- **D60-2 (degree-3 two-identity-section rigid witness)** is the degree-3 analogue of D58-2 and transfers to any fixed degree \(d\) (requiring \(d-1\) exact identity sections). It directly certifies nontrivial rigid stabilizers for D-A′ and cannot be weakened to abelianized section data (D41 root-swap rule).
+- **D60-3 abelianity and D60-4 finite-group Schreier-kernel certificate** are universal finite-state tools. Every certified finite group is a positive virtually free case; every exact abelian class is outside T and positively virtually solvable. The finite-level strict-image / exact-membership \(K_i\) templates of D59-3 transfer to ternary state sets, but full \(K_i\) classification of the 14,369 open classes remains undone.
+- **Ternary-specific cautions:** root action can be \(C_2,C_3,S_3\); finite torsion primes are \(2,3\); the binary finite-normal exclusion D59-1 and binary bireversible⇒\(\operatorname{Rist}(1)=1\) theorem are not asserted in degree 3. Ternary bireversible classes surviving every exact witness search are only computational evidence, not proof of trivial rigid stabilizer.
+- **Audit warning for all routes:** reverse-reachability in a \(d\)-ary automaton can have indegree up to \(d|Q|\) (here 9), not \(|Q|\); under-sizing caused 263 false local eliminations in a first pass, all detected and reprocessed. Any local trivial-state/rigid filter in Stages 4/5 must size adjacency arrays accordingly.
+- **Open-remainder role:** the 14,369 canonical codes provide exact degree-3 testbeds for D-A′ M1 proper \(K_i\), L1 profinite lifting, finite-presentation/finite-order classification, and any structural D-A′/D-C′ gate. Stage 4 (2-state \(m\)-ary/bounded activity) should reuse D60-1/D60-2/D60-3/D60-4 and keep the non-binary bireversibility caveat.
+
+---
+
+## 5. Adversarial audit
+
+1. **Caught and corrected local-filter array bug — REFUTED first pass.** The initial `trivial_states` reverse-adjacency array had capacity 3 while indegree can be \(3\cdot3=9\), corrupting stack memory. Independent verification of all 317 local witnesses found 263 invalid (54 genuinely valid). The bug caused false local eliminations only in the local stage (no other stage called it). All 263 classes were reprocessed through the entire cascade; corrected totals in §3 are exact: 54 true local, plus 160 further rigid eliminations among readded classes etc. No false local elimination remains.
+2. **Bireversibility convention corrected.** A first screen checked only the combined map \((q,a)\mapsto(\pi_q(a),q|_a)\) (inverse reversibility). Standard bireversible also requires every forward transition map \(q\mapsto q|_a\) to be bijective. Recomputing with both conditions changed the total from 556 to **197**; all 197 survive rigid elimination (0 eliminated), a useful consistency check but not a proof.
+3. **Finite-certificate buffer guard.** Word reconstruction in finite-group certification was changed from a silent 128-byte buffer to a guarded buffer with explicit inconclusive return; counts were unchanged (769 old +15 readded), so no certificate relied on truncation. Seven independent Python finite-group checks (orders 3,4,8,16,64,108,216) reproduced the finite quotient and verified all Schreier-kernel generators as exact identities.
+4. **Independent ternary core audit.** On 720 random signed words across 120 minimal-3 automata, C and an independent Python implementation agreed on root permutation and `word_identity` with 0 mismatches; explicit finite-level tree permutations at depths 4/5 agreed; algebraic inverse tests (`w w^{-1}`, section inverse formula) had 0 failures.
+5. **Independent witness audit.** Random samples from every elimination stage plus all 54 corrected local witnesses (2,334 total checked) were independently verified in Python: root permutation identity, two sections exact identity, third section finite-level nontrivial. 0 failures.
+6. **Caps are never proofs.** `word_identity` returns `None` on cap overflow; every elimination path tested `==True`/`==False` explicitly. Recorded candidate cap events (e.g. 6,678 at exact4, 121,278 at exact6) remain inconclusive/open; capped results were never promoted to identity or nonidentity.
+7. **No published classification or binary theorem reliance.** Klimann–Mairesse–Picantin counts are context only and use different conventions/cutoffs. Grigorchuk–Savchuk Props. 3.7/3.9 are not applied to ternary trees. No claim of trivial \(\operatorname{Rist}(1)\) is made for the 128 open bireversible classes.
+8. **Finite-level data.** Finite-level permutation prefilters, root-action diagnostics, and finite quotient orders are candidate filters/diagnostics only; every positive conclusion in §§3–4 uses exact word identity, exact free reduction, exact commutator identity, or exact finite Schreier-kernel certificate. Finite cert failure is not infiniteness.
+9. **No extension or counterexample claim.** Nothing proves general D-A′ or resolves M1/M2/L1; no non-VF/non-VS or counterexample to T is certified; open remainder may contain finite groups not caught at level 4, infinite groups, or longer rigid relations.
+10. **Resource compliance.** All runs single-threaded (one core), bounded memory (largest transient per-class arrays a few MB), no GAP, no parallel agents; total single-core computation about 3–4 minutes across screening stages. Only this report was written under `docs/`.
+
+---
+
+## 6. Exact open remainder and next step
+
+**Exact open remainder:** 14,369 canonical minimal-3 ternary automaton codes (base-162 convention in §1.1), listed in the appendix. They are:
+- exact nonabelian (commutator finite-level witness);
+- not certified finite at level 4 with order cap 2048;
+- no nontrivial \(\operatorname{Rist}(1)\) witness found through: local, single Schreier exact, free products length 2–5, exact products length 1–4, and exact length-6 products for \(ng\le8\);
+- 128 are bireversible; root group sizes \(C_2\):1,865, \(C_3\):2,360, \(S_3\):10,144.
+
+**Next step.** Priority: (i) resolve the 128 open ternary bireversible classes first (small, structurally constrained; test whether they are finite, free products, or have longer rigid/trivial-rigid behavior; do not invoke binary Prop. 3.9); (ii) run guarded \(K_i\)/finite-presentation probes on small-\(ng\) open codes; (iii) bounded length-5 exact and length-6 exact for \(ng\ge9\) only after optimizing/deduplicating; (iv) feed the reusable D60-1/D60-2/D60-3/D60-4 criteria and ternary cautions into Stage 4 (2-state \(m\)-ary) and Stage 5 structural gates.
+
+---
+
+## Appendix — exact open remainder (14,369 canonical minimal-3 codes)
+
+Convention: `code = sc(0) + 162 sc(1) + 162^2 sc(2)`, `sc(q)=27*pi_q+9*s0+3*s1+s2` with \(\pi\) in the lexicographic \(S_3\) list of §1.1.
+
+```
+702 706 717 719 726 727 737 740 745 746 749 752 847 848 854 856
+871 879 880 889 896 898 901 904 906 910 912 913 916 952 955 956
+958 961 962 1354 1358 1362 1363 1364 1365 1366 1381 1387 1388 1390 1391 1393
+1400 2295 2297 2303 2313 2314 2315 2317 2321 2349 2357 2363 2367 2368 2369 2371
+2375 2812 2815 2821 2825 2833 2839 2840 2845 2848 2852 2858 4379 4384 4385 4388
+4393 4397 4406 4412 4415 4420 4421 4424 4432 4433 4435 4442 4444 4445 4453 4460
+4462 4469 4471 4472 4478 5033 5051 5060 5068 5069 5072 5084 5093 5105 5107 5109
+5111 5114 5120 5129 5194 5195 5203 5218 5221 5223 5224 5226 5227 5228 5230 5232
+5233 5236 5243 5245 5254 5255 5257 5272 5281 5282 5299 5308 5317 5707 5708 5711
+5716 5720 5728 5737 5740 5755 5761 5764 5765 5999 6004 6017 6023 6026 6027 6028
+6029 6035 6036 6038 6043 6044 6045 6046 6047 6048 6050 6053 6054 6055 6056 6065
+6066 6068 6071 6072 6073 6074 6080 6081 6083 6089 6092 6098 6101 6104 6108 6110
+6119 6126 6128 6161 6167 6175 6179 6187 6190 6195 6196 6199 6202 6204 6205 6206
+6208 6217 6221 6226 6231 6235 6244 6253 6260 6280 6289 6491 6503 6509 6527 6530
+6542 6551 6558 6567 6569 6578 6581 6584 6661 6669 6673 6675 6676 6677 6679 6684
+6685 6687 6688 6690 6691 6693 6694 6696 6698 6703 6711 6712 6720 6722 6723 6725
+6729 6730 6731 6739 6749 6750 6756 6757 6766 6774 6775 7147 7151 7160 7165 7174
+7178 7186 7189 7213 7219 7222 7232 7457 7463 7466 7471 7483 7484 7486 7490 7492
+7493 7494 7495 7496 7502 7511 7520 7521 7525 7529 7538 7544 7546 7549 7556 7572
+7574 7575 7577 7619 7624 7628 7645 7646 7648 7651 7653 7654 7655 7657 7658 7662
+7663 7665 7666 7673 7675 7676 7678 7680 7681 7682 7684 7688 7690 7702 7708 7709
+7711 7712 7734 7735 7737 7738 7949 7952 7967 7970 7975 7976 7979 7985 7997 8000
+8006 8019 8021 8025 8027 8035 8039 8045 8110 8111 8131 8134 8137 8138 8139 8140
+8142 8143 8144 8146 8152 8158 8164 8165 8166 8167 8169 8171 8188 8191 8197 8198
+8204 8212 8215 8220 8221 8225 8233 8596 8600 8618 8623 8624 8627 8632 8644 8652
+8654 8656 8671 8677 8681 13136 13139 13154 13156 13163 13164 13165 13166 13170 13171 13172
+13174 13217 13220 13235 13244 13247 13785 13787 13795 13801 13805 13814 13815 13822 13823 13835
+13841 13844 13847 13848 13849 13862 13868 13871 13877 13880 13886 13889 13895 13898 13901 13904
+13937 13939 13943 13944 13947 13948 13949 13951 13966 13969 13975 13978 13984 13991 13996 14023
+14028 14029 14032 14038 14045 14047 14050 14053 14055 14059 14061 14062 14065 14083 14086 14088
+14089 14092 14422 14430 14432 14433 14434 14449 14458 14459 14467 14482 14484 14485 14486 14488
+14491 14494 14509 14512 14518 14519 14521 14530 14536 14537 14539 14540 14542 15233 15245 15263
+15272 15274 15275 15279 15280 15317 15326 15338 15341 15344 15353 15397 15400 15404 15406 15417
+15423 15424 15427 15432 15433 15435 15439 15441 15471 15477 15478 15495 15496 15498 15500 15506
+15512 15516 15517 15518 15520 15524 15531 15532 15540 15541 15544 15546 15547 15549 15550 15880
+15883 15888 15893 15901 15907 15908 15913 15915 15920 15924 15926 15928 15934 15935 15937 15947
+15949 15951 15952 15953 15955 15961 15976 15979 15988 15989 15994 15997 16001 16007 17338 17339
+17348 17365 17371 17372 17373 17375 17383 17419 17446 17447 17456 26758 26765 26766 26770 26774
+26775 26779 26783 26785 26787 26792 26800 26801 26808 26809 26810 26812 26814 26819 26820 26825
+26827 26828 26831 26833 26834 26835 26836 26837 26866 26873 26879 26882 26885 26888 27092 27101
+27109 27113 27114 27123 27124 27132 27133 27134 27141 27142 27143 27144 27145 27146 27148 27149
+27153 27154 27155 27156 27157 27158 27159 27160 27161 27190 27195 27196 27197 27205 27206 27215
+27243 27248 27257 27275 27282 27283 27284 27286 27287 27299 27302 27304 27305 27307 27308 27310
+27311 27313 27316 27319 27575 27578 27581 27584 27587 27590 27597 27602 27606 27607 27608 27609
+27610 27621 27622 27624 27625 27628 27630 27631 27632 27633 27634 27635 27637 27638 27640 27641
+27642 27643 27644 27646 27678 27683 27688 27689 27698 28217 28220 28223 28226 28229 28232 28235
+28238 28241 28271 28274 28277 28280 28283 28286 28289 28292 28295 28378 28541 28550 28557 28559
+28561 28562 28565 28593 28595 28601 28602 28606 28607 28610 28611 28612 28613 28615 28616 28619
+28702 28706 28715 28719 28720 28723 28724 28727 28729 28733 28735 28736 28742 28753 28754 28757
+28760 28762 28763 28764 28766 28768 28769 28771 28772 28773 28775 28777 28778 28780 28781 28811
+28814 28817 28820 28823 28826 28829 28832 28835 28881 28883 28885 28889 28893 28895 28896 28898
+28914 28916 28919 28923 28924 28925 28926 28928 28930 28931 28932 28933 28934 28935 28937 28938
+28939 28940 28941 28942 28943 28976 28979 28982 28985 28994 29026 29033 29042 29043 29044 29045
+29047 29048 29053 29055 29058 29059 29064 29069 29076 29077 29079 29080 29081 29082 29083 29086
+29088 29089 29090 29091 29092 29093 29095 29096 29097 29098 29099 29100 29101 29102 29103 29104
+29105 29134 29135 29136 29138 29140 29141 29146 29150 29156 30164 30168 30172 30173 30176 30179
+30182 30213 30214 30217 30221 30222 30223 30224 30226 30227 30230 30235 30236 30239 30330 30332
+30334 30338 30344 30375 30376 30377 30379 30383 30384 30385 30386 30388 30389 30392 30393 30395
+30397 30398 30401 30653 30662 30671 30783 30789 30797 30798 30803 30821 30822 30823 30824 30830
+30831 30832 30833 30842 30848 30851 30854 30857 30859 30860 30878 30883 30884 30886 30887 30905
+30909 30911 30912 30914 30923 30932 30939 30940 30941 30947 30954 30963 30965 30976 30978 30984
+30985 30987 30990 30993 30994 31035 31038 31039 31040 31048 31071 31074 31093 31098 31100 31102
+31271 31301 31310 31319 31346 31440 31443 31449 31452 31461 31467 31470 31471 31474 31476 31479
+31480 31494 31497 31506 31516 31524 31525 31534 31543 31552 31561 31570 31917 31922 31926 31931
+31935 31941 31945 31950 31952 31954 31955 31959 31961 31963 31964 31971 31980 31983 31996 31998
+31999 32004 32005 32006 32007 32008 32015 32017 32018 32052 32054 32062 32063 32079 32096 32097
+32099 32100 32111 32117 32120 32122 32123 32126 32129 32137 32138 32147 32154 32155 32156 32165
+32173 32174 32180 32181 32182 32183 32216 32219 32225 32228 32231 32234 32237 32279 32285 32288
+32405 32408 32412 32418 32421 32423 32428 32430 32433 32434 32435 32440 32443 32445 32446 32448
+32449 32450 32451 32452 32453 32455 32459 32460 32461 32462 32466 32468 32469 32470 32471 32477
+32478 32480 32486 32487 32488 32489 32496 32497 32503 32504 32507 32514 32521 32523 32524 32526
+32529 32530 32532 32533 32538 32543 32548 32550 32555 32556 32557 32558 32559 32560 32561 32727
+32744 32745 32747 32748 32759 32768 32771 32777 32793 32795 32802 32803 32804 32807 32813 32825
+32829 32831 32867 32876 32879 32882 32885 32892 32894 32898 32901 32904 32906 32907 32910 32914
+32916 32919 32920 32921 32922 32928 32931 32932 32933 32935 32937 32938 32939 32941 32945 32946
+32948 32952 32955 32956 32960 32964 32965 32966 32968 32973 32974 32975 32976 32977 32982 32983
+32985 32987 32991 32993 32995 32997 32998 33000 33010 33012 33015 33016 33018 33019 33024 33027
+33029 33036 33039 33041 33042 33043 33044 33045 33047 33375 33380 33384 33389 33390 33392 33393
+33396 33399 33400 33403 33408 33412 33417 33418 33419 33421 33422 33427 33429 33431 33432 33433
+33434 33438 33441 33442 33454 33455 33456 33457 33458 33462 33463 33465 33466 33471 33473 33476
+33508 33509 33510 33512 33520 33521 33530 33537 33545 33549 33551 33562 33569 33572 33575 33578
+33584 33587 33593 33602 33604 33605 33629 33630 33631 33632 33638 33675 33676 33677 33683 33686
+33863 33866 33867 33870 33875 33878 33879 33888 33891 33892 33893 33894 33898 33900 33901 33902
+33906 33907 33910 33915 33917 33920 33921 33924 33925 33926 33927 33928 33929 33934 33935 33943
+33945 33947 33951 33952 33953 33954 33955 33956 33961 33969 33970 33978 33979 33981 33982 33987
+33988 33990 33991 33994 33996 33998 34002 34006 34007 34010 34014 34015 34016 34017 34018 34185
+34193 34197 34199 34210 34214 34217 34220 34223 34226 34229 34235 34241 34242 34244 34250 34253
+34269 34270 34271 34278 34279 34283 34285 34287 34289 34324 34333 34334 34350 34352 34353 34355
+34356 34359 34361 34365 34368 34372 34374 34377 34378 34379 34380 34382 34384 34386 34387 34388
+34389 34390 34395 34399 34403 34404 34406 34407 34409 34410 34411 34412 34413 34415 34416 34418
+34419 34422 34426 34431 34432 34433 34434 34435 34436 34440 34441 34442 34443 34444 34449 34450
+34453 34455 34456 34458 34459 34462 34464 34465 34470 34471 34476 34477 34480 34482 34485 34487
+34488 34492 34495 34503 34504 34833 34839 34841 34842 34845 34851 34857 34861 34866 34868 34870
+34871 34875 34879 34887 34896 34897 34898 34899 34900 34910 34912 34914 34920 34922 34924 34925
+34937 34968 34970 34978 34979 34991 35157 35160 35169 35192 35195 35198 35199 35200 35201 35203
+35204 35207 35214 35223 35224 35225 35249 35252 35253 35257 35258 35261 35331 35354 35357 35361
+35366 35373 35376 35385 35386 35387 35399 35406 35407 35410 35411 35414 35415 35419 35420 35423
+35481 35486 35513 35516 35521 35522 35525 35530 35531 35539 35540 35546 35547 35548 35549 35550
+35551 35552 35554 35555 35556 35557 35558 35570 35573 35576 35577 35579 35581 35582 35585 35594
+35602 35603 35606 35612 35808 35817 35840 35843 35845 35846 35847 35848 35849 35851 35852 35854
+35862 35869 35871 35872 35873 35874 35875 35876 35877 35878 35880 35881 35882 35892 35894 35896
+35900 35901 35902 35903 35917 35926 35927 35930 35969 35970 35996 36002 36004 36005 36008 36010
+36012 36013 36014 36016 36023 36027 36029 36030 36031 36032 36035 36039 36040 36041 36044 36054
+36055 36058 36059 36062 36063 36067 36068 36077 36082 36086 36092 36095 36291 36296 36303 36316
+36318 36324 36326 36328 36329 36331 36332 36334 36335 36336 36337 36338 36340 36345 36351 36353
+36354 36355 36356 36357 36358 36362 36363 36364 36365 36378 36379 36380 36382 36383 36387 36389
+36391 36392 36397 36399 36400 36406 36409 36410 36419 36942 36944 36968 36971 36974 36977 36980
+36983 36986 36989 36995 36996 36997 36998 37007 37019 37022 37025 37035 37037 37039 37040 37043
+37104 37106 37144 37145 37148 37151 37159 37181 37187 37196 37199 37205 37266 37268 37275 37288
+37298 37306 37307 37309 37310 37313 37317 37320 37321 37322 37329 37342 37343 37349 37360 37361
+37363 37367 37427 37430 37454 37457 37460 37462 37463 37466 37469 37472 37474 37475 37477 37479
+37481 37484 37487 37489 37490 37494 37495 37496 37497 37498 37499 37501 37502 37511 37521 37525
+37526 37529 37533 37535 37543 37544 37550 37553 37587 37589 37590 37592 37622 37625 37628 37629
+37630 37631 37635 37637 37641 37643 37646 37647 37649 37650 37652 37656 37658 37659 37660 37661
+37662 37664 37666 37667 37683 37684 37685 37687 37691 37693 37694 37695 37696 37697 37706 37712
+37715 37749 37752 37774 37776 37782 37784 37786 37788 37791 37792 37793 37794 37795 37796 37797
+37801 37803 37805 37806 37809 37812 37813 37818 37819 37820 37821 37822 37823 37824 37828 37831
+37846 37847 37849 37850 37855 37856 37857 37858 37859 37864 37867 37877 38885 38912 38916 38918
+38920 38921 38930 38937 38939 38942 38950 38951 38962 38965 38969 38970 38971 38974 38975 38978
+39078 39080 39082 39083 39089 39099 39101 39102 39111 39113 39124 39127 39132 39133 39134 39136
+39140 39207 39219 39232 39235 39240 39242 39244 39245 39257 39261 39263 39264 39273 39274 39286
+39294 39296 39298 39311 39374 39383 39390 39464 39470 39473 39531 39536 39537 39545 39548 39551
+39552 39563 39569 39572 39578 39579 39581 39596 39598 39599 39602 39604 39605 39606 39608 39623
+39626 39632 39633 39635 39637 39644 39653 39659 39660 39662 39677 39680 39686 39687 39689 39695
+39696 39701 39702 39705 39707 39711 39732 39733 39734 39742 39756 39758 39760 39765 39766 39767
+39784 39786 39787 39793 39795 39796 39803 39810 39813 39814 39817 39819 39820 39821 39824 39840
+39841 39846 39847 39849 39850 40022 40031 40038 40049 40058 40061 40085 40086 40088 40091 40092
+40112 40115 40130 40142 40145 40182 40187 40188 40191 40196 40197 40199 40214 40220 40228 40242
+40266 40272 40273 40275 40281 40282 40290 40291 40301 40302 40304 40305 40306 40307 40308 40309
+40318 40330 40332 40333 40336 40665 40667 40668 40674 40677 40686 40698 40700 40702 40703 40708
+40709 40711 40712 40725 40727 40728 40729 40730 40731 40734 40737 40738 40740 40752 40753 40756
+40762 40765 40773 40775 40780 40781 40783 40784 40786 40790 40827 40829 40830 40832 40839 40841
+40848 40859 40865 40867 40868 40872 40874 40875 40876 40877 40883 40884 40885 40886 40897 40898
+40899 40900 40901 40902 40903 40904 40913 40927 40928 40931 40937 40938 40940 40946 40948 40949
+40952 40955 40958 40991 40992 40994 41003 41004 41006 41009 41010 41018 41019 41021 41027 41030
+41036 41037 41038 41046 41047 41048 41060 41062 41063 41064 41072 41075 41090 41091 41093 41100
+41102 41108 41111 41117 41118 41119 41120 41127 41129 41135 41138 41141 41144 41145 41153 41154
+41156 41160 41163 41165 41166 41172 41181 41183 41190 41191 41194 41196 41197 41198 41199 41201
+41203 41205 41207 41209 41210 41220 41221 41223 41224 41225 41227 41228 41235 41251 41253 41254
+41259 41261 41262 41264 41268 41269 41270 41271 41272 41274 41275 41276 41277 41278 41279 41280
+41281 41282 41284 41289 41290 41298 41299 41301 41302 41304 41305 41307 41308 41477 41478 41480
+41487 41489 41496 41507 41514 41516 41519 41523 41524 41525 41531 41533 41534 41545 41546 41547
+41549 41550 41551 41552 41555 41561 41571 41573 41579 41585 41587 41588 41597 41600 41603 41606
+41637 41639 41640 41642 41643 41646 41649 41652 41654 41655 41658 41667 41668 41676 41677 41679
+41681 41685 41687 41691 41694 41696 41706 41707 41708 41709 41710 41712 41721 41722 41733 41734
+41739 41740 41745 41746 41747 41748 41750 41756 41758 41760 41761 41762 41763 41764 41766 41768
+41770 41772 41775 41776 41784 41785 41787 41788 41790 41791 41793 41794 42123 42126 42128 42132
+42135 42144 42148 42149 42150 42156 42165 42167 42168 42170 42172 42175 42177 42179 42180 42181
+42192 42193 42194 42195 42196 42197 42198 42199 42202 42205 42219 42220 42223 42229 42230 42231
+42232 42233 42236 42238 42239 42241 42251 42287 42297 42299 42323 42324 42325 42326 42332 42334
+42339 42341 42342 42344 42348 42349 42351 42352 42368 42376 42377 42380 42393 42394 42395 42397
+42401 42404 42407 42449 42450 42452 42455 42461 42464 42486 42490 42494 42495 42503 42509 42512
+42514 42515 42531 42533 42539 42540 42542 42558 42563 42565 42568 42569 42573 42576 42578 42590
+42596 42603 42609 42611 42612 42614 42615 42617 42618 42621 42639 42641 42646 42647 42648 42649
+42650 42654 42655 42657 42658 42663 42665 42668 42669 42672 42673 42674 42676 42677 42690 42691
+42693 42699 42700 42702 42703 42715 42717 42718 42719 42723 42724 42726 42727 42728 42729 42730
+42731 42733 42735 42736 42737 42738 42739 42744 42754 42757 42763 42765 42766 42933 42935 42936
+42938 42945 42954 42958 42965 42972 42973 42977 42979 42981 42987 42990 42992 42993 42995 42996
+42998 42999 43000 43001 43019 43020 43022 43028 43040 43041 43043 43045 43046 43052 43054 43058
+43064 43095 43097 43098 43100 43101 43103 43104 43107 43110 43112 43113 43116 43120 43126 43127
+43128 43130 43134 43135 43136 43137 43138 43143 43144 43149 43152 43154 43155 43157 43158 43159
+43161 43163 43174 43179 43182 43183 43188 43189 43201 43203 43204 43206 43207 43208 43211 43212
+43213 43218 43219 43221 43224 43225 43228 43230 43252 43581 43583 43584 43590 43593 43602 43614
+43616 43618 43619 43627 43631 43635 43641 43644 43645 43646 43647 43648 43658 43659 43672 43687
+43688 43689 43690 43691 43692 43693 43699 43700 43702 43712 53001 53006 53015 53035 53044 53045
+53053 53055 53056 53059 53062 53065 53066 53068 53069 53071 53074 53077 53163 53165 53167 53171
+53172 53176 53180 53181 53182 53186 53190 53192 53193 53194 53196 53202 53205 53207 53214 53215
+53216 53217 53219 53222 53223 53225 53227 53228 53231 53232 53233 53234 53235 53236 53237 53239
+53240 53241 53242 53243 53273 53277 53278 53279 53287 53288 53297 53659 53668 53679 53682 53683
+53688 53689 53690 53691 53693 53706 53707 53708 53712 53713 53714 53715 53716 53717 53718 53719
+53720 53721 53722 53723 53728 53729 53760 53764 53770 53771 53780 54461 54464 54473 54477 54479
+54481 54482 54485 54513 54515 54517 54521 54526 54527 54530 54531 54532 54533 54535 54536 54539
+54621 54623 54625 54629 54630 54634 54638 54639 54641 54643 54647 54675 54688 54693 54694 54695
+54698 54701 54785 54801 54802 54803 54805 54806 54809 54837 54838 54839 54841 54845 54846 54847
+54850 54851 54854 54855 54856 54857 54859 54860 54863 54946 54949 54950 54955 54958 54959 54964
+54967 54968 54976 54979 54985 54987 54988 54997 55002 55003 55004 55006 55008 55011 55012 55013
+55015 55016 55017 55020 55021 55022 55024 55025 55056 55060 55064 55066 55067 55070 55076 55108
+55109 55112 55117 55121 55125 55126 55127 55129 55133 55134 55136 55137 55140 55142 55146 55149
+55150 55158 55160 55161 55163 55164 55167 55168 55169 55170 55171 55172 55173 55174 55175 55176
+55177 55178 55179 55181 55182 55183 55184 55185 55186 55187 55215 55217 55218 55219 55221 55222
+55229 55231 55235 55238 55279 55288 55291 55292 55299 55300 55303 55321 55324 55326 55327 55330
+55332 55333 55334 55335 55336 55337 55339 55340 55341 55342 55344 55345 55346 55348 55349 55380
+55381 55390 55400 56566 56574 56575 56578 56582 56584 56619 56620 56623 56628 56629 56630 56632
+56633 56636 56637 56641 56642 56645 56897 56911 57039 57065 57072 57074 57075 57119 57126 57127
+57128 57129 57147 57173 57175 57182 57195 57217 57219 57222 57223 57225 57226 57229 57230 57231
+57234 57235 57236 57238 57239 57244 57246 57250 57253 57256 57258 57262 57269 57271 57272 57279
+57280 57281 57283 57284 57289 57306 57307 57309 57310 57316 57319 57323 57325 57327 57333 57334
+57335 57339 57343 57525 57539 57545 57551 57554 57555 57556 57560 57563 57570 57579 57580 57591
+57593 57597 57599 57601 57607 57608 57609 57610 57611 57615 57617 57651 57652 57653 57662 57671
+57687 57693 57709 57715 57718 57719 57724 57738 57741 57742 57751 57768 57769 57778 57787 57792
+57795 57796 57799 57805 58185 58189 58198 58207 58225 58339 58341 58349 58361 58366 58369 58370
+58381 58390 58399 58413 58417 58422 58423 58424 58426 58458 58459 58469 58471 58472 58489 58497
+58511 58514 58515 58523 58526 58529 58530 58531 58532 58533 58534 58535 58536 58538 58540 58542
+58543 58544 58552 58553 58554 58556 58557 58558 58559 58560 58561 58562 58567 58571 58580 58584
+58585 58586 58587 58588 58589 58596 58598 58602 58604 58605 58607 58611 58613 58614 58616 58619
+58623 58624 58629 58631 58632 58633 58634 58635 58639 58642 58643 58672 58690 58693 58694 58736
+58739 58757 58983 58987 58989 58997 59003 59012 59013 59015 59021 59022 59024 59025 59028 59037
+59039 59046 59047 59048 59049 59051 59055 59058 59066 59067 59068 59073 59074 59075 59105 59109
+59111 59120 59129 59133 59145 59149 59151 59158 59161 59163 59164 59166 59167 59175 59176 59177
+59178 59179 59181 59182 59184 59186 59187 59188 59190 59191 59192 59193 59194 59196 59199 59200
+59202 59203 59204 59205 59208 59209 59210 59211 59212 59218 59220 59221 59226 59227 59229 59230
+59231 59233 59235 59237 59238 59239 59241 59242 59244 59245 59247 59248 59253 59254 59256 59257
+59259 59260 59262 59263 59265 59267 59268 59269 59271 59273 59277 59283 59285 59287 59288 59289
+59291 59635 59637 59645 59647 59653 59656 59662 59665 59666 59673 59674 59677 59686 59695 59700
+59701 59702 59707 59709 59710 59718 59720 59722 59765 59807 59809 59815 59818 59819 59828 59836
+59838 59844 59845 59846 59848 59863 59871 59872 59873 59875 59880 59881 59882 59915 59917 59919
+59920 59923 59926 59927 59929 59930 59947 59949 59955 59959 59970 59971 59972 59973 59976 59979
+59980 59981 59983 59984 59990 59991 59997 59998 60001 60006 60007 60008 60010 60015 60016 60017
+60019 60024 60025 60026 60028 60034 60035 60037 60040 60042 60043 60044 60051 60054 60055 60057
+60060 60062 60063 60065 60069 60071 60074 60079 60085 60087 60088 60089 60090 60091 60092 60435
+60441 60453 60455 60461 60462 60463 60467 60470 60479 60483 60484 60486 60487 60495 60497 60507
+60508 60509 60513 60514 60515 60516 60517 60521 60523 60525 60526 60527 60529 60531 60533 60562
+60567 60568 60569 60577 60578 60587 60591 60597 60603 60609 60616 60617 60619 60622 60624 60625
+60628 60631 60632 60634 60646 60649 60651 60652 60654 60655 60656 60657 60659 60661 60669 60670
+60678 60679 60685 60686 60687 60688 60693 60694 60697 60699 60700 60702 60703 60706 60708 60709
+60715 60720 60721 60726 60727 60730 60733 60735 60736 60739 60748 61103 61105 61111 61114 61115
+61120 61123 61131 61132 61140 61141 61142 61143 61144 61159 61165 61167 61168 61169 61211 61213
+61219 61222 61223 61225 61401 61413 61434 61439 61444 61448 61458 61467 61468 61469 61488 61489
+61492 61493 61496 61497 61501 61502 61505 61563 61575 61589 61596 61597 61600 61601 61604 61605
+61609 61610 61617 61620 61629 61630 61631 61650 61652 61654 61655 61658 61664 61725 61729 61756
+61763 61765 61766 61768 61771 61774 61783 61790 61791 61792 61793 61795 61798 61799 61801 61812
+61817 61820 61821 61823 61825 61826 61837 61840 61843 61846 61847 61850 61887 61899 61913 61917
+61919 61921 61925 61927 61928 61929 61930 61933 61934 61935 61936 61937 61944 61952 61953 61954
+61955 61956 61957 61958 61959 61961 61962 61963 61964 61974 61975 61979 61982 61983 61984 61985
+61988 61991 61992 61994 61998 62000 62008 62009 62012 62018 62237 62239 62241 62245 62248 62249
+62253 62254 62257 62258 62266 62271 62272 62274 62275 62276 62279 62280 62281 62283 62284 62285
+62287 62298 62299 62302 62303 62306 62308 62311 62312 62320 62326 62329 62330 62332 62339 62373
+62377 62385 62406 62407 62411 62413 62414 62416 62419 62420 62422 62427 62433 62434 62436 62437
+62438 62441 62442 62443 62445 62446 62447 62460 62461 62462 62469 62470 62473 62477 62483 62488
+62492 62501 63212 63225 63226 63227 63230 63233 63240 63241 63242 63250 63251 63263 63265 63269
+63279 63281 63283 63284 63287 63345 63349 63357 63371 63377 63382 63387 63388 63389 63392 63395
+63402 63404 63411 63423 63424 63425 63428 63431 63432 63436 63440 63441 63442 63443 63446 63449
+63511 63541 63549 63550 63551 63554 63557 63561 63562 63564 63565 63566 63573 63587 63590 63593
+63599 63603 63604 63605 63607 63611 63673 63697 63698 63706 63707 63709 63714 63715 63716 63723
+63724 63730 63733 63734 63739 63741 63742 63743 63745 63751 63765 63766 63769 63770 63777 63784
+63787 63788 63797 63831 63843 63855 63857 63861 63863 63864 63865 63867 63869 63872 63873 63874
+63875 63876 63879 63881 63882 63884 63885 63886 63891 63894 63896 63900 63901 63902 63903 63904
+63905 63906 63909 63910 63911 63917 63923 63927 63928 63929 63931 63935 63936 63938 63940 63941
+63950 63956 63959 63993 63997 64027 64029 64030 64038 64039 64040 64047 64048 64051 64053 64054
+64056 64057 64063 64065 64066 64067 64069 64072 64073 64075 64089 64090 64091 64093 64094 64099
+64100 64101 64102 64103 64111 64121 65155 65156 65161 65164 65165 65170 65173 65174 65181 65182
+65194 65195 65206 65209 65210 65214 65215 65218 65219 65222 65289 65301 65323 65326 65327 65330
+65332 65343 65344 65346 65355 65357 65367 65368 65369 65371 65377 65378 65380 65384 65390 65477
+65485 65488 65489 65505 65506 65517 65518 65533 65538 65539 65542 65705 65713 65717 65731 65775
+65791 65793 65813 65820 65821 65822 65825 65842 65843 65849 65851 65867 65870 65874 65876 65879
+65890 65893 65895 65896 65897 65901 65903 65904 65919 65921 65922 65924 65930 65963 65965 65967
+65973 65974 65977 65979 65983 65986 65994 65998 66000 66001 66002 66004 66005 66006 66010 66011
+66013 66027 66028 66031 66037 66040 66044 66046 66054 66055 66058 66064 66071 66075 66081 66082
+66085 66087 66091 66094 66261 66265 66273 66287 66293 66295 66301 66302 66303 66304 66305 66309
+66310 66311 66321 66324 66327 66329 66330 66331 66333 66337 66338 66350 66356 66357 66359 66365
+66366 66367 66372 66373 66376 66383 66386 66389 66392 66427 66429 66435 66441 66454 66463 66464
+66466 66472 66481 66510 66511 66517 66519 66520 66526 66532 66535 66542 66544 66550 66553 66561
+66571 66577 66937 66943 66955 66969 66970 66972 66974 66976 66982 66997 67009 67018 67024 67030
+67075 67083 67109 67111 67116 67117 67118 67120 67125 67126 67129 67143 67145 67171 67172 67175
+67176 67180 67181 67182 67183 67184 67190 67193 67233 67237 67249 67251 67261 67269 67271 67274
+67278 67279 67280 67281 67282 67283 67284 67286 67288 67290 67291 67292 67302 67304 67306 67307
+67308 67309 67310 67317 67319 67332 67334 67335 67337 67338 67340 67341 67344 67345 67346 67347
+67349 67350 67352 67353 67354 67355 67356 67358 67359 67360 67361 67362 67363 67364 67371 67377
+67379 67382 67383 67388 67391 67395 67399 67411 67431 67435 67440 67453 67465 67468 67469 67471
+67476 67477 67494 67495 67498 67503 67512 67513 67515 67519 67522 67523 67526 67539 67546 67549
+67719 67723 67731 67745 67749 67751 67752 67760 67761 67762 67763 67767 67768 67769 67770 67772
+67773 67776 67779 67788 67791 67793 67794 67795 67796 67799 67815 67817 67823 67824 67825 67826
+67827 67829 67830 67831 67832 67841 67847 67850 67881 67885 67887 67893 67897 67899 67905 67906
+67907 67911 67912 67913 67921 67923 67924 67925 67927 67929 67931 67932 67934 67935 67936 67938
+67940 67946 67948 67950 67951 67952 67953 67954 67956 67958 67959 67960 67965 67977 67978 67983
+67984 67986 67989 67990 67992 67993 67994 67997 67998 68002 68004 68005 68007 68008 68010 68012
+68016 68017 68019 68020 68028 68029 68032 68035 68037 68038 68367 68371 68379 68395 68401 68403
+68412 68414 68421 68422 68437 68439 68440 68441 68443 68449 68464 68467 68473 68476 68477 68478
+68479 68482 68485 68495 68529 68533 68541 68555 68557 68559 68565 68566 68567 68569 68571 68574
+68575 68576 68578 68583 68584 68586 68587 68590 68592 68593 68594 68595 68596 68597 68598 68611
+68620 68621 68624 68637 68638 68641 68644 68647 68648 68650 68651 68657 68691 68695 68697 68709
+68718 68719 68727 68728 68729 68731 68734 68736 68737 68738 68746 68749 68751 68755 68756 68757
+68758 68759 68772 68781 68783 68786 68799 68800 68802 68803 68805 68806 68807 68808 68809 68810
+68811 68812 68813 68817 68819 68820 68821 68822 68826 68830 68832 68834 68835 68837 68838 68840
+68846 68853 68857 68859 68880 68881 68889 68891 68893 68899 68902 68907 68908 68914 68916 68918
+68920 68921 68935 68938 68943 68944 68947 68961 68962 68970 68971 68972 68974 68980 68983 68988
+68989 68995 68997 69001 69007 69010 69177 69189 69201 69202 69203 69207 69209 69210 69211 69215
+69217 69219 69220 69221 69223 69225 69227 69230 69231 69234 69235 69237 69238 69240 69242 69243
+69244 69245 69246 69255 69257 69263 69264 69266 69272 69282 69283 69284 69286 69288 69289 69290
+69293 69296 69298 69302 69308 69339 69345 69351 69355 69357 69364 69370 69372 69373 69379 69380
+69382 69388 69393 69394 69399 69400 69402 69403 69405 69407 69415 69418 69424 69426 69427 69432
+69433 69444 69445 69447 69448 69450 69451 69454 69456 69457 69459 69461 69462 69463 69468 69469
+69474 69475 69477 69478 69483 69494 69496 69825 69829 69837 69851 69853 69855 69859 69861 69862
+69863 69870 69871 69879 69880 69883 69886 69888 69889 69890 69891 69892 69904 69907 69912 69913
+69916 69934 69935 69937 69940 69943 69944 69946 132869 132878 132885 132886 132887 132889 132893 132894
+132897 132900 132901 132902 132906 132909 132910 132911 132918 132919 132920 132921 132922 132923 132924 132927
+132928 132929 132930 132933 132935 132939 132940 132941 132942 132943 132944 132945 132946 132947 132975 132978
+132980 132981 132982 132985 132988 132992 132995 132998 133001 133034 133047 133048 133049 133051 133052 133055
+133056 133057 133061 133068 133069 133080 133081 133082 133083 133084 133085 133086 133087 133088 133089 133090
+133091 133092 133093 133094 133095 133096 133097 133098 133099 133100 133101 133102 133103 133104 133105 133106
+133107 133108 133109 133142 133143 133144 133153 133163 133209 133211 133213 133217 133224 133225 133234 133235
+133243 133245 133246 133248 133249 133251 133252 133254 133256 133259 133262 133263 133264 133265 133266 133267
+133268 133269 133270 133271 133302 133310 133313 133316 133358 133383 133385 133386 133395 133461 133464 133466
+133467 133471 133474 133477 133481 133484 133487 133678 133679 133682 133687 133688 133695 133696 133699 133700
+133703 133736 133738 133746 133752 133785 133790 133795 133796 133799 133839 133840 133841 133848 133849 133850
+133857 133858 133859 133866 133869 133872 133873 133874 133878 133881 133890 133893 133894 133895 133899 133900
+133901 133902 133903 133904 133905 133907 133911 133912 133913 133917 133919 133947 133948 133950 133952 133953
+133958 133960 133963 133967 133970 133973 134327 134330 134334 134336 134338 134342 134344 134345 134348 134352
+134355 134357 134364 134367 134368 134384 134386 134390 134394 134811 134812 134816 134820 134821 134822 134829
+134831 134833 134838 134841 134844 134850 134853 134854 134862 134865 134866 134867 134868 134872 134873 134874
+134875 134876 134877 134881 134883 134884 134885 134886 134890 134891 134920 134926 135626 135629 135632 135638
+135640 135641 135643 135647 135655 135663 135664 135673 135682 135697 135700 135701 135736 135745 135746 135798
+135799 135804 135806 135807 135808 135859 135860 135878 135879 135881 135885 135888 135907 135908 135916 135957
+135960 135966 135968 135969 135987 135994 135997 136024 136035 136036 136038 136041 136042 136047 136050 136051
+136277 136280 136287 136288 136289 136302 136311 136334 136342 136343 136388 136397 136431 136438 136440 136441
+136443 136444 136446 136448 136449 136450 136451 136452 136455 136470 136473 136495 136496 136504 136505 136524
+136527 136533 136536 136549 136558 136559 136917 136921 136926 136927 136928 136935 136936 136937 136947 136956
+136959 136981 136982 136990 137026 137035 137036 137084 137087 137096 137098 137099 137101 137102 137105 137113
+137114 137122 137130 137131 137132 137146 137150 137154 137155 137156 137157 137158 137159 137193 137198 137203
+137204 137207 137213 137246 137247 137248 137256 137258 137259 137261 137262 137263 137264 137265 137267 137274
+137275 137276 137286 137288 137290 137292 137293 137294 137298 137301 137302 137303 137312 137316 137317 137318
+137319 137320 137321 137322 137328 137330 137334 137337 137339 137342 137343 137345 137346 137348 137355 137360
+137364 137366 137369 137374 137375 137406 137409 137410 137415 137416 137421 137422 137424 137425 137426 137427
+137428 137429 137430 137431 137435 137436 137437 137443 137445 137446 137451 137455 137456 137461 137462 137464
+137465 137470 137472 137473 137478 137480 137483 137484 137485 137489 137490 137491 137496 137497 137499 137500
+137502 137503 137505 137506 137508 137511 137517 137518 137522 137526 137527 137530 137531 137537 137745 137747
+137754 137760 137769 137778 137781 137782 137787 137788 137790 137792 137799 137800 137801 137805 137807 137835
+137842 137855 137899 137908 137909 138375 138380 138384 138385 138393 138394 138395 138398 138405 138408 138409
+138414 138426 138429 138438 138439 138441 138442 138447 138449 138450 138454 138489 138541 138542 138545 138547
+138548 138550 138554 138563 138565 138567 138569 138576 138577 138578 138579 138580 138589 138595 138598 138604
+138605 138607 138609 138613 138616 138617 138651 138652 138661 138662 138702 138704 138705 138706 138708 138711
+138712 138714 138716 138722 138723 138725 138726 138729 138731 138732 138733 138738 138739 138741 138745 138747
+138750 138752 138758 138760 138761 138764 138765 138766 138768 138769 138772 138774 138775 138776 138777 138779
+138780 138782 138783 138785 138786 138787 138789 138791 138792 138795 138797 138801 138803 138804 138806 138813
+138822 138824 138864 138866 138867 138870 138871 138873 138874 138876 138878 138882 138883 138889 138891 138895
+138900 138901 138903 138904 138910 138913 138918 138919 138922 138927 138928 138929 138931 138936 138937 138940
+138942 138945 138946 138951 138952 138954 138955 138957 138958 138963 138966 138986 138994 139185 139186 139194
+139195 139196 139205 139212 139213 139214 139215 139217 139218 139227 139236 139239 139240 139241 139246 139247
+139249 139250 139258 139259 139261 139833 139842 139843 139844 139851 139852 139867 139872 139875 139876 139887
+139888 139892 139897 139898 139900 139906 140005 140006 140014 140017 140027 140029 140037 140038 140046 140047
+140048 140059 140064 140068 140069 140070 140071 140074 140075 140166 140168 140175 140177 140179 140180 140189
+140190 140199 140200 140208 140209 140210 140222 140225 140229 140231 140233 140234 140237 140341 140370 140371
+140372 140504 140652 140658 140661 140662 140663 140667 140676 140685 140688 140689 140690 140691 140694 140697
+140706 140708 140715 140716 140717 140718 140721 140730 140741 140816 140820 140823 140824 140833 140847 140850
+140851 140853 140856 140870 140874 140877 140878 140880 140897 140905 140976 140977 140978 140979 140980 140984
+140986 140989 140990 140995 141013 141014 141015 141016 141017 141019 141020 141031 141034 141035 141037 141039
+141040 141042 141043 141044 141046 141047 141052 141057 141058 141059 141060 141061 141062 141064 141069 141070
+141071 141129 141134 141138 141139 141140 141142 141146 141148 141149 141150 141155 141156 141174 141176 141177
+141179 141180 141182 141188 141193 141194 141195 141196 141198 141200 141201 141202 141203 141204 141205 141207
+141209 141210 141212 141213 141215 141220 141221 141223 141224 141229 141231 141300 141303 141310 141319 141336
+141337 141341 141354 141355 141361 141363 141364 141366 141367 141370 141381 141944 141947 141956 141957 141958
+141959 141962 141965 141972 141973 141990 141991 141992 141993 141999 142000 142011 142015 142017 142018 142019
+142119 142120 142121 142134 142152 142153 142154 142155 142157 142158 142162 142163 142173 142174 142175 142176
+142180 142181 142281 142314 142315 142316 142430 142436 142438 142440 142443 142444 142445 142446 142447 142448
+142451 142470 142471 142472 142477 142478 142479 142480 142482 142484 142486 142487 142497 142498 142500 142501
+142502 142504 142505 142506 142508 142509 142511 142513 142516 142517 142519 142524 142525 142527 142528 142587
+142589 142593 142596 142598 142599 142605 142607 142611 142613 142632 142634 142638 142640 142641 142642 142643
+142644 142647 142659 142660 142661 142662 142663 142667 142668 142669 142670 142671 142674 142677 142679 142680
+142686 142688 142689 142796 142804 142807 142821 142822 142824 142825 142833 142842 143888 143892 143893 143896
+143900 143902 143905 143906 143937 143938 143941 143944 143947 143949 143950 143953 143957 144045 144047 144054
+144055 144056 144099 144100 144101 144102 144108 144109 144110 144112 144124 144216 144217 144218 144226 144261
+144262 144271 144272 144274 144276 144381 144384 144386 144390 144391 144393 144395 144445 144448 144449 144454
+144457 144458 144460 144461 144462 144466 144467 144470 144471 144474 144475 144476 144544 144552 144553 144554
+144555 144557 144606 144608 144609 144611 144618 144619 144620 144621 144622 144623 144624 144626 144627 144628
+144629 144630 144632 144633 144634 144635 144636 144637 144638 144705 144708 144714 144715 144763 144768 144769
+144772 144783 144788 144791 144795 144796 144797 144799 144800 144870 144875 144920 144928 144940 144943 144944
+144952 144953 144959 144960 144961 145017 145028 145035 145037 145041 145082 145089 145091 145095 145098 145099
+145100 145104 145106 145109 145114 145115 145116 145118 145190 145194 145198 145200 145248 145252 145265 145279
+145351 145362 145406 145414 145415 145423 145431 145432 145433 145438 145439 145444 145448 145503 145508 145513
+145514 145521 145522 145523 145524 145525 145526 145568 145575 145577 145578 145584 145586 145590 145593 145594
+145595 145599 145600 145601 145604 145605 145608 145609 145610 145675 145676 145677 145684 145687 145737 145738
+145746 145755 145756 145757 145762 145763 145764 145844 145848 145850 145888 145903 145904 145906 145914 145916
+145919 145924 145925 145932 145934 145994 145995 146001 146004 146006 146010 146011 146012 146013 146014 146015
+146064 146066 146067 146069 146072 146076 146077 146079 146081 146085 146087 146088 146090 146094 146095 146096
+146154 146156 146157 146163 146164 146166 146170 146172 146173 146174 146175 146177 146208 146211 146212 146226
+146227 146229 146238 146239 146247 146248 146249 146250 146256 146258 146330 146332 146333 146337 146386 146394
+146400 146401 146402 146411 146414 146418 146419 146475 146484 146486 146490 146492 146493 146494 146495 146499
+146501 146547 146549 146555 146562 146563 146574 146580 146581 146582 146637 146652 146655 146657 146661 146710
+146716 146720 146724 146736 146742 146744 146810 146818 146820 146858 146872 146895 146899 146961 146964 146972
+146979 146980 146981 147017 147033 147035 147036 147048 147049 147062 147066 147068 147123 147132 147133 147144
+147196 147198 147199 147210 147224 147288 147297 147298 147300 147302 147303 147306 147372 147373 147381 147382
+147383 147391 147392 147450 147452 147453 147459 147460 147462 147466 147468 147469 147470 147471 147473 147534
+147535 147543 147545 147552 147612 147614 147615 147621 147622 147624 147626 147630 147631 147633 147697 147707
+147714 147715 147771 147778 147780 147781 147782 147786 147788 147789 147790 147791 147792 147858 147859 147860
+147876 147877 147878 147933 147934 147939 147942 147943 147948 147951 147952 147953 147955 147957 148020 148022
+148038 148040 148095 148096 148101 148104 148105 148106 148114 148184 148200 148260 148266 148267 148269 148276
+148363 148419 148421 148422 148428 148429 148431 148432 148436 148437 148439 148440 148581 148590 148591 148592
+148593 148594 148599 148600 148602 153128 153130 153134 153136 153137 153294 153296 153299 153300 153301 153302
+153303 153304 153305 153780 153783 153785 153936 153942 153946 153948 154098 154100 154106 154107 154108 154112
+154251 154262 154266 154269 154272 154275 154276 154422 154428 154745 154748 154754 154755 154757 154763 154910
+154914 154916 154917 154925 155241 155243 155727 155729 155891 155895 211599 211601 211607 211608 211609 211612
+211617 211619 211621 211622 211625 211626 211629 211630 211638 211641 211642 211653 211654 211655 211657 211658
+211660 211662 211663 211664 211665 211666 211667 211670 212112 212113 212114 212115 212118 212120 212124 212125
+212126 212127 212136 212137 212138 212139 212140 212141 212150 212152 212159 212165 212247 212248 212255 212256
+212258 212261 212266 212274 212275 212276 212277 212282 212287 212288 212289 212299 212300 212301 212302 212303
+212304 212305 212306 212307 212309 212310 212311 212313 212316 212319 212320 212321 212322 212323 212325 212327
+212355 212356 212357 212363 212365 212366 212375 213570 213573 213574 213575 213576 213582 213585 213594 213597
+213598 213599 213600 213601 213603 213605 213607 213608 213610 213613 213617 213623 214364 214367 214372 214384
+214388 214396 214420 214421 214423 214430 214526 214529 214530 214531 214536 214537 214545 214546 214554 214555
+214558 214563 214564 214572 214574 214577 214582 214583 214586 214592 214599 214602 214604 214608 214610 214611
+214613 214620 215003 215012 215020 215028 215031 215034 215036 215040 215052 215055 215057 215065 215066 215075
+215163 215172 215173 215175 215178 215181 215202 215205 215217 215218 215227 215228 215237 215244 215250 215256
+215259 215268 215659 215660 215669 215679 215680 215684 215688 215691 215700 215713 215714 215825 215830 215834
+215839 215842 215851 215853 215854 215866 215868 215870 215873 215878 215879 215881 215882 215975 215979 215981
+215987 215988 215994 215995 215996 215997 215998 215999 216000 216001 216002 216003 216004 216006 216008 216015
+216016 216018 216020 216021 216022 216023 216024 216025 216026 216027 216030 216031 216032 216033 216035 216041
+216053 216054 216056 216058 216060 216062 216066 216069 216071 216078 216080 216136 216138 216139 216147 216148
+216151 216154 216156 216157 216158 216160 216163 216165 216166 216171 216172 216174 216177 216178 216187 216192
+216193 216194 216205 216216 216223 216228 216231 216232 216240 216241 216461 216478 216479 216486 216488 216489
+216494 216499 216501 216510 216513 216514 216515 216516 216519 216520 216521 216524 216526 216533 216536 216539
+216621 216622 216624 216625 216627 216629 216630 216631 216636 216639 216640 216642 216643 216645 216648 216649
+216650 216651 216652 216656 216657 216658 216660 216663 216664 216666 216668 216672 216675 216676 216677 216681
+216683 216685 216695 216702 216703 216704 216705 216706 216708 216717 216718 216726 216727 217270 217279 217280
+217283 217299 217300 217301 217308 217309 217310 217311 217312 217326 217327 217330 217336 217337 217339 217340
+217346 217434 217435 217440 217442 217443 217444 217445 217446 217447 217461 217462 217463 217468 217470 217471
+217472 217479 217488 217489 217496 217498 217501 217508 217515 217519 217524 217526 217527 217529 217536 217602
+217603 217605 217606 217607 217609 217617 217623 217624 217628 217632 217633 217634 217635 217636 217640 217644
+217650 217651 217660 217661 217663 217675 217677 217678 217686 217687 217689 217690 217699 217918 217919 217927
+217928 217931 217944 217947 217949 217950 217959 217968 217971 217972 217973 217977 217979 217981 217982 217985
+217987 217991 218079 218083 218088 218089 218090 218091 218092 218094 218097 218104 218107 218110 218115 218116
+218118 218121 218134 218139 218143 218144 218149 218160 218161 218163 218164 218166 218172 218184 218185 218731
+218737 218740 218741 218746 218749 218750 218762 218768 218769 218770 218779 218785 218791 218794 218795 218797
+218803 218839 218843 218845 218848 218849 218851 218889 218897 218898 218899 218900 218903 218912 218922 218930
+218931 218932 218940 218944 218946 218952 218953 218954 218956 218957 218960 218963 218965 219000 219001 219064
+219090 219091 219104 219214 219217 219223 219224 219226 219227 219228 219229 219232 219235 219238 219251 219254
+219255 219256 219257 219258 219260 219262 219265 219268 219276 219278 219280 219281 219282 219283 219284 219285
+219287 219289 219290 219295 219303 219304 219307 219309 219310 219311 219312 219318 219319 219320 219330 219331
+219332 219333 219334 219335 219337 219343 219344 219375 219376 219377 219381 219383 219384 219385 219386 219389
+219390 219391 219393 219394 219395 219396 219397 219398 219399 219400 219401 219408 219410 219413 219416 219417
+219418 219419 219420 219422 219423 219426 219427 219429 219438 219439 219440 219441 219443 219444 219445 219446
+219447 219448 219449 219450 219452 219453 219454 219455 219456 219462 219466 219467 219468 219472 219473 219474
+219475 219480 219481 219482 219483 219485 219486 219489 219491 219492 219495 219497 219501 219503 219505 219506
+219507 219509 219546 219547 219556 219559 219565 219573 219574 219579 219580 219582 219600 219601 219602 219606
+219610 219613 219627 219628 219637 219703 219721 219864 219870 219871 219872 219873 219875 219886 219888 219891
+219893 219897 219898 219899 219900 219905 219906 219909 219912 219920 219924 219925 219926 219930 219933 219935
+219942 219945 219949 219952 219956 219963 219964 219965 219972 219984 219988 219991 219992 220032 220033 220035
+220037 220039 220043 220047 220050 220054 220059 220060 220062 220063 220064 220065 220066 220070 220071 220074
+220086 220087 220088 220089 220090 220096 220112 220114 220116 220135 220139 220141 220143 220144 220145 220151
+220153 220155 220672 220682 220685 220690 220691 220694 220700 220706 220714 220722 220723 220724 220725 220727
+220729 220732 220733 220735 220743 220745 220747 220750 220751 220779 220780 220781 220789 220790 220796 220799
+220833 220834 220835 220841 220842 220846 220851 220852 220853 220862 220866 220868 220875 220884 220885 220886
+220887 220888 220889 220890 220895 220896 220900 220905 220906 220907 220911 220941 220942 220954 220961 221005
+221014 221015 221022 221023 221025 221026 221030 221037 221038 221046 221047 221048 221049 221051 221055 221067
+221068 221069 221071 221103 221104 221105 221114 221123 221160 221161 221166 221167 221168 221169 221170 221171
+221178 221179 221180 221185 221187 221188 221189 221192 221194 221197 221198 221206 221207 221209 221211 221212
+221214 221215 221222 221230 221232 221233 221234 221236 221241 221243 221248 221249 221251 221252 221253 221259
+221261 221266 221269 221275 221278 221279 221281 221284 221287 221319 221320 221321 221322 221325 221327 221328
+221329 221330 221331 221333 221337 221339 221340 221343 221345 221346 221347 221349 221350 221351 221354 221355
+221358 221360 221364 221366 221367 221369 221370 221373 221374 221375 221376 221377 221391 221392 221393 221394
+221395 221400 221401 221402 221403 221406 221409 221412 221414 221418 221421 221423 221427 221428 221431 221433
+221436 221437 221438 221439 221446 221447 221449 221453 221511 221512 221514 221529 221530 221554 221557 221565
+221566 221574 221580 221583 221592 221593 221599 222619 222625 222628 222629 222635 222637 222643 222645 222646
+222650 222654 222655 222656 222658 222670 222673 222678 222679 222681 222682 222683 222685 222724 222727 222731
+222733 222734 222736 222737 222739 222743 222777 222785 222786 222787 222788 222804 222807 222808 222810 222816
+222817 222818 222819 222832 222833 222835 222840 222841 222842 222886 222889 222895 222899 222908 222968 222978
+222979 222980 223105 223111 223113 223114 223115 223116 223117 223122 223123 223126 223132 223136 223138 223140
+223141 223142 223143 223144 223148 223150 223169 223171 223172 223178 223186 223189 223194 223195 223196 223197
+223198 223207 223266 223267 223272 223276 223277 223279 223284 223285 223286 223288 223291 223299 223305 223306
+223312 223314 223315 223331 223332 223334 223338 223340 223347 223353 223354 223355 223356 223357 223358 223359
+223360 223361 223362 223364 223365 223366 223368 223369 223370 223374 223380 223382 223383 223384 223385 223386
+223388 223394 223428 223429 223437 223439 223441 223446 223447 223450 223461 223462 223464 223466 223468 223474
+223477 223491 223492 223494 223495 223501 223510 223513 223515 223516 223518 223519 223522 223528 223531 223537
+223542 223543 223545 223547 223549 223555 223558 223588 223596 223597 223598 223600 223603 223606 223612 223615
+223623 223625 223626 223627 223629 223630 223636 223652 223657 223661 223669 223672 223675 223681 223682 223683
+223684 223685 223692 223749 223751 223755 223757 223759 223760 223761 223765 223767 223768 223769 223773 223774
+223775 223776 223785 223786 223787 223788 223791 223792 223794 223797 223800 223801 223814 223820 223821 223823
+223827 223829 223831 223835 223836 223839 223840 223841 223842 223845 223846 223848 223849 223850 223852 223854
+223855 223856 223857 223859 223863 223865 223867 223869 223872 223874 223875 223877 223881 223883 223912 223920
+223921 223922 223926 223932 223948 223949 223960 223974 223975 223981 223983 223984 223990 223992 223993 223998
+224002 224003 224005 224010 224013 224014 224017 224019 224031 224038 224041 224077 224083 224085 224087 224089
+224095 224096 224110 224114 224122 224137 224141 224166 224168 224170 224272 224274 224286 224298 224300 224301
+224303 224307 224312 224320 224325 224326 224328 224331 224332 224346 224352 224354 224355 224358 224398 224400
+224401 224406 224407 224409 224410 224411 224417 224419 224421 224432 224433 224434 224436 224437 224444 224446
+224448 224460 224461 224463 224464 224486 224488 224490 224491 224494 224500 224513 224514 224515 224517 224518
+224521 224525 224527 224529 224721 224724 224725 224729 224733 224735 224736 224742 224743 224744 224745 224746
+224747 224748 224750 224752 224753 224754 224756 224760 224766 224768 224770 224771 224772 224773 224774 224780
+224781 224783 224798 224801 224802 224804 224805 224806 224807 224808 224810 224814 224817 224818 224819 224826
+224828 224886 224887 224895 224896 224898 224899 224902 224904 224905 224906 224911 224913 224914 224915 224925
+224931 224932 224933 224935 224940 224941 224959 224962 224964 224965 224967 224968 224969 224970 224973 224976
+224977 224978 224979 224980 224981 224982 224983 224985 224986 224987 224988 224989 224992 225002 225003 225004
+225007 225010 225013 225016 225207 225208 225209 225213 225215 225216 225220 225225 225226 225227 225231 225234
+225235 225236 225237 225242 225243 225247 225254 225255 225258 225263 225267 225269 225281 225288 225289 225290
+225291 225292 225294 225295 225296 225300 225301 225303 225305 225312 225369 225370 225371 225375 225377 225378
+225379 225384 225385 225387 225388 225389 225391 225393 225395 225396 225397 225398 225399 225400 225418 225420
+225423 225424 225429 225441 225442 225447 225448 225450 225451 225452 225453 225454 225455 225456 225458 225459
+225460 225462 225465 225468 225469 225470 225471 225472 225474 225476 225477 225478 225479 225480 225481 225486
+225487 225493 225495 225496 225499 225502 225696 225702 225704 225712 225713 225714 225715 225716 225720 225722
+225723 225724 225726 225728 225738 225740 225741 225742 225744 225746 225747 225749 225750 225752 225767 225774
+225775 225776 225777 225788 225789 225798 225800 225856 225858 225864 225867 225883 225885 225886 225903 225904
+225909 225910 225912 225913 225928 225931 225937 225939 225948 225949 225954 225957 225963 225964 225967 225973
+225982 226344 226345 226353 226354 226355 226356 226357 226361 226362 226363 226365 226366 226371 226372 226376
+226377 226378 226380 226381 226382 226384 226388 226392 226398 226399 226408 226423 226425 226426 226434 226435
+226436 226437 226438 226447 226828 226842 226843 226846 226852 226857 226858 226863 226864 226869 226881 226882
+226891 226908 226911 226912 226914 226915 226923 226932 227367 227371 227377 227380 686759 686764 686773 686776
+686784 686788 686797 686809 686813 686815 686918 686921 686922 686923 686928 686929 686937 686938 686946 686955
+686962 686964 686966 686974 686975 686984 686989 686991 687000 687001 687002 687003 687005 687014 687075 687078
+687084 687102 687108 687114 687127 687136 687137 687139 687154 687162 687163 687164 687166 687404 687412 687413
+687420 687421 687423 687426 687435 687444 687445 687447 687451 687453 687457 687458 687467 687555 687562 687573
+687577 687591 687594 687609 687610 687619 687620 688080 688093 688205 688208 688222 688230 688242 688254 688258
+688260 688261 688262 688270 688273 688280 688367 688370 688371 688372 688373 688383 688386 688387 688392 688395
+688410 688419 688422 688423 688424 688425 688427 688429 688445 688446 688450 688452 688458 688461 688470 688472
+688533 688584 688585 688586 688853 688871 688884 688902 688906 688907 688911 688915 688925 689021 689035 689039
+689067 689068 689069 689073 689094 689095 689096 689097 689100 689550 690329 690363 695561 695578 695588 695723
+695724 695746 695747 695877 695887 695912 696206 696213 696221 696223 696233 696372 697655 697682 697821 697844
+715123 715124 715127 715130 715134 715136 715137 715139 715146 715147 715157 715165 715166 715169 715284 715291
+715292 715299 715304 715308 715310 715311 715318 715319 715321 715327 715337 715338 715345 715352 715353 715354
+715362 715363 715364 715774 715777 715783 715795 715801 715802 715807 715810 715814 715820 716580 716585 716588
+716606 716607 716614 716615 716617 716623 716627 716633 716746 716752 716753 716754 716755 716757 716759 716776
+716779 716780 716782 716785 716786 716792 716800 716803 716809 716813 716821 717229 717230 717232 717233 717235
+717240 717242 717243 717244 717252 717253 717259 717265 717269 717271 717377 717386 717422 717424 717431 717432
+717433 717438 717439 717485 717487 717542 717643 717709 717815 718028 718034 718036 718049 718053 718055 718058
+718062 718073 718076 718080 718082 718085 718088 718089 718090 718091 718100 718103 718109 718112 718115 718116
+718117 718118 718127 718133 718136 718139 718140 718142 718143 718144 718145 718195 718198 718210 718216 718219
+718225 718237 718240 718246 718251 718261 718264 718265 718269 718270 718271 718292 718294 718297 718298 718302
+718511 718514 718535 718538 718544 718547 718556 718562 718563 718564 718583 718597 718598 718599 718600 718601
+718618 718620 718624 718627 718628 718673 718675 718681 718696 718698 718699 718705 718707 718708 718717 718723
+718725 718726 718727 718729 718732 718734 718735 718744 718750 718752 718753 718754 718756 718759 718762 718771
+718777 718779 718780 718781 718782 718783 718789 719330 719342 719359 719369 719378 719381 719384 719385 719386
+719387 719418 719423 719431 719432 719441 719486 719492 719504 719520 719531 719543 719546 719547 719548 719585
+719594 719597 719600 719653 719658 719665 719682 719683 719685 719693 719701 719704 719705 719706 719707 719709
+719711 719746 719747 719762 719807 719816 719824 719840 719842 719843 719851 719852 719854 719860 719866 719869
+719870 719872 719885 719893 719894 719895 719896 719897 719914 719920 719922 719923 719926 719969 719982 719984
+719987 720002 720003 720005 720009 720017 720023 720025 720028 720029 720030 720031 720033 720035 720036 720041
+720044 720047 720050 720055 720056 720057 720058 720059 720062 720063 720071 720082 720084 720085 720087 720140
+720148 720163 720165 720166 720175 720176 720178 720183 720184 720188 720190 720192 720193 720194 720196 720202
+720203 720208 720210 720211 720215 720219 720221 720223 720229 720232 720235 720237 720238 720242 720244 720248
+720250 721265 721282 721291 721292 721309 721315 721317 721318 721319 721321 721327 721363 721365 721372 721373
+721430 721440 721445 721452 721454 721471 721478 721479 721480 721482 721484 721490 721492 721525 721526 721534
+721537 721538 721633 721639 721641 721643 721645 721651 721751 721753 721754 721759 721778 721780 721786 721789
+721805 721807 721808 721814 721832 721834 721835 721843 722401 722402 722410 722420 722423 722427 722428 722429
+722432 722435 722436 722437 722438 722456 722459 722465 722474 722477 722483 722485 722490 722491 722492 722501
+722508 722510 722514 722516 722517 722518 722519 722563 722564 722572 722581 722589 722591 722593 722594 722595
+722596 722616 722617 722626 722647 722648 722650 722662 722671 722676 722677 722679 722680 722885 722893 722894
+722908 722909 722913 722915 722919 722920 722939 722946 722948 722962 722963 722969 722973 722984 722991 722993
+722994 722996 723002 723047 723055 723064 723070 723072 723074 723076 723079 723081 723082 723083 723100 723109
+723118 723125 723126 723127 723128 723133 723136 723145 723153 723155 723156 723157 723162 723163 723371 723374
+723379 723380 723389 723392 723407 723434 723437 723446 723455 723463 723464 723535 723541 723542 723550 723553
+723565 723567 723568 723569 723571 723580 723594 723595 723597 723598 723611 723622 723623 723634 723642 723643
+723646 723649 723651 723652 723860 723866 723868 723875 723877 723878 723881 723885 723887 723890 723893 723894
+723895 723917 723932 723941 723948 723949 724019 724021 724027 724034 724040 724048 724051 724052 724053 724054
+724056 724059 724066 724083 724084 724086 724100 724102 724105 724107 724108 724110 724112 724113 724119 724120
+724121 724129 724132 724135 724137 724138 724343 724345 724351 724352 724364 724376 724377 724378 724380 724383
+724388 724403 724406 724410 724418 724424 724426 724434 724436 724508 724514 724522 724528 724530 724535 724537
+724539 724540 724541 724543 724566 724567 724576 724577 724582 724584 724585 724589 724593 724595 724597 724603
+724606 724609 724611 724616 724618 724622 724624 724993 724994 724999 725008 725011 725016 725020 725038 725044
+725047 725062 725071 725072 725074 725479 725480 725486 725488 725494 725500 725502 725505 725507 725513 725515
+725517 725524 725527 725533 725548 725556 725557 725561 725569 725963 725965 725971 725980 725981 725983 725986
+725988 725990 725992 725995 725997 725998 726013 726034 726042 726044 726046 740094 740568 740577 741057 741066
+741206 741209 741212 741215 741221 741224 741227 741228 741229 741239 741248 741251 741257 741265 741266 741274
+741275 741282 741283 741284 741531 741534 741535 741536 741543 741548 741552 741553 741556 741561 741562 741563
+741571 741581 741584 741585 741588 741589 741597 741598 741606 741607 741608 741698 741704 741706 741707 741710
+741712 741713 741714 741715 741719 741722 741728 741731 741737 741740 741749 741752 741757 741758 741769 741858
+741859 741860 741872 741873 741876 741877 742014 742015 742017 742020 742021 742022 742024 742030 742032 742035
+742038 742042 742044 742046 742058 742061 742064 742069 742071 742074 742080 742081 742085 742092 742093 742512
+742515 742664 742668 742670 742676 742678 742679 742682 742684 742685 742686 742687 742695 742696 742700 742705
+742706 742709 742715 742721 742724 742729 742730 742741 742826 742829 742839 742841 742844 742848 742986 742988
+742989 742991 742992 742994 742995 742996 742998 743000 743001 743003 743004 743006 743010 743014 743019 743021
+743029 743030 743036 743041 743043 743046 743052 743053 743057 743064 743065 743153 743158 743160 743162 743164
+743169 743170 743171 743178 743188 743189 743195 743198 743202 743203 743207 743214 743215 743216 743219 743313
+743315 743322 743324 743786 743793 743820 743831 743837 743840 743846 743847 743849 743864 743867 743873 743874
+743876 743943 743952 743954 743979 743980 744002 744006 744007 744008 744010 744024 744026 744027 744028 744029
+744055 744056 744110 744116 744117 744136 744140 744145 744152 744155 744156 744161 744162 744164 744167 744170
+744172 744173 744182 744185 744188 744189 744190 744191 744192 744194 744197 744198 744199 744200 744217 744218
+744219 744224 744225 744226 744368 744429 744440 744441 744460 744468 744469 744484 744485 744486 744488 744489
+744491 744492 744493 744495 744497 744504 744505 744507 744509 744513 744514 744515 744516 744518 744523 744524
+744531 744533 744536 744540 744541 744542 744543 744545 744547 744549 744596 744600 744602 744647 744654 744669
+744671 744696 744701 744702 744703 744758 744782 744788 744810 744812 744816 744819 744827 744836 744871 744873
+744915 744918 744924 744960 744966 744970 744971 744973 744977 744978 744979 744980 744981 744982 744987 744993
+744995 744996 744997 744998 744999 745004 745006 745007 745020 745021 745022 745025 745026 745027 745028 745088
+745089 745100 745142 745145 745169 745172 745244 745250 745251 745259 745262 745278 745289 745298 745304 745314
+745316 745325 745331 745332 745401 745404 745422 745448 745466 745468 745482 745491 745493 745513 745574 745575
+745598 745603 745613 745622 745625 745628 745629 745630 745640 745649 745652 745655 745656 745667 745676 745679
+745683 745684 745736 745737 745748 745760 745764 745774 745775 745787 745788 745790 745791 745792 745793 745805
+745809 745811 745814 745818 745819 745820 745838 745841 745844 745845 745846 745890 745896 745899 745908 745920
+745926 745927 745932 745935 745937 745947 745948 745950 745951 745953 745955 745959 745962 745964 745965 745968
+745971 745972 745974 745976 745980 745982 745989 745990 745994 745998 746001 746003 746007 746058 746084 746096
+746113 746114 746116 746123 746129 746132 746141 746165 746167 746214 746216 746220 746223 746231 746244 746246
+746247 746261 746267 746273 746274 746275 746277 746279 746283 746285 746291 746294 746300 746301 746302 746303
+746304 746306 746315 746327 746328 746329 746330 746373 746376 746382 746391 746407 746409 746418 746420 746423
+746428 746435 746436 746437 746438 746439 746440 746445 746447 746448 746451 746454 746455 746460 746463 746465
+746538 746540 746544 746546 746591 746594 746636 746642 746650 746706 746718 746720 746744 746754 746756 746762
+746818 746859 746868 746904 746906 746915 746917 746923 746931 746933 746934 746937 746940 746941 746942 746943
+746944 746949 746952 746959 746977 747024 747026 747033 747038 747044 747068 747069 747071 747074 747076 747077
+747078 747079 747080 747089 747096 747099 747101 747102 747105 747106 747107 747110 747115 747116 747125 747127
+747128 747132 747140 747186 747192 747195 747200 747204 747206 747209 747213 747228 747230 747231 747233 747234
+747236 747239 747240 747241 747242 747249 747251 747255 747258 747260 747261 747267 747268 747270 747272 747276
+747278 747281 747284 747287 747290 747294 747299 747302 747303 747345 747348 747354 747357 747366 747367 747375
+747388 747390 747393 747395 747396 747402 747404 747410 747412 747415 747420 747422 747423 747425 747426 747429
+747430 747431 747432 747437 747438 747439 747443 747445 747447 747450 747451 747452 747456 747457 747461 747465
+747507 747510 747512 747516 747527 747536 747552 747554 747557 747562 747563 747565 747566 747579 747585 747587
+747588 747589 747590 747591 747596 747598 747599 747614 747619 747626 747669 747672 747678 747689 747696 747698
+747714 747720 747722 747724 747726 747728 747732 747734 747741 747743 747747 747750 747751 747755 747756 747758
+747759 747761 747767 747770 747774 747776 747783 747786 748160 748166 748167 748184 748187 748193 748195 748214
+748218 748220 748221 748223 748238 748241 748247 748248 748250 748268 748320 748326 748380 748381 748407 748428
+748482 748484 748491 748502 748508 748511 748514 748517 748518 748519 748538 748547 748556 748562 748564 748565
+748572 748573 748574 748664 748700 748806 748808 748812 748833 748835 748836 748837 748838 748839 748842 748860
+748861 748869 748870 748883 748884 748885 748886 748890 748892 748893 748894 748895 748896 748897 748898 748905
+748914 748915 748917 748920 748922 748923 748924 748974 748976 748994 749001 749003 749021 749030 749039 749047
+749048 749050 749051 749289 749300 749307 749313 749314 749316 749318 749321 749324 749325 749344 749352 749353
+749361 749367 749369 749370 749371 749372 749374 749375 749379 749381 749382 749388 749394 749395 749400 749401
+749405 749406 749409 749410 749778 749784 749793 749796 749811 749824 749838 749839 749841 749842 749896 750102
+750104 750111 750119 750122 750131 750135 750138 750149 750167 750176 750183 750185 750192 750193 750194 750264
+750273 750277 750281 750282 750284 750294 750295 750296 750297 750300 750309 750327 750328 750333 750338 750339
+750341 750344 750348 750350 750351 750352 750354 750356 750358 750363 750365 750372 750373 750375 750376 750381
+750382 750594 750596 750608 750618 750619 750620 750621 750624 750632 750650 750657 750659 750662 750668 750678
+750680 750747 750752 750756 750758 750763 750765 750767 750768 750769 750772 750774 750780 750781 750782 750783
+750787 750790 750792 750810 750811 750819 750821 750825 750827 750828 750829 750833 750834 750837 750839 750840
+750843 750844 750849 750850 750853 750861 750862 750866 750867 750868 751233 751236 751238 751242 751251 751253
+751256 751257 751258 751260 751265 751278 751281 751288 751291 751305 751314 751316 751317 751326 751722 751724
+751730 751731 751735 751736 751737 751740 751742 751743 751744 751746 751749 751751 751759 751767 751777 751789
+751791 751794 751796 751800 751801 751803 751805 751813 752205 752214 752221 752223 752225 752229 752241 752250
+752260 752277 752286 752287 752288 752289 752290 752300 752450 752461 752534 752541 752567 752594 752597 752612
+752615 752624 752700 752729 752750 752772 752775 752858 752876 752882 752888 752892 752893 752903 752909 752910
+752911 752912 752915 752918 752919 752920 752921 752939 752942 752947 752948 752957 752960 752964 752965 752966
+752967 752969 752972 752973 753099 753180 753186 753189 753199 753207 753210 753212 753217 753225 753234 753235
+753236 753240 753241 753243 753244 753261 753264 753270 753271 753282 753284 753288 753289 753290 753291 753292
+753293 753297 753344 753359 753364 753368 753374 753375 753377 753402 753403 753404 753406 753419 753422 753431
+753446 753450 753451 753452 753453 753458 753501 753521 753581 753591 753593 753663 753666 753672 753688 753690
+753692 753708 753718 753719 753720 753721 753726 753727 753728 753729 753730 753741 753744 753753 753768 753769
+753770 753774 753775 753777 753779 753782 753783 754316 754323 754328 754334 754337 754340 754346 754347 754349
+754350 754351 754358 754361 754370 754373 754376 754379 754388 754405 754406 754478 754485 754496 754508 754512
+754513 754550 754566 754568 754638 754644 754647 754650 754651 754652 754653 754657 754658 754665 754668 754670
+754674 754678 754680 754682 754683 754684 754685 754691 754693 754697 754703 754710 754728 754729 754806 754815
+754817 754820 754826 754832 754833 754835 754836 754852 754857 754859 754860 754861 754862 754864 754865 754871
+754886 754889 754900 754901 754911 754916 754959 754968 754976 754977 754979 754988 754994 754995 755004 755007
+755009 755022 755023 755027 755031 755033 755046 755048 755049 755051 755063 755074 755075 755076 755079 755121
+755126 755133 755136 755137 755138 755139 755141 755142 755146 755148 755154 755156 755157 755161 755164 755166
+755169 755170 755171 755176 755180 755184 755186 755187 755188 755193 755208 755211 755218 755219 755220 755221
+755226 755227 755236 755237 755238 755240 755241 756255 756260 756271 756273 756278 756280 756282 756284 756290
+756300 756302 756305 756310 756311 756313 756314 756317 756329 756337 756338 756417 756420 756422 756426 756429
+756433 756435 756437 756442 756444 756450 756452 756453 756462 756464 756467 756472 756476 756482 756489 756491
+756498 756500 756579 756595 756597 756599 756603 756608 756615 756622 756624 756626 756634 756635 756637 756647
+756649 756651 756660 756661 766167 766176 766650 767145 767148 767450 767454 767455 767463 767466 767468 767472
+767473 767477 767481 767485 767491 767492 767501 767502 767503 767504 767509 767518 767526 767527 767528 767610
+767612 767616 767618 767625 767628 767634 767639 767640 767643 767644 767645 767654 767663 767664 767665 767666
+767667 767670 767678 767679 767681 767688 767690 767778 767779 767780 767796 767797 767935 767937 767938 767944
+767945 767946 767948 767955 767959 767964 767968 767971 767972 767974 767975 767984 767992 767995 768002 768013
+768096 768097 768099 768100 768102 768103 768104 768105 768106 768108 768114 768116 768117 768120 768121 768125
+768126 768127 768129 768137 768139 768146 768152 768153 768156 768162 768164 768174 768176 768259 768265 768268
+768270 768279 768594 768603 768910 768914 768916 768918 768920 768921 768925 768931 768934 768940 768943 768944
+768949 768950 768964 768967 768974 768985 769068 769070 769071 769072 769073 769074 769076 769077 769080 769083
+769088 769097 769101 769102 769103 769105 769106 769109 769111 769124 769125 769128 769134 769136 769137 769138
+769146 769148 769233 769234 769235 769240 769244 769245 769557 769558 769559 769560 769564 769566 769568 769575
+769584 769585 769594 769598 769604 769609 769611 769613 769614 769620 769621 769622 769623 769625 770028 770055
+770081 770082 770083 770084 770089 770116 770117 770119 770144 770197 770214 770233 770241 770242 770245 770251
+770254 770268 770269 770270 770272 770278 770281 770352 770359 770405 770406 770407 770427 770433 770461 770514
+770520 770521 770537 770541 770559 770561 770563 770567 770568 770569 770570 770576 770577 770578 770579 770582
+770586 770590 770596 770597 770598 770599 770601 770604 770605 770606 770613 770622 770625 770626 770627 770628
+770630 770631 770683 770698 770713 770727 770730 770737 770749 770760 770767 770781 770790 771024 771026 771046
+771048 771049 771051 771052 771053 771054 771056 771061 771065 771069 771071 771076 771079 771080 771081 771084
+771085 771087 771088 771089 771096 771097 771098 771102 771103 771105 771112 771114 771116 771331 771380 771385
+771388 771428 771436 771486 771492 771503 771519 771522 771528 771531 771532 771542 771548 771550 771555 771558
+771559 771564 771566 771567 771570 771573 771575 771576 771577 771578 771586 771587 771597 771598 771600 771648
+771663 771664 771694 771709 771736 771810 771816 771817 771829 771847 771851 771853 771855 771856 771867 771871
+771872 771873 771874 771875 771882 771892 771893 771894 771895 771897 771900 771901 771902 771919 771922 771926
+771978 771990 772008 772013 772014 772017 772018 772019 772029 772036 772037 772040 772044 772045 772047 772053
+772055 772056 772062 772063 772064 772067 772071 772074 772083 772086 772089 772134 772140 772153 772170 772171
+772179 772180 772188 772191 772192 772195 772197 772199 772206 772207 772209 772210 772215 772216 772218 772222
+772224 772226 772228 772234 772236 772242 772245 772246 772302 772303 772309 772312 772338 772339 772342 772348
+772354 772357 772358 772360 772361 772365 772369 772372 772375 772376 772380 772381 772383 772384 772385 772393
+772405 772408 772409 772410 772458 772464 772473 772475 772491 772499 772500 772501 772503 772504 772511 772513
+772515 772519 772526 772527 772528 772530 772533 772536 772538 772540 772542 772543 772545 772546 772547 772548
+772552 772554 772561 772563 772569 772570 772571 772572 772574 772662 772663 772665 772666 772671 772672 772678
+772681 772682 772684 772689 772690 772692 772695 772696 772698 772699 772707 772709 772711 772717 772723 772729
+772950 772959 772990 772997 772999 773025 773026 773058 773060 773268 773290 773314 773321 773323 773324 773341
+773350 773353 773359 773371 773430 773436 773448 773453 773457 773475 773476 773477 773479 773481 773483 773484
+773485 773486 773493 773495 773499 773502 773503 773505 773511 773512 773514 773520 773522 773541 773599 773635
+773641 773643 773644 773646 773648 773656 773664 773665 773667 773668 773670 773671 773673 773674 773675 773677
+773683 773689 773695 773701 773780 773797 773803 773805 773807 773809 773815 773824 773830 773832 773834 773836
+773842 773857 773916 773922 773931 773937 773940 773942 773958 773959 773961 773967 773968 773970 773972 773985
+773986 773988 773991 773992 773994 773995 774000 774003 774005 774007 774012 774014 774018 774019 774028 774030
+774032 774402 774408 774455 774456 774458 774483 774516 774571 774588 774590 774601 774615 774616 774618 774619
+774625 774628 774642 774643 774646 774652 774726 774753 774763 774781 774782 774799 774808 774809 774817 774906
+774915 774918 774920 774924 774925 774942 774944 774945 774953 774960 774966 774968 774969 774970 774972 774973
+774976 774977 774978 774979 774980 774987 774996 774999 775001 775002 775004 775005 775219 775236 775238 775249
+775264 775265 775282 775290 775291 775292 775294 775295 775303 775374 775380 775381 775393 775397 775398 775401
+775407 775425 775427 775436 775449 775450 775452 775453 775454 775455 775456 775457 775459 775465 775470 775476
+775482 775483 775485 775486 775488 775490 775860 775866 775867 775878 775879 775880 775890 775892 775896 775897
+775905 775922 775925 775932 775938 775941 775950 775951 776022 776028 776029 776065 776068 776083 776086 776103
+776134 776346 776360 776364 776365 776373 776376 776387 776391 776411 776414 776418 776424 776427 776429 776436
+776437 776438 776508 776515 776523 776526 776527 776528 776538 776539 776541 776544 776553 776554 776565 776571
+776572 776577 776578 776580 776581 776583 776584 776586 776590 776592 776593 776595 776596 776598 776600 776602
+776607 776608 776611 776616 776617 776619 776620 776621 776622 776625 776838 776839 776845 776846 776847 776850
+776852 776862 776865 776868 776874 776894 776900 776901 776902 776904 776912 776914 776922 776924 777000 777007
+777009 777012 777013 777015 777018 777024 777027 777031 777036 777037 777055 777063 777064 777067 777070 777072
+777073 777077 777079 777081 777083 777085 777088 777096 777097 777105 777106 777966 777987 777989 777990 777993
+778003 778012 778021 778036 778038 778039 778044 778045 778057 778471 778476 778479 778495 778504 778522 778530
+778531 778532 778533 778534 778694 778705 778791 778800 778832 778866 778945 778990 778993 779017 779020 779029
+779107 779119 779127 779132 779137 779153 779154 779155 779156 779182 779185 779191 779202 779209 779211 779216
+779262 779268 779280 779294 779298 779299 779307 779313 779315 779316 779317 779318 779324 779325 779326 779327
+779343 779346 779352 779354 779364 779371 779373 779374 779375 779376 779378 779443 779505 779506 779509 779593
+779610 779612 779623 779629 779635 779637 779638 779639 779641 779647 779648 779650 779662 779665 779671 779674
+779688 779689 779695 779698 779700 779702 779748 779754 779765 779774 779775 779781 779790 779799 779801 779802
+779804 779809 779810 779823 779826 779832 779835 779850 779851 779852 779859 779860 779862 779997 780565 780572
+780576 780590 780594 780595 780599 780601 780603 780604 780607 780611 780614 780620 780623 780631 780649 780650
+780734 780738 780739 780747 780750 780757 780761 780763 780765 780766 780767 780776 780782 780785 780788 780792
+780810 780812 780882 780888 780889 780896 780900 780901 780903 780909 780918 780925 780927 780928 780929 780937
+780947 780954 780955 780972 780973 781051 781059 781063 781070 781075 781084 781087 781090 781093 781094 781096
+781105 781108 781109 781114 781129 781132 781147 781155 781156 781158 781160 781213 781218 781220 781224 781230
+781232 781236 781237 781239 781242 781247 781248 781249 781251 781252 781257 781259 781261 781263 781267 781269
+781271 781275 781290 781293 781300 781301 781302 781304 781314 781317 781318 781319 781320 781392 781410 781413
+781414 781419 781420 781424 781432 781437 781438 781453 781455 781456 781464 781479 781480 781482 781484 782509
+782515 782526 782528 782529 782533 782539 782545 782548 782551 782554 782555 782557 782572 782581 782582 782664
+782670 782676 782677 782678 782681 782682 782685 782688 782697 782701 782706 782707 782709 782710 782713 782716
+782720 782726 782733 782742 782744 782826 782832 782833 782850 782852 782868 782869 782872 782878 782879 782881
+782895 782896 782904 782905 819457 819465 819474 819475 819482 819485 819494 819500 819503 819636 819637 819780
+819789 819798 819799 819804 819806 819807 819809 819817 819824 819827 819828 819834 819835 819840 819843 819844
+819852 819853 820263 820266 820269 820275 820278 820284 820746 820747 820749 820752 820771 820773 820775 820776
+820777 820778 820783 820793 820913 820920 820939 820941 820949 820951 820952 820958 820961 821072 821088 821095
+822609 822681 822735 822736 822742 822743 822794 823038 823049 823058 823059 823061 823065 823067 823085 823086
+823088 823092 823093 823094 823167 823194 823200 823227 823245 823247 823273 823482 823518 823551 823572 824345
+824357 824402 824411 824496 824556 824569 824625 824640 824658 824680 824685 824722 824726 824778 824798 824827
+824834 824841 824842 824845 824846 824848 824849 824850 824852 824860 824864 824868 824870 824871 824873 824876
+824879 824884 824887 824888 824895 824896 824897 824898 824940 824942 824976 824979 824987 825003 825004 825005
+825020 825030 825032 825033 825035 825036 825057 825058 825059 826236 826238 826281 826289 826293 826297 826335
+826346 826398 826400 826443 826445 826453 826499 826503 826508 826761 826764 826784 826793 826802 826809 826811
+826818 826819 826820 826944 827052 827070 827082 827083 827085 827103 827107 827115 827116 827124 827130 827132
+827133 827136 827139 827140 827141 827143 827144 827151 827163 827164 827210 827273 827379 827403 827409 827412
+827430 827432 827433 827435 827439 827466 827532 827534 827538 827541 827595 827596 827625 827696 827703 827730
+827733 827750 827759 827783 827792 827865 827886 827889 827892 827895 827898 827912 827919 827942 827943 827951
+827973 827976 828018 828020 828039 828045 828047 828048 828051 828054 828057 828060 828073 828075 828081 828082
+828090 828094 828098 828102 828104 828105 828107 828110 828111 828113 828114 828118 828126 828132 828137 828138
+828366 828378 828384 828395 828413 828420 828422 828429 828431 828438 828439 828440 828510 828537 828540 828541
+828543 828555 828573 828574 828576 828582 828584 828588 828591 828593 828594 828595 828597 828598 828599 828600
+828601 828602 828610 828619 828621 828622 828996 828999 829032 829041 829054 829059 829060 829080 829086 829090
+829108 829316 829323 829335 829338 829341 829350 829353 829356 829361 829379 829392 829394 829476 829485 829497
+829500 829503 829506 829512 829515 829518 829521 829525 829539 829540 829548 829550 829556 829560 829563 829565
+829566 829568 829569 829572 829575 829576 829577 829581 829582 829584 829585 829593 829594 829968 829983 829989
+829992 830004 830011 830013 830023 830034 830038 830042 830046 830049 830050 830051 830058 830448 830450 830454
+830457 830469 830472 830475 830478 830481 830493 830499 830503 830509 830520 830526 830532 830535 830934 830936
+830943 830952 830954 830958 830964 830967 830970 830973 830979 830983 830989 831006 831008 831010 831012 831018
+831021 831032 845700 845701 845715 845718 845726 845727 845734 845737 845738 845744 845747 845753 845755 845756
+845764 845773 845774 845856 845858 845862 845863 845867 845874 845877 845880 845883 845886 845889 845890 845900
+845909 845910 845916 845918 845922 845925 845927 845934 845936 846023 846042 846671 846681 846685 846687 846693
+846698 846700 846703 846704 846706 846707 846713 846716 846721 846722 846725 846728 846734 846745 846746 846828
+846829 846830 846831 846834 846835 846837 846839 846840 846846 846849 846852 846856 846858 846860 846861 846866
+846875 846881 846882 846887 846888 846890 846894 846906 846908 846992 846993 846996 846997 846999 847002 847008
+847011 847319 847321 847329 847333 847335 847344 847345 847346 847347 847352 847354 847357 847364 847368 847371
+847373 847374 847375 847380 847382 847383 847385 847392 847394 847803 847806 847809 847818 847824 848824 848848
+849294 849330 849331 849336 849348 849357 849412 849458 849462 849466 849473 849474 849481 849485 849489 849493
+849495 849506 849726 849736 849753 849756 849762 849771 849772 849778 849780 849781 849782 849783 849784 849787
+849788 849790 849791 849797 849798 849811 849813 849816 849817 849820 849822 849826 849835 849843 849844 850221
+850236 850254 850257 850264 850277 850282 850290 850299 850318 850329 850383 850419 850420 850424 850425 850426
+850434 850440 850444 850445 850449 850451 850452 850453 850454 850458 850459 850461 850462 850464 850465 850468
+850470 850472 850479 850545 850581 850587 850588 850597 850598 850606 850607 850608 850614 850619 850624 850625
+850626 850627 850632 850633 850634 850636 850653 850654 850655 850707 850708 850722 850740 850743 850770 850773
+850779 850785 850788 850789 850794 850795 850804 850815 850869 850884 850902 850906 850924 850943 850950 850960
+850969 851067 851068 851072 851074 851078 851086 851088 851089 851092 851093 851122 851131 851132 851140 851184
+851193 851205 851220 851229 851230 851235 851236 851238 851239 851248 851249 851255 851256 851257 851261 851262
+851268 851274 851275 851277 851278 851280 851284 851292 851301 851302 851303 851680 851703 851715 851720 851722
+851726 851730 851747 851749 851757 851763 851784 851994 852003 852046 852055 852075 852081 852082 852103 852207
+852216 852218 852234 852235 852237 852246 852275 852642 852669 852672 852688 852692 852732 852735 852751 852989
+852996 852999 853005 853027 853028 853045 853051 853053 853054 853062 853063 853064 853155 853157 853161 853170
+853188 853190 853194 853199 853213 853215 853216 853218 853220 853221 853222 853223 853224 853225 853226 853245
+853247 853356 853462 853513 853531 853623 853624 853670 853674 853676 853704 853707 853710 853785 853786 853805
+853806 853809 853815 853818 853836 853837 853840 853869 853886 853938 853948 853965 853967 853968 853971 853977
+853993 853994 854013 854026 854035 854109 854119 854123 854127 854129 854130 854133 854139 854142 854154 854163
+854165 854166 854172 854174 854177 854179 854181 854185 854187 854188 854191 854193 854196 854197 854198 854201
+854214 854217 854218 854262 854272 854289 854292 854295 854304 854316 854317 854328 854335 854343 854346 854350
+854356 854362 854610 854628 854637 854657 854658 854661 854664 854665 854666 854670 854673 854675 854682 854683
+854684 854758 854769 854771 854772 854781 854784 854799 854814 854818 854823 854825 854826 854827 854828 854832
+854833 854836 854838 854841 854842 854843 854844 854846 854847 854848 854862 854865 854866 855072 855081 855093
+855096 855111 855114 855123 855137 855143 855273 855286 855298 855312 855327 855330 855558 855567 855568 855579
+855582 855585 855588 855594 855597 855600 855603 855623 855630 855631 855633 855635 855636 855637 855642 855654
+855656 855720 855729 855741 855744 855747 855750 855756 855759 855762 855765 855766 855784 855786 855792 855793
+855798 855804 855810 855811 855813 855819 855820 855822 855825 855828 855829 855830 855837 855838 856233 856248
+856258 856267 856290 856291 856293 856294 856302 856303 856692 856702 856747 856753 857178 857202 857205 857208
+857211 857217 857224 857233 857256 857257 857262 857265 857276 857370 857373 857392 857395 857396 857401 857402
+857428 857437 857502 857511 857526 857532 857544 857563 857564 857589 857598 857716 857760 857761 857909 858012
+858017 858033 858039 858050 858053 858058 858071 858078 858084 858097 858098 858105 858106 858107 858150 858179
+858206 858237 858241 858259 858260 858268 858269 858339 858341 858342 858366 858367 858368 858369 858370 858371
+858373 858374 858376 858382 858383 858397 858403 858406 858421 858422 858429 858430 858474 858495 858503 858507
+858519 858522 858524 858526 858529 858530 858532 858534 858535 858538 858544 858545 858555 858557 858558 858564
+858567 858579 858583 858591 858592 858593 858636 858690 858691 858692 858726 858727 858729 858730 859308 859313
+859339 859340 859343 859345 859346 859349 859355 859363 859381 859446 859455 859464 859470 859473 859475 859479
+859488 859491 859492 859498 859502 859511 859524 859542 859617 859704 859705 859788 859791 859803 859806 859809
+859816 859822 859824 859825 859828 859830 859834 859835 859837 859840 859841 859843 859861 859864 859870 859880
+859887 859888 859932 859941 859950 859953 859956 859959 859962 859968 859971 859974 859977 859978 859983 859984
+859986 859988 859996 859997 860004 860009 860022 860025 860032 860033 860034 860037 860040 860042 860049 860050
+860051 860115 860149 860158 860167 860185 860187 860212 861246 861255 861258 861270 861273 861274 861277 861280
+861283 861284 861286 861287 861289 861290 861293 861301 861313 861390 861399 861408 861411 861414 861417 861420
+861423 861426 861429 861432 861435 861436 861440 861441 861442 861445 861448 861455 861462 861467 861474 861552
+861561 861579 861582 861597 861598 861604 861607 861608 861613 861623 861624 861625 861636 861637 924427 924454
+924456 924466 924467 924469 924470 924476 924588 924590 924591 924606 924609 924612 924615 924618 924619 924621
+924623 924629 924638 924642 924644 924646 924650 924654 924656 924657 924659 924666 924751 924759 925074 925075
+925077 925080 925089 925098 925101 925102 925104 925107 925109 925111 925112 925114 925121 925124 925237 925239
+925242 925251 925254 926532 926534 926535 926538 926547 926559 926560 926565 926566 926567 926569 926570 926579
+927519 927528 927532 927534 927540 927541 927542 927544 927545 927551 928005 928008 928014 928017 928026 928027
+928028 928029 928031 928036 928037 928040 928041 928044 928054 928055 928056 928064 928065 928068 928071 928073
+928080 928082 928089 928090 928485 928488 928494 928503 928515 928530 928551 928552 928575 929313 929317 929321
+929327 929335 929367 929368 929378 929454 929472 929475 929476 929478 929483 929484 929488 929494 929495 929499
+929530 929535 929540 929549 929637 929638 929643 929645 929657 929661 929692 929694 929934 929937 929952 929955
+929961 929962 929964 929965 929969 929972 929980 929981 929983 929988 929989 929991 929992 929997 930000 930002
+930008 930009 930010 930011 930012 930015 930016 930024 930026 930033 930034 930035 931395 931404 931430 931431
+931473 931728 931731 931757 931766 931774 931782 931783 931784 931785 931786 931881 931887 931893 931919 931928
+931929 931935 931936 931941 931942 931944 931945 931946 931947 931948 931949 931953 931957 931960 931968 931970
+932088 932211 932214 932217 932240 932249 932257 932260 932268 932269 932272 932364 932370 932373 932376 932379
+932382 932385 932388 932402 932411 932415 932418 932419 932421 932422 932426 932427 932428 932430 932433 932434
+932439 932440 932442 932443 932445 932447 932455 932463 932465 932532 932535 932538 932541 932544 932547 932572
+932596 932604 932605 932725 932886 932888 932913 932919 933024 933027 933033 933048 933049 933051 933052 933060
+933078 933336 933338 933342 933348 933354 933360 933371 933386 933390 933391 933393 933394 933398 933402 933405
+933406 933407 933414 933501 933519 933528 933529 933547 933552 933555 933556 933557 933564 933565 933567 933568
+933573 933574 933576 933580 933598 933822 933824 933825 933828 933831 933837 933840 933843 933846 933857 933869
+933876 933877 933879 933880 933884 933888 933889 933891 933900 933987 933990 933993 933999 934002 934005 934011
+934012 934030 934035 934038 934039 934041 934042 934046 934050 934053 934054 934058 934059 934062 934066 934074
+934075 934083 934084 934311 934314 934326 934329 934335 934338 934355 934358 934362 934365 934386 934491 934501
+934516 934519 934527 934536 934561 934959 934965 934968 934986 934987 934996 935013 935014 935022 935023 935024
+935025 935026 935445 935448 935451 935454 935457 935460 935469 935470 935479 935499 935500 935965 1187514 1187520
+1187543 1187544 1187547 1187549 1187554 1187557 1187561 1187564 1187567 1187676 1187682 1187685 1187700 1187704 1187705 1187709
+1187710 1187711 1187713 1187714 1187717 1187719 1187723 1187731 1187732 1187734 1187736 1187744 1187746 1187754 1187755 1188190
+1188192 1188193 1188199 1188202 1188212 1189983 1189985 1189986 1190025 1190445 1190463 1190465 1190467 1190469 1190471 1190472
+1190473 1190474 1190480 1190481 1190482 1190483 1190486 1190492 1190495 1190500 1190501 1190509 1190510 1190955 1190958 1190992
+1191866 1191917 1191921 1191922 1191923 1191933 1191938 1191939 1191940 1191941 1191971 1191989 1192352 1192395 1192403 1192406
+1192407 1192417 1192420 1192423 1192425 1192429 1192430 1192432 1192433 1192434 1192436 1192439 1192442 1192446 1192450 1192451
+1193871 1193872 1193874 1193876 1193923 1194199 1194296 1194359 1194360 1194368 1194386 1194389 1194519 1194520 1194523 1194529
+1194547 1194548 1194550 1194622 1194685 1194686 1194712 1194713 1194846 1194848 1194855 1194857 1194860 1194862 1194863 1194864
+1194866 1194869 1194872 1194874 1194875 1194880 1194883 1194884 1194885 1194903 1194905 1195168 1195169 1195186 1195187 1195194
+1195195 1195196 1195198 1195199 1195268 1195305 1195329 1195331 1195340 1195346 1195348 1195349 1195354 1195355 1195356 1195357
+1195358 1195359 1195361 1195366 1195367 1195370 1195380 1195754 1195756 1195809 1195811 1195826 1195829 1195832 1195835 1195838
+1195847 1195856 1195916 1195971 1195972 1195990 1195997 1196242 1196262 1196268 1196280 1196291 1196295 1196297 1196315 1196317
+1196318 1196320 1196321 1196322 1196324 1196333 1196341 1196342 1196404 1196430 1196442 1196445 1196457 1196458 1196469 1196476
+1196479 1196480 1196482 1196484 1196492 1196498 1196504 1196505 1196506 1196523 1196726 1196748 1196751 1196757 1196777 1196778
+1196798 1196804 1196805 1196806 1196807 1196808 1196810 1196816 1196818 1196828 1196888 1196913 1196940 1196941 1196959 1196965
+1196967 1196968 1196969 1196976 1196977 1196981 1196989 1196992 1197000 1197009 1197010 1197376 1197439 1197862 1197916 1197925
+1197940 1197949 1197953 1197961 1198399 1198408 1198426 1198427 1198434 1198435 1198436 1198438 1213596 1213602 1213614 1213623
+1213625 1213629 1213631 1213639 1213649 1213650 1213651 1213652 1213655 1213657 1213667 1213674 1213675 1213676 1213920 1213923
+1213926 1213929 1213938 1213941 1213947 1213948 1213949 1213953 1213954 1213955 1213976 1213977 1213989 1213998 1214097 1214103
+1214112 1214114 1214119 1214120 1214129 1214132 1214244 1214247 1216707 1216708 1216709 1216712 1216713 1216716 1216717 1216718
+1216722 1216724 1216725 1216726 1216727 1216728 1216730 1216739 1216742 1216745 1216751 1216752 1216754 1216757 1217199 1217202
+1217208 1217214 1217216 1217228 1217241 1217678 1217681 1217697 1217721 1217724 1218162 1218165 1218166 1218178 1218180 1218183
+1218184 1218186 1218193 1218651 1218666 1218675 1218701 1219136 1219138 1219142 1219146 1219152 1219157 1219204 1219624 1219625
+1219646 1219653 1219659 1220441 1220443 1220450 1220453 1220459 1220466 1220468 1220469 1220471 1220480 1220604 1220610 1220627
+1220630 1220639 1220763 1220766 1220772 1220775 1220792 1220801 1220924 1220929 1220930 1220939 1220942 1220947 1220954 1220955
+1220957 1220964 1220966 1221086 1221090 1221092 1221099 1221101 1221104 1221113 1221117 1221119 1221125 1221126 1221128 1221252
+1221253 1221261 1221264 1221265 1221269 1221271 1221278 1221279 1221289 1221290 1221410 1221412 1221422 1221428 1221431 1221440
+1221443 1221452 1221572 1221573 1221584 1221588 1221590 1221593 1221599 1221605 1221611 1221735 1221736 1221744 1221750 1221767
+1221773 1222053 1222212 1222216 1222230 1222233 1222539 1222541 1222562 1223022 1223024 1223228 1223670 1223673 1224159 1224160
+1224642 1224643 1224806 1224808 1224809 1224817 1224968 1225128 1225129 1225131 1225132 1225294 1225295 1225298 1225302 1225308
+1225310 1225311 1225312 1225313 1225455 1225464 1225616 1225617 1225618 1225619 1225622 1225626 1225628 1225632 1225635 1225636
+1225938 1226118 1226122 1226750 1226751 1226753 1226768 1226771 1227071 1227074 1227075 1227077 1227095 1227236 1227251 1227257
+1227417 1227563 1227579 1239840 1239846 1239867 1239871 1239873 1239875 1239877 1239883 1239884 1239887 1240002 1240005 1240008
+1240011 1240029 1240030 1240035 1240036 1240037 1240039 1240042 1240049 1240052 1240056 1240059 1240064 1240071 1240080 1240164
+1240167 1240170 1240488 1240491 1240497 1240506 1240515 1240518 1240519 1240520 1240521 1240535 1240542 1240545 1240554 1240566
+1242945 1242949 1242951 1242953 1242957 1242959 1242960 1242961 1242966 1242972 1242976 1242982 1242984 1242988 1242999 1243000
+1243008 1243917 1243920 1243921 1243922 1243923 1243924 1243925 1243929 1243932 1243934 1243941 1243942 1243971 1244403 1244404
+1244406 1244408 1244409 1244410 1244411 1244416 1244423 1244424 1244427 1244428 1244430 1244431 1244433 1244436 1244438 1244439
+1244443 1244445 1244450 1244454 1244457 1244458 1244466 1244475 1244889 1244890 1244892 1244893 1244895 1244896 1244897 1244910
+1244911 1244913 1244916 1244917 1244919 1244920 1244922 1244925 1244928 1244936 1244937 1244938 1244940 1245861 1245864 1245866
+1245867 1245868 1245869 1245870 1245875 1245876 1245877 1245885 1245888 1245889 1245891 1245894 1245896 1245897 1245903 1245906
+1245912 1245916 1246685 1246687 1246688 1246702 1246710 1246713 1246714 1246847 1246848 1246850 1246854 1246857 1246863 1246869
+1246870 1246872 1246873 1246875 1246882 1246884 1246885 1247010 1247173 1247174 1247184 1247185 1247187 1247188 1247196 1247197
+1247198 1247199 1247200 1247208 1247209 1247292 1247298 1247310 1247334 1247336 1247343 1247346 1247347 1247349 1247350 1247355
+1247356 1247358 1247361 1247362 1247366 1247368 1247370 1247371 1247373 1247375 1247391 1247496 1247497 1247506 1247509 1247511
+1247512 1247517 1247518 1247520 1247529 1247530 1247533 1247535 1247653 1247656 1247657 1247674 1247682 1247683 1247684 1247685
+1247686 1247817 1247819 1247826 1247832 1247837 1247841 1247842 1247844 1247845 1247846 1247847 1247849 1247859 1247979 1247980
+1247989 1247995 1247997 1247998 1248003 1248004 1248006 1248007 1248008 1248010 1248016 1248264 1248270 1248296 1248297 1248299
+1248318 1248330 1248333 1248342 1248456 1248460 1248474 1248495 1248756 1248783 1248785 1248797 1248804 1248805 1248807 1248808
+1248812 1248816 1248817 1248819 1248828 1248918 1248939 1248945 1248946 1248963 1248966 1248967 1248969 1248975 1248976 1248978
+1248982 1248987 1248990 1248993 1249011 1249236 1249242 1249263 1249266 1249268 1249290 1249291 1249293 1249294 1249304 1249305
+1249306 1249314 1249425 1249428 1249429 1249446 1249452 1249455 1249456 1249462 1249464 1249473 1249479 1249914 1249915 1249924
+1249950 1250397 1250403 1250886 1250893 1251049 1251052 1251055 1251058 1251059 1251061 1251062 1251088 1251097 1251210 1251211
+1251212 1251215 1251220 1251221 1251223 1251249 1251258 1251532 1251534 1251535 1251536 1251539 1251540 1251541 1251543 1251544
+1251545 1251546 1251547 1251548 1251553 1251555 1251574 1251583 1251666 1251684 1251693 1251696 1251697 1251698 1251699 1251701
+1251702 1251703 1251705 1251708 1251709 1251710 1251714 1251717 1251735 1251744 1251747 1251749 1251862 1251891 1251892 1251897
+1251898 1252152 1252191 1252194 1252196 1252200 1252203 1252227 1252353 1252378 1252380 1252381 1252962 1252980 1252989 1252990
+1252992 1252993 1252994 1252995 1252996 1252997 1252999 1253003 1253006 1253009 1253024 1253041 1253151 1253152 1253154 1253155
+1253157 1253158 1253159 1253161 1253164 1253171 1253186 1253202 1253286 1253316 1253319 1253320 1253321 1253329 1253340 1253341
+1253364 1253365 1253476 1253478 1253479 1253482 1253485 1253486 1253488 1253491 1253496 1253497 1253500 1253503 1253506 1253524
+1253610 1253637 1253640 1253641 1253643 1253645 1253646 1253647 1253649 1253651 1253653 1253658 1253659 1253661 1253664 1253667
+1253685 1253691 1253806 1253847 1254934 1254936 1254937 1254943 1254946 1254947 1254949 1254961 1254964 1254973 1255096 1255098
+1255099 1255100 1255122 1255125 1255134 1401868 1401870 1401872 1401873 1404149 1404151 1404166 1404174 1404176 1404178 1404311
+1404318 1404324 1404325 1404327 1404333 1404334 1404336 1404339 1404348 1404480 1404481 1404498 1404502 1404508 1404637 1404651
+1404660 1404794 1404801 1404809 1404810 1404812 1404816 1404819 1404828 1404829 1404836 1404963 1404964 1404972 1405781 1405783
+1405788 1405923 1405938 1405944 1405950 1406243 1406247 1406270 1406274 1406409 1406421 1406432 1406436 1406448 1407427 1407912
+2139650 2139653 2139656 2139658 2139659 2139662 2139665 2139814 2139816 2139817 2139823 2139824 2139826 2139828 2139829 2140294
+2140300 2140303 2140304 2140306 2140313 2141105 2141108 2141114 2141117 2141262 2141270 2141281 2141282 2141752 2141753 2141758
+2141761 2141765 2141771 2143210 2143211 2143220 2143355 2143358 2143538 2143544 2143547 2143554 2143555 2143696 2143704 2143708
+2143717 2144004 2144006 2144014 2144024 2144027 2144030 2144033 2144035 2144036 2144039 2144158 2144161 2144162 2144166 2144167
+2144168 2144172 2144185 2144188 2144190 2144191 2144194 2144195 2144197 2144198 2144199 2144200 2144202 2144203 2144641 2144649
+2144651 2144652 2144653 2144668 2144674 2144675 2144677 2144678 2144683 2144686 2144687 2145452 2145464 2145479 2145482 2145491
+2145613 2145616 2145619 2145623 2145625 2145636 2145640 2145643 2145644 2145651 2145652 2145660 2145661 2146099 2146102 2146107
+2146112 2146120 2146126 2146127 2146132 2146135 2146141 2146142 2146144 2146145 2165727 2165731 2165732 2165735 2165738 2165739
+2165740 2165741 2165743 2165744 2165746 2165747 2165748 2165749 2166055 2166059 2166066 2166068 2166069 2166070 2166072 2166073
+2166221 2166224 2166226 2166534 2166535 2166543 2166545 2166548 2166550 2166555 2166556 2166557 2167184 2167187 2167190 2167193
+2167199 2167202 2167205 2167346 2167352 2167355 2167361 2167362 2167363 2167364 2167367 2167506 2167507 2167508 2167514 2167520
+2167524 2167525 2167526 2167528 2167676 2167682 2167684 2167685 2167688 2167690 2167691 2167693 2167832 2167838 2167841 2167848
+2167850 2167851 2167854 2167992 2167993 2167994 2167995 2167998 2167999 2168000 2168001 2168003 2168010 2168012 2168013 2168015
+2168016 2168017 2169126 2169137 2169140 2169143 2169148 2169288 2169290 2169296 2169297 2169299 2169305 2169306 2169308 2169755
+2169764 2169770 2169771 2169788 2169798 2169914 2169921 2169924 2169926 2169930 2169932 2170407 2170416 2170418 2170438 2170444
+2170446 2170884 2170893 2170896 2171051 2171060 2171067 2171078 2171370 2171373 2171375 2171379 2171382 2171384 2171391 2171402
+2171409 2171410 2171412 2171415 2171418 2171696 2171697 2171699 2171706 2171708 2171715 2171723 2171726 2171729 2171738 2171856
+2171859 2171861 2171862 2171868 2171871 2171873 2171874 2171877 2171886 2171888 2171895 2171896 2171898 2171900 2171901 2171904
+2172342 2172345 2172351 2172354 2172363 2172375 2172384 2172385 2172386 2172506 2172516 2172518 2172666 2172684 2172698 2172704
+2172705 2172706 2172834 2172837 2173152 2173154 2173157 2173164 2173173 2173178 2173181 2173184 2173187 2173196 2173314 2173317
+2173319 2173320 2173322 2173323 2173326 2173332 2173345 2173347 2173349 2173353 2173356 2173362 2191968 2191972 2191978 2191987
+2192130 2192132 2192139 2192145 2192148 2192149 2192150 2192154 2192621 2192625 2192626 2192628 2192631 2192635 2193426 2193428
+2193444 2193445 2193446 2193588 2193589 2193590 2193597 2193606 2193607 2193608 2193750 2193751 2193754 2193759 2193760 2193768
+2193769 2193770 2193916 2193919 2193922 2193923 2193933 2194074 2194075 2194076 2194077 2194078 2194080 2194081 2194082 2194083
+2194084 2194085 2194086 2194092 2194094 2194095 2194098 2194240 2194243 2194245 2194246 2194247 2194248 2194257 2195532 2195533
+2195534 2195536 2195541 2195542 2195543 2196480 2196492 2196515 2196522 2196523 2196646 2196648 2196660 2196667 2196676 2196678
+2196685 2196687 2197294 2197452 2197456 2197464 2197470 2197481 2197482 2197494 2197497 2197626 2197630 2197642 2197653 2197659
+2197938 2197942 2197950 2197964 2197980 2197981 2198104 2198106 2198112 2198118 2198130 2198131 2198133 2198134 2198142 2198143
+2198145 2198590 2198910 2198914 2198928 2198941 2198943 2198946 2198949 2199396 2199408 2199420 2199429 2199430 2199431 2271834
+2271836 2271837 2271840 2271841 2271843 2271845 2271852 2271855 2271996 2271997 2271999 2272003 2272005 2272011 2272014 2272015
+2272017 2272158 2272159 2272176 2272321 2272322 2272327 2272329 2272331 2272338 2272339 2272341 2272645 2272647 2272649 2272651
+2272659 2272665 2272806 2272807 2272808 2272809 2272812 2272813 2272815 2272817 2272824 2272827 2273297 2273299 2273303 2273307
+2273778 2273779 2273780 2273781 2273785 2273787 2273789 2273796 2275238 2275254 2276226 2276538 2276712 2276862 2277198 2350566
+2350568 2350575 2351052 2351053 2351054 2351055 2351058 2351214 2351215 2351216 2351217 2351223 2351232 2352510 2352511 2352512
+2352513
+```
+
+*Report ends. No shared docs modified; only this file written.*
+
+---
+
+# FILE: docs/agent_routeD61_report.md
+
+---
+
+# Route D61 report: ordered \((n,m)\) sweep Stage 4 — 2-state \(m\)-ary automata and bounded-activity families (2026-12-20)
+
+Scope: focused Route D task **D61** on universal gate **D-A′** and the ordered \((n,m)\) sweep **Stage 4**: 2-state \(m\)-ary invertible Mealy automata, exact \(m=3,4\) enumeration/screen, and general-\(m\) structural/activity analysis. Read `docs/route_recovery_plan_2026-12-20.md`, `docs/strategic_research_frame_2026-12-20.md`, `docs/cross_route_transfer_matrix.md`, `docs/agent_routeD60_report.md`, and the relevant criteria of `docs/agent_routeD58_report.md` and `docs/agent_routeD59_report.md`. No shared docs edited; only this report written. All computation was light, single-threaded Python plus a small C helper under `/tmp/d61*`; no parallel processes, no GAP. Labels: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **COMPUTATIONAL**, **COMPUTATIONAL CERTIFICATE**, **OPEN**, **REFUTED (audit correction)**.
+
+**Headline.** General D-A′ remains **OPEN**; no counterexample to D-A′ or T and no certified non-VF/non-VS group was found in the 2-state \(m=3,4\) strata. We give exact 2-state degree-\(m\) criteria (signed \(S_m\) word identity, \((m-1)\)-identity-section rigid witnesses, one-commutator abelianity, Schreier-kernel finite-group certificates), prove a 2-state activity dichotomy (every nonabelian 2-state \(m\)-ary group has exponential activity), and perform full exact orbit reduction/minimization plus exact screening for \(m=3\) and \(m=4\).
+
+- Raw 2-state spaces: \(m=3\) raw \(48^2=2{,}304\), minimal-2 raw \(1{,}920\), **141** canonical minimal-2 classes under \(S_2(\text{states})\times S_3(\text{alphabet})\times\) inversion (exact calibration: equals the 141 minimal-size-2 classes independently found inside the raw 3-state ternary space in D60); \(m=4\) raw \(384^2=147{,}456\), minimal-2 raw \(141{,}312\), **2,144** canonical minimal-2 classes under the full 96-element symmetry group. Minimal-1 classes are 2/3/5 finite cyclic classes for \(m=2/3/4\).
+- **Exact disjoint screen (minimal-2 classes; priority rigid witness → abelian → finite certificate → open):**
+
+| \(m\) | total canonical | proved \(\operatorname{Rist}(1)\ne1\) (exact rigid witness) | exact abelian (remaining) | certified finite group (remaining) | **exact open remainder** |
+|---:|---:|---:|---:|---:|---:|
+| 2 | 9 | 0 | 6 | 0 | **3** |
+| 3 | 141 | **26** | **36** | **10** | **69** |
+| 4 | 2,144 | **241** | **219** | **116** | **1,568** |
+
+  Total exact finite-group certificates before disjointing are 4/33/250 for \(m=2/3/4\) (overlap with abelian/rigid recorded below). Every elimination uses exact word identity/free reduction; capped BFS was never used as identity or as a certificate.
+- 2-state **bireversible** classes: 2/12/78 for \(m=2/3/4\), with 0 rigid eliminations. After the disjoint screen the \(m=3\) bireversible split is 7 abelian + 3 finite + **2 open**; the \(m=4\) split is 32 abelian + 27 finite + **19 open**. The 0 rigid overlap is a useful consistency check (not a proof of trivial rigid stabilizers in degree \(>2\)).
+- **General-\(m\) structural result (PROVED):** for fixed \(m\ge2\), a minimal-2 invertible automaton has both states acting nontrivially as tree automorphisms unless one state is the identity automorphism; in the latter case the generated group is cyclic (abelian). If both states are nontrivial, every section of a generator is one of the two nontrivial states, so its level-\(n\) activity is exactly \(m^n\) (exponential). Thus every nonabelian 2-state \(m\)-ary group has exponential Sidki activity; polynomial/bounded-activity 2-state groups are cyclic/abelian and add no nonabelian elimination beyond abelianity.
+- **Exact symbolic remainder:** all minimal-2 classes not eliminated above are exact nonabelian, not certified finite at the recorded caps, and have no rigid witness found in the exact searches. The open counts are not proofs of infinitude or trivial rigid stabilizers; open class codes are appended.
+
+---
+
+## 1. Literature verification and scope warnings
+
+### 1.1 Woryna (2017) — changing alphabet vs fixed alphabet — **PROVED UNDER LITERATURE HYPOTHESES**
+
+Verified from Adam Woryna's habilitation autoreferat, `https://us.edu.pl/instytut/im/wp-content/uploads/sites/43/Dokumenty/Habilitacje/Adam-Woryna/3_autoreferat_en.pdf` (paper `[P7]`: *On groups generated by bi-reversible automata: the two-state case over a changing alphabet*, J. Comput. Syst. Sci. **86** (2017) 181–190; ScienceDirect PII `S0022000017300041`).
+
+- Definitions in the autoreferat: a changing alphabet \(X=(X_i)_{i\ge1}\) is **bounded** if \((|X_i|)\) is bounded, and **unbounded** otherwise; a constant finite alphabet is a bounded changing alphabet. Reversible means \(S\ni s\mapsto \varphi(s,x)\) is a permutation for each letter \(x\); bireversible means the automaton and its inverse are reversible.
+- Exact result: for an arbitrary changing alphabet \(X\), there exists a 2-state bireversible automaton over \(X\) with \(G(A)\cong F_2\) **iff** \(X\) is unbounded. For bounded \(X\), every 2-state bireversible automaton group \(G(A)\) has torsion (is not torsion-free); in particular no 2-state bireversible Mealy automaton over a bounded/fixed alphabet generates \(F_2\).
+- **Scope trap:** the statement that \(\mathrm{BIR}_{2,3}\) contains infinitely many pairwise non-isomorphic finite groups is in the **changing-alphabet** setting (the autoreferat explicitly says there are uncountably many 2-state automata over a binary changing alphabet, and \(\mathrm{BIR}_{2,3}\) is over the changing ternary alphabet \(X_i=\{1,2,3\}\)). It does **not** say the fixed-alphabet 2-state ternary class has infinitely many groups: our fixed ternary class has only 141 minimal-2 automata (12 bireversible).
+
+### 1.2 Reznykov (2003) — semigroup growth family \(B_m\) — **PROVED UNDER LITERATURE HYPOTHESES (semigroup scope only)**
+
+Verified from `https://adm.luguniv.edu.ua/downloads/issues/2003/N4/adm-n4-5.pdf` (I. I. Reznykov, *On 2-state Mealy automata of polynomial growth*, Algebra Discrete Math. 2003, no. 4). Theorem 4/Proposition 10 give for the 2-state \(m\)-letter family \(B_m\), \(m\ge3\):
+\[
+\gamma_{B_m}(n)=\sum_{i=0}^{m-2}\binom{n}{i}+\max(0,n-m+2),\qquad \gamma_{S B_m}(n)=\sum_{i=0}^{m-1}\binom{n+1}{i}-2+\tfrac12\max(0,(n-m+2)(n-m+3)),
+\]
+so \(B_m\) has polynomial growth order \(n^{m-2}\) and its automatic transformation semigroup is infinitely presented. (For comparison, the other family \(A_m\) has automaton order \(n^{m-1}\) and semigroup order \(n^m\).) These are growth functions of **automatic transformation semigroups**, not of automaton groups; one must not transfer them to invertible-group word growth. The \(A_m\) output functions are visibly non-bijective; for \(B_m\) no invertibility/group conclusion is asserted here.
+
+### 1.3 Klimann (2014/2016) — reversible 2-state semigroups — **PROVED UNDER LITERATURE HYPOTHESES**
+
+Verified from the arXiv v2 full text `https://arxiv.org/html/1208.6324v2` and the journal abstract (*Automaton Semigroups: The Two-state Case*, Theory Comput. Syst. **58** (2016) 664–680, DOI `10.1007/s00224-014-9594-0`):
+
+- The two-state theorem holds over an **arbitrary finite alphabet** \(\Sigma\): a semigroup generated by a reversible two-state Mealy automaton (each input transition \(A\to A\) is bijective) is either finite or free of rank 2 on the two states (Theorem 7).
+- If the automaton is also invertible, the generated group is finite iff the generated semigroup is finite; finiteness of the group is decidable (Theorem 20/21). A free rank-2 semigroup implies the group is **infinite**, but **not** necessarily free: Remark 6 gives the dual Aleshin automaton with free semigroup and the group relation \(ba^{-1}ba^{-1}=1\). We therefore never use "free semigroup" as proof of \(F_2\) or VF.
+
+### 1.4 Sidki activity, new semigroup hierarchy, and bounded/extended bounded activity — **PROVED UNDER LITERATURE HYPOTHESES with scope limits**
+
+- Sidki activity: for a finite-state automorphism, the number of level-\(n\) active vertices has rational generating function and is bounded, polynomial of some degree, or exponential; polynomial-activity automaton groups contain no nonabelian free subgroup (Sidki 2000, *Automorphisms of one-rooted trees: growth, circuit structure, and acyclicity*, J. Math. Sci. **100** (2000) 1925–1943; reviewed with definitions in Amir–Angel–Virág, `https://ar5iv.labs.arxiv.org/html/0905.2007` §2). Bounded activity (degree 0) groups are amenable (Bartholdi–Kaimanovich–Nekrashevych); linear-activity groups are amenable (AAV, arXiv:0905.2007, Theorem 1); degree-2 polynomial activity is amenable (AAV, arXiv:2111.15206, Theorem 1.2). General polynomial degree \(\ge3\) amenability was **not** asserted. Ufnarovskii's cycle criterion (as quoted in Grigorchuk's St Andrews notes and AAV) says polynomial activity iff every state lies in at most one directed cycle from which an active state is reachable; two mutually reachable nontrivial cycles give exponential activity.
+- Bartholdi–Godin–Klimann–Noûs–Picantin, *A New Hierarchy for Automaton Semigroups*, Internat. J. Found. Comput. Sci. **31**(8) (2020) 1069–1089, DOI `10.1142/S0129054120420046`, arXiv:1803.09991: defines semigroup activity \(\alpha_t\) (coinciding with Sidki activity for invertible automata), proves polynomial-or-exponential dichotomy and strict classes, and decidability of the Order Problem for bounded (\(SPol(0)\)) transformations. It is a semigroup hierarchy; it does not by itself classify group growth or D-A′.
+- D'Angeli–Rodaro–Wachter, *The finiteness problem for automaton semigroups of extended bounded activity*, Forum Math. **38**(6) (2026) 1749–1771, DOI `10.1515/forum-2025-0399`, arXiv:2406.20056: under the finite-subsemigroup promise for the closed state set \(S\) (trivially satisfied for an identity state), bounded \(S\)-activity makes the language of \(\omega\)-words with infinite orbits an effective deterministic Büchi language, giving decidability of the finiteness problem for complete bounded-activity automaton semigroups/monoids and finitely generated subsemigroups. It gives **no new group growth/VF/VS theorem** and no T/D-A′ elimination by itself.
+
+---
+
+## 2. Reusable exact criteria for 2-state \(m\)-ary automata
+
+### D61-1 (exact signed \(S_m\) word identity; D60-1 specialization) — **PROVED**
+
+Let \(Q=\{0,1\}\), alphabet \(\Sigma=\{0,\dots,m-1\}\). A state \(q\) is encoded by a root permutation \(\pi_q\in S_m\) and section tuple \(s_q(a)=q|_a\in Q\). Signed letters are \(Q^\pm=\{+0,+1,-0,-1\}\). Define
+\[
+\pi_{+q}=\pi_q,\quad (+q)|_a=q|_a;\qquad
+\pi_{-q}=\pi_q^{-1},\quad (-q)|_a=-(q|_{\pi_q^{-1}(a)}),
+\]
+where the final minus is a signed-state sign and \(\pi_q^{-1}(a)\) is the preimage of \(a\). For a word \(w\), root permutation is the sequential product left-to-right under the convention \((\pi\tau)(x)=\tau(\pi(x))\), and the section word \(w|_a\) is computed left-to-right maintaining current letter \(c\) (initially \(a\)): append the signed section of the current letter at \(c\), then update \(c\mapsto\pi_{\text{letter}}(c)\). Free reduction deletes adjacent \(e,e^{-1}\).
+
+`word_identity(w)` BFSes all reachable free-reduced section words. At every word it evaluates the full product in \(S_m\); any nonidentity product returns **False** (finite-level nonidentity certificate). Exhausting the finite reachable set with all products identity returns **True**; any cap returns **None** (inconclusive only). For \(m=3,4\), \(S_m\) is nonabelian, so full product order must be used; binary parity is insufficient. The proof is exactly D60-1 with \(d=m\); this specialization uses 4 signed state letters for the 2 states.
+
+### D61-2 (degree-\(m\) rigid-witness criterion) — **PROVED**
+
+If \(w\in\operatorname{St}_G(1)\) has **\(m-1\) first-level sections exactly identity** (verified by D61-1 or free reduction) and the remaining section is certified nontrivial (D61-1 returns False, or its root permutation is nonidentity, or it is a nonempty word whose finite-level action is witnessed), then \(w\ne1\) and lies in the level-1 rigid stabilizer of the remaining branch. Hence \(\operatorname{Rist}_G(1)\ne1\). For \(m=3\) this requires two identity sections; for \(m=4\), three. This is stronger than the binary one-section condition.
+
+*2-state simplification:* a state \(q\) acts trivially as a tree automorphism iff every state reachable from \(q\) in the section-transition digraph has identity root permutation. Thus local trivial states are decided by exact reachability (no fixed-capacity reverse-adjacency array was used; the D60 indegree \(m|Q|\) warning is avoided).
+
+### D61-3 (exact abelianity and Schreier-kernel finite certificate) — **PROVED / COMPUTATIONAL CERTIFICATE**
+
+- **Abelianity:** for 2 generators only one commutator \([q_0,q_1]=q_0q_1q_0^{-1}q_1^{-1}\) must be tested. If `word_identity([q_0,q_1]) = True` (no cap), \(G\) is abelian, hence finitely generated abelian ⇒ polynomial growth (outside T) and virtually solvable (positive VS case of D-A′). A False result is an exact nonabelian witness.
+- **Finite group:** at finite level \(n\), compute the finite quotient \(G_n\le\operatorname{Sym}(\Sigma^n)\) generated by the two state permutations, take positive transversal words \(\tau_h\) (\(h\in G_n\)) under the two state generators, and form the Schreier kernel generators \(\tau_h s\,\tau_{hs}^{-1}\) for \(s\in\{0,1\}\). If every nontrivial one satisfies D61-1 `True`, then \(\operatorname{St}_G(n)=1\) and \(G\cong G_n\) is finite of order \(|G_n|\). Order-cap or word-identity-cap failures are inconclusive; finite-level quotient data alone are diagnostics only.
+
+### D61-4 (2-state minimization and activity dichotomy) — **PROVED**
+
+1. **Minimization:** for a 2-state automaton, Mealy bisimulation minimizes to one state iff \(\pi_0=\pi_1\) (all states then have the same root output and all transitions stay in the single block, so both states induce the same letterwise diagonal permutation). Otherwise both states survive minimalization. Hence minimal count 2 iff \(\pi_0\ne\pi_1\).
+2. **Activity dichotomy:** suppose a minimal-2 automaton has both states acting nontrivially as tree automorphisms. For any generator \(q\in Q\) and any word \(v\in\Sigma^n\), the section \(q|_v\) is exactly one of the two states, hence nontrivial; therefore the level-\(n\) activity of \(q\) is \(\alpha_q(n)=m^n\) (every one of the \(m^n\) vertices has nontrivial section). So activity is exponential. If one state is trivial as a tree automorphism, the other alone generates the group, hence \(G\) is cyclic (abelian, finite or \(\mathbb Z\)). Thus for fixed \(m\ge2\), every nonabelian 2-state \(m\)-ary group has exponential Sidki activity; polynomial-activity 2-state classes are only cyclic/abelian.
+
+*Consequence:* Sidki's polynomial-activity/no-free-subgroup and bounded/linear/quadratic amenability results give no additional nonabelian elimination in the 2-state \(m\)-ary universe. The activity dichotomy is, however, a reusable warning for Stage 5 and for any bounded-activity symbolic family with few states.
+
+---
+
+## 3. Exact enumeration and reduction
+
+### 3.1 Encoding and symmetries — **COMPUTATIONAL**
+
+State code for \(m\)-letter alphabet: \(\rho_q=(\mathrm{ind}(\pi_q), \mathrm{mask}_q)\) with \(\mathrm{ind}\) in the lexicographic list of \(S_m\) and \(\mathrm{mask}_q\in\{0,\dots,2^m-1\}\) whose bit \(a\) is \(q|_a\in\{0,1\}\). Per state there are \(m!\,2^m\) choices. The symmetry group used is
+\[
+S_2(\text{state labels})\times S_m(\text{alphabet relabeling})\times C_2(\text{global inversion}),
+\]
+of order \(4m!\) (24 for \(m=3\), 96 for \(m=4\)). Alphabet relabeling \(\tau\) sends \(\pi'_q=\tau\pi_q\tau^{-1}\) and \(s'_q(\tau(a))=s_q(a)\); inversion sends state \(q\) to \(q^{-1}\) with root \(\pi_q^{-1}\) and section \(s'_{q}(a)=s_q(\pi_q^{-1}(a))\) (state index unchanged after global inversion). All 96 transformations were applied as an exact group orbit (state swap and inversion commute with alphabet conjugation).
+
+| \(m\) | raw space | raw minimal-2 | minimal-1 raw | minimal-2 canonical classes | minimal-1 canonical classes | label |
+|---:|---:|---:|---:|---:|---:|---|
+| 2 | 64 | 32 | 32 | 9 | 2 | COMPUTATIONAL |
+| 3 | 2,304 | 1,920 | 384 | **141** | 3 | COMPUTATIONAL |
+| 4 | 147,456 | 141,312 | 6,144 | **2,144** | 5 | COMPUTATIONAL |
+
+All minimal-1 classes are finite cyclic groups generated by a single permutation conjugacy class in \(S_m\) (2/3/5 classes for \(m=2/3/4\)), hence finite/VF. No trivial group occurs in the minimal-2 stratum. The \(m=3\) count 141 matches D60's independent minimal-size-2 count inside the raw 3-state ternary enumeration. \(m=5\) raw \((120\cdot32)^2=14{,}745{,}600\) was not brute-forced, per instruction.
+
+---
+
+## 4. Exact screen results
+
+All counts below are on the canonical minimal-2 classes. "Rigid" means a certified nontrivial level-1 rigid stabilizer (D61-2). "Finite" means an exact Schreier-kernel certificate (D61-3), not a finite-level quotient heuristic.
+
+### 4.1 Exact rigid-witness elimination — **COMPUTATIONAL CERTIFICATES**
+
+Schreier generators of \(\operatorname{St}_G(1)\) were formed from the root group \(H=\langle\pi_0,\pi_1\rangle\le S_m\) (up to \(|H|\cdot2\) positive generators, deduplicated; signed list includes inverses). Products were searched by increasing length with exact D61-1 tests of every section; a witness is only counted when \(m-1\) sections return exact True and one returns exact False (or is root-nonidentity/free-empty as appropriate).
+
+- \(m=2\): 0 rigid witnesses found through Schreier-product length 5 (K≤3 via full search, K=4/5 via meet-in-the-middle; 9 classes).
+- \(m=3\): 26 classes certified: length 1–2: 8; length 3 adds 4 (12); length 4 adds 9 (21); length 5 adds 5 (**26**). Exact length-4/5 search covered all remaining non-abelian/non-finite classes; caps were 3000.
+- \(m=4\): 241 classes certified: length 1: 7; length 2 adds 81 (88); length 3 adds 122 (**210**); length 4 exact meet-in-the-middle restricted to root subgroup \(|H|\le6\) adds 31 (**241**: 9 with \(|H|\le4\), 22 with \(|H|=6\)). Length-4 search was **not** exhaustive for \(|H|\ge8\); a free-empty diagnostic over all open classes found no extra free-empty certificate. Exact length-5 for \(m=4\) was not attempted.
+
+The length-4/5 meet-in-the-middle uses the coordinatewise root-permutation vector of the section words as a necessary filter (identity section ⇒ identity root permutation) and then D61-1 exact checks on the candidate coordinates. No capped word-identity result was promoted.
+
+### 4.2 Exact abelian and finite classes — **COMPUTATIONAL CERTIFICATES**
+
+- Exact commutator abelianity totals: **6** (\(m=2\)), **36** (\(m=3\)), **219** (\(m=4\)). None overlaps the rigid-eliminated set (all abelian 2-state classes have no rigid witness found, and D61 exact abelianity is independent).
+- Exact finite-group certificates (before disjointing): **4** (\(m=2\), orders 2,4), **33** (\(m=3\), level 1:13, level 2:20; orders 2–36), **250** (\(m=4\), level 1:91, level 2:142, level 3:17; orders 2–1296; level-2 order caps raised to 8192 and level-3 cap 2048 caught five extra groups of orders 576,1296,512).
+- Finite-certificate overlaps: \(m=2\) all 4 finite are abelian; \(m=3\) 23 finite are abelian, 10 nonabelian remaining; \(m=4\) 132 finite are abelian, 2 finite also have a rigid witness, leaving 116 finite in the disjoint remainder. Caps/levels used: \(m=3\) root and level-2 cap 2048; higher caps level 3 up to 32768, level 4 up to 8192, level 5 up to 2048 on the open remainder produced no new finite certificates. \(m=4\) root; level-2 cap 512 for all, then 8192 on remaining nonabelian/nonrigid; level-3 cap 256 for all, then 2048 on remaining; no level-4 search. Word-identity cap 4000. Failures at these caps mean **not certified**, never "infinite".
+
+### 4.3 Bireversible and reversible counts — **COMPUTATIONAL + LITERATURE DISCUSSION**
+
+Bireversibility was checked with both standard conditions: every forward transition map \(q\mapsto q|_a\) is a bijection on \(Q\) (for each \(a\)), **and** the inverse automaton is reversible, equivalently the combined map \((q,a)\mapsto(\pi_q(a),q|_a)\) is bijective. Counts:
+
+| \(m\) | reversible | bireversible | birev in rigid | birev abelian-rem | birev finite-rem | **birev open** |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 2 | 2 | 0 | 2 | 0 | 0 |
+| 3 | 15 | 12 | 0 | 7 | 3 | **2** |
+| 4 | 127 | 78 | 0 | 32 | 27 | **19** |
+
+The two open ternary bireversible canonical codes are `1402, 1739`; the m=4 open bireversible codes are listed in the appendix. By Woryna (fixed constant alphabet = bounded changing alphabet), none of these 2-state bireversible groups can be \(F_2\), and each has torsion; this does **not** prove VF/VS, finiteness, or trivial rigid stabilizer. No binary Grigorchuk–Savchuk Prop. 3.7/3.9 transfer is made to \(m\ge3\). Klimann's theorem makes finite vs infinite group decidable for invertible reversible 2-state automata over arbitrary alphabets, but infinite reversible cases are not thereby VF/VS (free semigroup ≠ free group), so the reversible open subsets (4 at \(m=3\), 68 at \(m=4\)) remain open here.
+
+### 4.4 Final disjoint partition — **COMPUTATIONAL CERTIFICATES / OPEN**
+
+| \(m\) | (a) Rigid witness | (b) Exact abelian (remaining) | (c) Certified finite non-overlap (remaining) | (d) **Open remainder** | Sum |
+|---:|---:|---:|---:|---:|---:|
+| 2 | 0 | 6 | 0 | **3** | 9 |
+| 3 | 26 | 36 | 10 | **69** | 141 |
+| 4 | 241 | 219 | 116 | **1,568** | 2,144 |
+
+Open remainder root-subgroup sizes (\(|H|\)): \(m=2\): order 2 = 3; \(m=3\): order 2 = 12, order 3 = 21, \(S_3\) = 36; \(m=4\): order 2 = 55, order 3 = 80, order 4 = 180, order 6 (\(\cong S_3\)) = 199, order 8 = 243, order 12 = 283, \(S_4\) = 528. All open classes are exact nonabelian (commutator returns False), have no trivial state (consistent with activity dichotomy), and failed all recorded finite/rigid searches; no claim of infinitude or trivial \(\operatorname{Rist}(1)\) is made.
+
+---
+
+## 5. General-\(m\) structural analysis and exact symbolic remainder
+
+### 5.1 What is proved for all \(m\) — **PROVED / PROVED UNDER LITERATURE HYPOTHESES**
+
+1. **Minimality:** a 2-state automaton with equal root permutations minimizes to a 1-state finite cyclic group (D61-4). Therefore a genuine 2-state group has two distinct root permutations (so \(|H|\ge2\)), and every nonabelian one has both states nontrivial ⇒ exponential activity (D61-4).
+2. **Abelian/finite classes** are positive D-A′/T eliminations: exact abelian ⇒ polynomial growth/VS; exact finite ⇒ VF. In the fixed 2-state \(m\)-ary family these are the only classes to which Sidki polynomial activity could apply, because of D61-4.
+3. **Reversible 2-state cases (Klimann):** finite iff semigroup finite; decidable. Infinite reversible cases cannot be claimed free/VF; if semigroup free rank 2, only infiniteness follows.
+4. **Bireversible 2-state fixed-bounded cases (Woryna):** cannot generate \(F_2\) and have torsion; no further D-A′ conclusion without classifying them. The "infinitely many finite groups in \(\mathrm{BIR}_{2,3}\)" statement is changing-alphabet and does not apply to fixed-alphabet enumeration.
+5. **Semigroup growth families** (Reznykov \(B_m\), BGKP/D'Angeli–Rodaro–Wachter bounded-activity semigroups) do not transfer to automaton **group** growth; they are context/criteria for semigroups only.
+
+### 5.2 Exact symbolic remainder and possible exponential-growth/subexponential-class status
+
+The exact open remainder is the canonical class codes in the appendix (3 + 69 + 1,568 classes). Structurally they are nonabelian, both states nontrivial (hence exponential activity), and not among the exact finite/abelian/rigid certificates. They are **not** proven to have exponential word growth, finite rigid stabilizers, or subexponential conjugacy growth. In particular:
+- no open class is proven non-VF/non-VS;
+- no open class is proven to have a trivial rigid stabilizer (for \(m\ge3\) binary essential-freeness theorems do not transfer);
+- the bireversible open subsets (2 ternary + 19 quaternary) are explicitly ruled out from being \(F_2\) by Woryna under fixed bounded alphabet, but could still be finite, infinite non-VF/non-VS, virtually solvable, or other.
+No counterexample to D-A′ or T exists in this report.
+
+---
+
+## 6. Cross-route implications
+
+- **D61-1** is the 2-state specialization of D60-1 and transfers to every finite-state sieve (Routes A/B/C/D, U2/U3, F8/G3). Nonabelian \(S_m\) multiplication order and the two-condition inverse formula are audited.
+- **D61-2** (degree-\(m\) rigid witness with \(m-1\) identity sections) and **D61-3/D61-4** (one-commutator abelianity, Schreier-kernel finite certificate, minimal-2 iff distinct root permutations, 2-state activity dichotomy) transfer to Stage 5 and to bounded-activity symbolic families. The activity dichotomy saves work: for 2 states, no nonabelian class can be polynomial-activity.
+- **Cross-route warnings:** (i) Woryna's \(\mathrm{BIR}_{2,3}\) finite-group infinity is changing-alphabet; (ii) Reznykov \(B_m\) and new semigroup activity are semigroup-growth/finiteness results, not group VF/VS/T theorems; (iii) Klimann free semigroup does not imply free group (Aleshin dual); (iv) Sidki polynomial-activity no-free-subgroups/amenability does not apply to the nonabelian 2-state classes because they are exponential activity.
+- **Positive D-A′ contributions:** exact abelian/finite classes (disjoint counts above) are positively VF/VS; exact rigid witnesses isolate the nontrivial-rigid stratum. The 1,568+69+3 open codes give concrete exact testbeds for Stage 5 structural gates and for longer rigid/finite/classification work.
+
+---
+
+## 7. Adversarial audit
+
+1. **Symmetry and minimization calibration.** The \(m=3\) minimal-2 count 141 reproduces independently the D60 Stage-3 minimal-size-2 count 141; minimal-1 counts 2/3/5 match conjugacy classes in \(S_2/S_3/S_4\). The 96-element \(m=4\) symmetry action was applied as full orbits; raw minimal-2 visited count equals 141,312. No partial-orbit shortcut.
+2. **Nonabelian permutation convention.** C and independent Python implementations agreed on 1,950 random signed words across \(m=2,3,4\), plus algebraic inverse tests \(ww^{-1}=1\) (450 tests, 0 failures). The tree action convention \((\pi\tau)(x)=\tau(\pi(x))\) and left-to-right section update \(c\mapsto\pi_e(c)\) are essential for \(m\ge3\); \(S_2\) alone would hide order errors.
+3. **Inversion formula.** Global inversion uses \((q^{-1})|_a=(q|_{\pi_q^{-1}(a)})^{-1}\) and root \(\pi_q^{-1}\); verified by word tests and orbit preservation. Inverted automata generate isomorphic groups.
+4. **Bireversibility convention.** Both forward transition bijections and the inverse-reversible/combined-map condition were checked; one-sided tests (the D60 pitfall) were not used. Counts are 2/12/78; 0 rigid overlaps.
+5. **Rigid witness soundness and caps.** Every reported rigid witness has \(m-1\) exact identity sections and one certifiably nontrivial section. Free-empty sections are exact by free reduction; root-nonidentity remaining sections are exact finite-level witnesses; non-empty remaining sections are checked by D61-1 False. Capped `word_identity` returns `-1` and was never counted as True or False; a certificate cannot be obtained via a cap because the `ntrue==m-1 && nfalse>=1` condition counts only exact results. Length-4 coverage is restricted to \(|H|\le6\) at \(m=4\); length-5 coverage at \(m=3\) only; open classes are not claimed rigid-free beyond those searches. Words longer than 60 symbols return inconclusive.
+6. **Finite certificates are exact, finite levels are not all-\(n\).** Finite conclusions use Schreier-kernel exact word identities; finite-level order/transitivity are diagnostics only. Caps differ by \(m\)/level and are recorded; failures are not infiniteness proofs. m=4 level-4 search was not run; m=3 high caps above level 5 not run.
+7. **Literature scope checks.** Woryna changing vs fixed alphabet/BIR scope corrected; Reznykov semigroup not group; Klimann free semigroup not free group; Sidki polynomial activity only covers polynomial classes (which for 2 states are cyclic/abelian); new semigroup activity/finiteness results not overextended to group VF/VS or T. No binary essential-freeness/Prop. 3.7/3.9 theorem applied to \(m\ge3\).
+8. **No extension/counterexample claim.** General D-A′, M1/M2/L1, and T remain open; no open class is certified infinite, trivial-rigid, non-VF, or non-VS. No counterexample to D-A′/T found.
+9. **Resource compliance.** All computations single-threaded (one core), bounded memory/caps, no GAP, no parallel agents, no shared docs modified; only this report written.
+
+---
+
+## 8. Exact open remainder and next step
+
+- **\(m=2\):** 3 open canonical minimal-2 classes (codes `33, 41, 57`), nonabelian, no rigid witness through Schreier length 5, no finite certificate through level 5 (order cap 20,000). Two have involution generators (dihedral-type); one has unresolved generator order. Not resolved here.
+- **\(m=3\):** **69 open classes**, root groups C2(12)/C3(21)/S3(36); 2 bireversible (codes `1402, 1739`); 4 reversible; no rigid witness through length 5 (Schreier product) and no finite certificate through level 5 at recorded caps.
+- **\(m=4\):** **1,568 open classes**, root groups as in §4.4; 19 bireversible (codes in appendix), 68 reversible; no rigid witness through length 3 (all), or length 4 for \(|H|\le6\); no finite certificate through level 3 at recorded caps. This is the exact computational remainder, not an all-\(m\) classification.
+
+**Next step.** (i) For the 19+2 open bireversible 2-state classes, use their small constrained structure (and Klimann/Woryna criteria) to test finite/infinite and presentations; do not claim F2/VF without proof. (ii) For the 69 ternary open classes, try longer finite certificates/presentations and structural subgroup checks (2-state proper \(K_i\) / Goursat-type constraints, without assuming binary theorems); (iii) for the 1,568 quaternary open classes, extend exact length-4 rigid search to \(|H|\ge8\) only with an optimized cap/length guard and test reversible classes using Klimann's md-trivial/finiteness algorithm; (iv) feed the D61-1–4 criteria and the activity dichotomy into Stage 5 general structural gates.
+
+---
+
+## Appendix — exact open canonical codes
+
+Convention: lexicographic permutation index \(\mathrm{pidx}\in\{0,\dots,m!-1\}\), state scalar \(\mathrm{sc}(q)=\mathrm{pidx}_q\,2^m+\mathrm{mask}_q\) (bit \(a\) = section state at input \(a\)), and automaton code \(\mathrm{sc}(0)+(m!\,2^m)\,\mathrm{sc}(1)\). Codes are listed after minimization/orbit reduction of minimal-2 classes and are unique canonical representatives.
+
+m=2 open (3):
+33 41 57
+
+m=3 open (69):
+387 435 483 531 675 723 769 817 826 913 920 921 922 961 968 1009 1016 1017 1018 1019 1105 1113 1114 1118
+1153 1155 1163 1166 1201 1203 1209 1210 1214 1249 1251 1256 1257 1258 1263 1297 1299 1304 1307 1310 1393 1402 1403 1406
+1443 1489 1491 1497 1498 1547 1594 1608 1609 1657 1691 1704 1705 1707 1738 1739 1787 1851 1882 1897 1899
+
+m=4 open (1568):
+6151 6535 7303 7687 8071 8839 10759 11143 11911 12291 12675 13059 13073 13075 13076 13443 13456 13459 13460 13461 13844 14228 14229 14595
+14608 14609 14611 14612 14613 14615 14979 14992 14993 14995 14996 14997 14999 15363 15376 15377 15747 15760 15761 16131 16144 16145 16147 16148
+16149 16515 16528 16529 16531 16532 16533 16535 16917 17300 17303 17667 17683 17684 17685 17687 17692 17693 18051 18067 18068 18069 18076 18077
+18435 18439 18451 18453 18455 18460 18461 18819 18823 18836 18839 18844 18845 19203 19207 19217 19219 19220 19221 19223 19228 19229 19231 19587
+19591 19600 19603 19604 19605 19612 19613 19615 19971 19975 19984 19985 19987 19988 19991 19997 19999 20355 20359 20368 20369 20371 20372 20373
+20380 20383 20739 20743 20752 20753 20755 20757 20764 20765 20767 21123 21127 21136 21137 21140 21143 21148 21149 22275 22289 22291 22292 22293
+22295 22300 22301 22303 22659 22676 22677 22679 22684 22685 23047 23431 23811 23815 23827 23828 23829 23831 23837 24195 24199 24211 24212 24213
+24220 24597 24599 24980 24983 25364 25367 25392 25393 25394 25748 25749 25776 25777 25778 25779 26162 26546 26547 26901 26928 26929 26930 26931
+26934 27284 27287 27312 27313 27314 27315 27318 27319 27668 27669 27671 28052 28053 28055 28437 28439 28820 28823 29238 29622 29623 29972 29973
+29975 30002 30003 30006 30007 30356 30357 30386 30387 30390 30391 36865 37249 37265 38017 38033 38037 38401 38416 38417 38785 38800 38801 38803
+38804 38805 39189 39553 39568 39569 39571 39572 39573 39575 39580 39581 41473 41489 41857 41873 41877 42625 42641 42645 42653 43009 43015 43025
+43029 43037 43059 43062 43063 43070 43393 43399 43409 43413 43415 43421 43441 43442 43443 43446 43447 43454 43455 43826 43827 43830 43831 44161
+44167 44177 44181 44189 44210 44211 44214 44215 44222 44223 44545 44551 44561 44565 44573 44592 44593 44594 44595 44598 44599 44606 44607 44929
+44935 44945 44947 44949 44956 44957 44959 44976 44977 44978 44979 44982 44983 44990 44991 45362 45363 45366 45697 45703 45713 45717 45744 45745
+45746 45747 45750 45751 45758 46101 46128 46129 46130 46131 46134 46135 46142 46143 46484 46485 46487 46513 46514 46515 46518 46519 46526 46527
+46898 46899 46902 46903 47253 47280 47281 47282 47283 47286 47287 47294 47617 47623 47633 47637 47645 47664 47665 47666 47667 47670 47671 48001
+48007 48017 48020 48021 48023 48029 48048 48049 48050 48051 48054 48055 48062 48434 48435 48438 48439 48769 48775 48785 48797 48817 48818 48819
+48822 49153 49155 49171 49173 49175 49180 49181 49537 49539 49553 49556 49557 49559 49564 49565 49567 49586 49921 49923 49937 49939 49940 49941
+49943 49948 49949 49951 49968 49969 49970 50305 50307 50320 50321 50323 50324 50325 50327 50332 50333 50335 50352 50353 50354 50358 50705 50708
+50711 50717 51073 51089 51092 51093 51095 51101 51121 51122 51123 51126 51459 51473 51475 51476 51477 51479 51484 51485 51487 51510 51841 51843
+51856 51857 51860 51861 51863 51868 51869 51888 51889 51890 51891 51894 52225 52227 52241 52243 52244 52245 52247 52253 52255 52272 52609 52611
+52624 52625 52627 52628 52629 52631 52636 52637 52639 52657 52658 52659 52993 52995 53009 53011 53012 53013 53015 53021 53023 53040 53041 53042
+53043 53377 53379 53392 53393 53395 53396 53397 53399 53404 53405 53424 53425 53426 53430 53431 53777 53780 53781 53783 53789 54145 54161 54164
+54167 54173 54192 54193 54194 54195 54198 54199 54531 54544 54545 54547 54548 54549 54551 54557 54583 54913 54915 54929 54931 54932 54933 54935
+54940 54941 54961 54962 54974 55297 55299 55303 55315 55317 55319 55324 55325 55347 55350 55351 55358 55409 55411 55415 55681 55687 55699 55700
+55701 55703 55708 55709 55711 55729 55730 55731 55734 55735 55742 55743 55793 55795 55799 55807 56065 56067 56083 56084 56085 56087 56093 56095
+56113 56114 56119 56126 56127 56176 56177 56179 56181 56183 56191 56449 56451 56455 56464 56465 56467 56468 56469 56471 56476 56477 56479 56496
+56499 56502 56503 56510 56511 56560 56561 56563 56565 56567 56575 56835 56839 56848 56849 56851 56853 56860 56863 56882 56883 56945 56947 56951
+57217 57219 57223 57232 57233 57235 57237 57244 57245 57247 57264 57265 57266 57267 57270 57271 57278 57279 57329 57331 57335 57601 57603 57607
+57617 57619 57620 57621 57629 57631 57648 57649 57650 57651 57654 57663 57713 57715 57719 57985 57987 57991 58000 58001 58004 58005 58007 58012
+58032 58033 58034 58039 58046 58096 58097 58099 58101 58103 58111 58389 58397 58418 58419 58753 58769 58773 58781 58802 58803 58806 58807 58814
+58815 59139 59153 59155 59156 59157 59159 59164 59165 59167 59187 59249 59251 59255 59521 59536 59539 59540 59541 59543 59548 59549 59569 59570
+59574 59575 59582 59633 59635 59637 59639 59911 59921 59925 59933 59954 59955 60295 60305 60309 60338 60339 60675 60688 60689 60691 60692 60693
+60695 60700 60722 60723 60785 60787 60791 61057 61059 61063 61073 61075 61076 61084 61105 61106 61107 61110 61169 61171 61175 61463 61489 61491
+61494 61495 61502 61557 61559 61844 61845 61847 61872 61874 61875 61878 61879 61886 61887 61941 61943 62229 62231 62257 62258 62259 62262 62263
+62270 62271 62325 62327 62353 62613 62615 62641 62642 62643 62646 62647 62654 62655 62709 62711 62736 62737 62997 63030 63031 63381 63408 63410
+63411 63414 63415 63422 63423 63507 63765 63792 63793 63794 63795 63798 63806 63807 63861 63863 63888 63889 63891 63893 64149 64151 64176 64177
+64178 64179 64182 64183 64190 64245 64247 64272 64273 64275 64279 64532 64533 64535 64566 64567 64629 64631 64657 64916 64917 64919 64950 64951
+65013 65015 65040 65300 65301 65303 65329 65331 65334 65335 65343 65397 65399 65425 65427 65684 65685 65687 65712 65713 65714 65715 65718 65719
+65726 65781 65783 65808 65809 65813 66069 66103 66195 66453 66486 66487 66579 66836 66837 66839 66870 66871 66933 66935 66960 66961 66963 66965
+66967 67220 67221 67249 67250 67254 67317 67345 67347 67349 67605 67989 68016 68018 68373 68401 68757 68784 68785 68786 68787 68790 69141 69169
+69525 69552 69553 69554 69555 69909 69936 69937 69938 69939 70293 70320 70321 70322 70323 70326 70677 70706 71061 71088 71090 71091 71094 71445
+71474 71475 71829 71856 71857 71858 71859 71862 71863 71870 72213 72242 72243 72597 72624 72625 72626 72627 72630 72631 72981 73010 73011 73365
+73393 73394 73395 73398 74930 74931 75314 75698 75699 75702 76086 76466 76470 77234 78002 78003 78006 78386 78387 78770 78771 78774 78775 79158
+79159 79538 79539 79542 79923 79926 79927 79985 80306 80310 80311 80369 80694 80695 80753 81075 81078 81079 81137 81169 81458 81459 81463 81521
+81842 81843 81846 81905 81937 82226 82227 82230 82289 82321 82323 82610 82615 82673 82705 82998 82999 83382 83383 83441 83766 83767 83859 84150
+84151 84209 84241 84530 84531 84534 84535 84914 84915 84918 84919 84977 85009 85011 85302 85303 85395 85682 85683 85686 85687 85745 85777 85779
+86417 87185 87953 87957 88721 88725 89489 89493 90257 90261 90645 91025 91413 91793 91797 92181 92561 92573 92594 92945 92949 93329 93333 93341
+93363 93713 93725 94101 94130 94131 94481 94485 94493 94514 94865 94869 94877 94898 94899 95282 95637 95666 96050 96051 96401 96405 96413 96434
+96435 96818 96819 97169 97202 97203 97586 97587 97937 97941 97970 97971 98307 98321 98323 98325 98327 98332 98333 98358 98359 98691 98704 98705
+98707 98708 98709 98711 98716 98717 98719 98742 98743 98800 98801 99089 99092 99093 99095 99101 99126 99127 99185 99459 99472 99473 99475 99476
+99477 99479 99484 99485 99487 99510 99569 99571 99861 100227 100240 100241 100244 100245 100247 100253 100255 100278 100279 100336 100337 100611 100624 100625
+100627 100628 100629 100631 100636 100637 100639 100721 100723 100725 100995 101008 101009 101011 101012 101013 101015 101020 101021 101046 101047 101104 101105 101107
+101109 101111 101397 101430 101431 101780 101781 101783 101814 101815 102161 102165 102173 102198 102199 102545 102548 102549 102551 102557 102582 102583 102641 102647
+102933 103317 103350 103351 103701 104067 104081 104083 104084 104085 104087 104092 104093 104118 104119 104177 104179 104183 104451 104465 104467 104468 104469 104471
+104476 104477 104499 104563 104565 104567 104835 104848 104849 104851 104852 104853 104855 104860 104861 104863 104882 104883 104944 104945 104947 104949 104951 104959
+105233 105236 105237 105239 105245 105266 105267 105335 105361 105603 105616 105617 105619 105620 105621 105623 105628 105629 105631 105651 105713 105715 105717 105719
+106034 106035 106371 106384 106385 106387 106388 106389 106391 106396 106397 106399 106418 106480 106481 106483 106485 106487 106495 106755 106768 106769 106771 106772
+106773 106775 106780 106781 106783 106802 106803 106865 106867 106871 106897 107139 107152 107153 107155 107156 107157 107159 107164 107165 107186 107187 107248 107249
+107251 107255 107281 107570 107571 107637 107921 107924 107925 107927 107933 107954 107955 108021 108023 108338 108339 108401 108433 108689 108692 108693 108695 108701
+108722 108723 108785 108789 108817 108821 108823 109106 109107 109173 109201 109490 109491 109557 109585 109589 109874 109875 109969 110211 110225 110227 110228 110229
+110231 110236 110237 110258 110259 110321 110323 110325 110327 110353 110357 110646 110647 111030 111031 111093 111120 111121 111477 111505 111798 111861 111888 111889
+111891 112182 112183 112566 112567 112659 112950 112951 113334 113335 113424 113425 113427 113431 113809 114193 114577 114933 114961 114963 114965 114967 115254 115255
+115638 115639 116119 116406 116497 116499 116503 117942 119478 119479 121014 121015 121782 122550 122551 122901 123669 124053 124821 125589 125973 126357 126741 127125
+128661 135189 135957 136341 137109 137493 139029 139413 140949 141363 141746 141747 142130 142131 142514 142515 142898 142899 143282 143283 143666 143667 144050 144051
+144818 144819 145586 145587 145653 146354 146355 147122
+
+m=3 birev open (2): 1402 1739
+m=4 birev open (19): 22293 22676 27671 54194 58806 59540 60338 60785 64535 64631 66961 71094 78387 82999 84531 101431 126741 139029 146354
+
+
+---
+
+# FILE: docs/agent_routeD62_report.md
+
+---
+
+# Route D62 report: D-A′ M1 — Goursat/finite-rigid quotient reduction, literature scope audit, and exact \(K_i\) diagnostics on open ternary classes (2026-12-20)
+
+Scope: focused Route D task **D62** on universal gate **D-A′** sub-gate **M1**, aiming at Stage 5. Read `docs/route_recovery_plan_2026-12-20.md`, `docs/strategic_research_frame_2026-12-20.md`, `docs/cross_route_transfer_matrix.md`, and reports D31, D32, D54, D59, D60, D61. No shared docs edited; only this report written. All computation was light, single-threaded Python/SymPy, with temporary helpers under `/tmp`; no GAP, no parallel processes, no heavy scans. Labels: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **COMPUTATIONAL CERTIFICATE**, **COMPUTATIONAL**, **OPEN**, **REFUTED (audit/bibliographic correction)**.
+
+**Headline.** General D-A′ and M1 remain **OPEN**, but M1 now has an exact finite-normal quotient reduction that unifies it with M2:
+
+- For binary level-transitive finite-state self-similar \(G\) with finite rigid stabilizers, put \(S=\mathrm{St}_G(1)\), \(R_i=\mathrm{rist}_G(i)\), \(K_i=\pi_i(S)\), \(N_i=\pi_i(R_i)\), and \(F=R_0R_1\). Then \(F\triangleleft G\) is finite, \(Q:=\mathrm{St}_G(1)/(R_0R_1)\cong K_0/N_0\cong K_1/N_1\), and
+  \[
+    G \text{ is virtually free (resp. virtually solvable)}
+    \iff Q \text{ is virtually free (resp. virtually solvable)}.
+  \]
+  The case \(K_i=G\) forces \(F=1\) by D59-1 and recovers M2; the proper-\(K_i\) case is reduced to the same abstract quotient \(Q\), which need not inherit a tree/self-similar action.
+- **Literature correction/scope.** arXiv:2006.16121 is by Grigorchuk–Leemann–Nagnibeda (not Francoeur–Garrido), and HAL hal-03058573 / arXiv:2011.13310 is by Francoeur–Leemann (not Le Maître–Wesolek). Goursat's lemma is general, but the just-infinite/subdirect and subgroup-induction conclusions require just-infinite or branch/SIP hypotheses. Infinite groups with finite rigid stabilizers are **not branch**, so all branch/SIP/structure-lattice/regular-branch theorems are inapplicable to M1 targets (except finite groups).
+- **Exact \(K_i\) diagnostics** on 197 open ternary classes (69 minimal-2 open classes + all 128 open bireversible minimal-3 classes from D60/D61), using D60-1/D61-1 word-identity tools:
+  - D61 69 classes: 207 branches total; **126 exact \(K_i=G\)** (89 level-2, 36 level-3, 1 free-reduction certificate), **69 exact \(K_i<G\)** (strict level-2 image, indices 2/4/6), **12 unresolved** (surjective at levels 2,3,4 only). At class level: 34 all-\(K_i=G\), 19 all-\(K_i<G\), 4 all unresolved (`1547,1657,1739,1851`), 12 mixed (exact equal/proper mix).
+  - D60 128 bireversible minimal-3 classes after selected level-4 checks: **207 exact proper branches** (174 level-2, 29 level-3, 4 level-4 index 2), **0 exact \(K_i=G\) certificates**, **177 unresolved branches** in 59 all-open classes. Class level: 69 all proper, 59 all unresolved.
+- No counterexample to M1 or D-A′ was found: none of the tested classes is certified finite-rigid and non-VF/non-VS; the exact proper-\(K_i\) classes remain open on rigid finiteness and group type. Bellaterra, the lamplighter, and finite proper-\(K\) groups calibrate the diagnostics correctly.
+
+---
+
+## 1. Literature audit (exact scope)
+
+### 1.1 arXiv:2006.16121 / Izv. Math. DOI 10.1070/IM9101 — **VERIFIED; bibliographic correction REFUTED**
+
+The actual authors of *Finitely generated subgroups of branch groups and subdirect products of just infinite groups* are **Rostislav Grigorchuk, Paul-Henry Leemann, Tatiana Nagnibeda** (Izv. Math. 85(6) (2021), 1128–1145; arXiv:2006.16121; `https://arxiv.org/abs/2006.16121`, `https://ar5iv.labs.arxiv.org/html/2006.16121`). The attribution “Francoeur–Garrido” in the tick context is incorrect; the paper's own ar5iv text and journal metadata give the above authors.
+
+Verified statements:
+
+- **Lemma 3.1 (Goursat)** holds for any subdirect product \(H\le_s G_1\times G_2\): there is a common quotient \(Q\) and epimorphisms \(G_1,G_2\twoheadrightarrow Q\) such that \(H\) is their fibre product. No just-infinite, branch, or finite-generation hypothesis is used.
+- **Lemma 2.13** assumes \(G_1,G_2\) are **just infinite**: a subdirect product either contains \(D_1\times D_2\) with \(D_i\le G_i\) finite index, or is a diagonal graph of an isomorphism.
+- **Theorem 2.15** assumes the factors are **just infinite** and at most two are virtually abelian; then subdirect products are virtually diagonal by blocks. The virtually-abelian bound is necessary (Example 3.7).
+- **Theorem 2.9 / §4** and **Proposition 4.3** relate the subgroup induction property (SIP), block subgroups, and the transversal condition “\(\varphi_v(\mathrm{Stab}_H(X))\) is trivial or finite index in \(\varphi_v(G)\)”; the main block-subgroup applications require finitely generated **branch** (and often self-similar) groups.
+
+**Applicability to arbitrary finite-state self-similar \(G\).** Only Lemma 3.1 transfers verbatim. The finite-index factor alternative does **not**: in M1 the common quotient \(Q\) can be infinite, and \(N_i=\pi_i(R_i)\) being finite only says the kernels of \(K_i\twoheadrightarrow Q\) are finite, not that the factors have finite index. The just-infinite/block-subgroup conclusions do not apply because \(G\) is not assumed just infinite or branch. In fact, if \(G\) is infinite and all rigid stabilizers are finite, then no level rigid stabilizer \(\mathrm{Rist}_G(n)\) can have finite index, so \(G\) is **not a branch group** (it may be weakly branch only). This kills direct transfer of the branch-group theorems to the M1 class.
+
+### 1.2 HAL hal-03058573 / arXiv:2011.13310 — **VERIFIED; bibliographic correction REFUTED**
+
+*Subgroup induction property for branch groups* is by **Dominik Francoeur and Paul-Henry Leemann** (`https://hal.science/hal-03058573v1/document`, `https://ar5iv.labs.arxiv.org/html/2011.13310`), not “Le Maître–Wesolek”.
+
+Verified definitions/results:
+
+- Definition 3.1 defines inductive classes and the subgroup induction property; Definition 3.3 defines the **weak** SIP; Definition 3.4 gives the equivalent transversal section condition: for every finitely generated \(H\le G\), some transversal \(X\) has \(\varphi_v(\mathrm{Stab}_H(X))\) trivial or finite index in \(\varphi_v(\mathrm{Stab}_G(v))\). For self-similar groups this is equivalent to the **weak** SIP, not automatically the full SIP.
+- Theorems A–C require **branch** (and sometimes self-similar/self-replicating or \(p\)-group) hypotheses. They do not apply to arbitrary finite-state self-similar groups or to infinite groups with finite rigid stabilizers.
+
+### 1.3 arXiv:2607.13776 — **VERIFIED scope restricted to branch groups**
+
+*Commensurating actions and self-similar groups* is by **Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng** (arXiv:2607.13776v2, 20 Jul 2026). Exact §4 statements:
+
+- **Lemma 4.4 (double commutator):** if \(g(v)\ne v\), the normal closure of \(g\) contains \(\mathrm{RiSt}(v)'\). This first part needs no branch or finite-generation hypothesis; the consequence that every nontrivial normal subgroup of a level-transitive group contains some \(\mathrm{RiSt}(n)'\) uses level-transitivity.
+- **Proposition 4.6:** for a **branch** group, every proper quotient is virtually abelian, and \(G\) is just infinite iff \([\mathrm{RiSt}(v):\mathrm{RiSt}(v)']<\infty\) for all \(v\).
+- **Lemma 4.7** and later applications assume branch (and for FW/PW conclusions contracting/self-similar regular branch hypotheses).
+
+These are branch-group/just-infinite criteria. They do not constrain M1 with proper \(K_i\); no branch or just-infinite hypothesis is available there, and finite rigid stabilizers rule out the infinite branch case.
+
+### 1.4 arXiv:2409.01655 and arXiv:2310.06581 — **VERIFIED scope restricts further**
+
+- Fariña-Asategui–Grigorchuk, *Branch actions and the structure lattice* (arXiv:2409.01655): Theorem A gives a canonical \(G\)-equivariant isomorphism between the structure lattice \(\mathcal L(G)\) and \(\mathrm{Bool}(\partial T)\) for a faithful **branch action** on a spherically homogeneous rooted tree; no just-infiniteness is required, but branch is (level-transitive and finite-index rigid level stabilizers). Again inapplicable to infinite finite-rigid groups.
+- Garrido–Šunić, *Branch groups with infinite rigid kernel* (arXiv:2310.06581): computes rigid kernels for self-similar **regular branch** groups and constructs infinite-rigid-kernel examples (Hanoihedral groups for odd \(d\ge5\), rigid kernel \(\prod_{\mathbb N} C_2\)). The original Hanoi group \(d=3\) has finite rigid kernel (Klein four-group). These are the opposite regime from finite rigid stabilizers; they also confirm that persistent finite-level rigid images need not produce a discrete rigid element (the L1 warning).
+
+### 1.5 Net literature conclusion — **PROVED UNDER LITERATURE HYPOTHESES**
+
+Only the general Goursat lemma is usable without extra hypotheses. All just-infinite/subdirect/SIP/structure-lattice/branch-action reductions are conditional on branch/just-infinite/SIP/regular-branch hypotheses that fail in the M1 finite-rigid proper-\(K_i\) regime.
+
+---
+
+## 2. General M1 Goursat reduction and finite-rigid dichotomy
+
+Let \(G\le\mathrm{Aut}(T_2)\) be finitely generated (finite-state implies f.g.), level-transitive, self-similar, with \(S=\mathrm{St}_G(1)\), \(K_i=\pi_i(S)\) for \(i=0,1\), \(R_i=\mathrm{rist}_G(i)\), and assume \(R_0,R_1\) finite. Level-transitivity gives \([G:S]=2\), and a root-swap \(t\in G\) conjugates \(R_0\leftrightarrow R_1\), so \(|R_0|=|R_1|=:r\). Also \(\ker\pi_0=R_1\) and \(\ker\pi_1=R_0\).
+
+Put
+\[
+  \theta:S\hookrightarrow K_0\times K_1,\qquad
+  \theta(s)=(\pi_0(s),\pi_1(s)),\qquad L=\theta(S).
+\]
+Then \(L\) is subdirect. Goursat's lemma gives finite normal subgroups
+\[
+  N_0:=\{x\in K_0:(x,1)\in L\}=\pi_0(R_0)\triangleleft K_0,\qquad
+  N_1:=\{y\in K_1:(1,y)\in L\}=\pi_1(R_1)\triangleleft K_1,
+\]
+with \(Q:=K_0/N_0\cong K_1/N_1\). The restrictions \(\pi_i|_{R_i}\) are injective (an element fixing outside \(T_i\) and with trivial section at \(i\) fixes the whole tree), so \(|N_0|=|N_1|=r\). Conjugation by a root swap identifies \(N_0\) and \(N_1\) up to isomorphism/conjugacy.
+
+### Lemma D62-1 (exact rigid quotient reduction) — **PROVED**
+
+Under the above hypotheses:
+
+1. \(L\cap(N_0\times N_1)=N_0\times N_1\), and \(\theta^{-1}(N_0\times N_1)=R_0R_1\). Hence
+   \[
+     Q\cong S/(R_0R_1).
+   \]
+2. \(F:=R_0R_1\triangleleft G\) is finite of order \(r^2\), and \(S/F\cong Q\). Thus \(G/F\) has an index-2 subgroup \(Q\).
+3. \(K_i\) is finite iff \(Q\) is finite iff \(G\) is finite. In that finite case,
+   \[
+     [G:K_i]=2\,|R_{1-i}|
+   \]
+   (so \([G:K_i]=2r\) under level-transitivity). This extends the D32-1(5) rational-Euler index formula to all finite groups.
+4. **VF/VS equivalence:**
+   \[
+     G\text{ is virtually free}\iff Q\text{ is virtually free},\qquad
+     G\text{ is virtually solvable}\iff Q\text{ is virtually solvable}.
+   \]
+
+**Proof.** (1) Goursat's fibre product contains \(N_0\times N_1\): \((x,1),(1,y)\in L\) imply \((x,y)\in L\). Since \(\theta(R_0)=N_0\times\{1\}\) and \(\theta(R_1)=\{1\}\times N_1\), and \(R_0,R_1\) commute with trivial intersection, \(\theta(R_0R_1)=N_0\times N_1\); injectivity of \(\theta\) gives \(\theta^{-1}(N_0\times N_1)=R_0R_1\) and \(S/(R_0R_1)\cong Q\).
+
+(2) \(R_0,R_1\) are normalized by \(S\); a root swap \(t\) swaps them, so \(F=R_0R_1\triangleleft G\). Finiteness and \(|F|=r^2\) follow from disjoint supports/commutation and level-transitivity.
+
+(3) \(N_i\) finite implies \(K_i\) finite \(\iff Q\) finite. If \(K_i\) is finite, exact sequence \(1\to R_{1-i}\to S\to K_i\to1\) makes \(S\) finite and then \(G\) finite; conversely finite \(G\) gives all finite. In the finite case, \(|S|=|Q||F|=|Q|r^2\), \(|K_i|=|Q|r_i\), \(|G|=2|S|\), so \([G:K_i]=2r_{1-i}\).
+
+(4) Since \(S\) has index 2 in \(G\), and \(F\) is finite normal in \(S\) with \(S/F\cong Q\), it suffices to check finite index/extension invariance of VF and VS. If \(S\) is VF/VS then \(G\) is (take a free/solvable finite-index subgroup of \(S\), also finite index in \(G\)). If \(G\) is VF/VS then \(S\) is; passing to \(Q=S/F\), a free finite-index subgroup of \(S\) intersects finite \(F\) trivially and survives finite index in \(Q\), and a finite-index solvable subgroup has solvable image of finite index, so \(Q\) is VF/VS. Conversely, if \(Q\) is VS, the preimage in \(S\) of a finite-index solvable subgroup is finite-by-solvable, hence solvable finite index; if \(Q\) is VF, the preimage of a free finite-index subgroup is finite-by-free, hence virtually free (the conjugation action on the finite kernel has finite image, a finite-index free subgroup of the quotient centralizes the kernel, and the central extension splits over a free group). Thus \(Q\) VF/VS implies \(S\), and then \(G\), is VF/VS. ∎
+
+**Immediate unification with M2.** If \(K_i=G\), then \(F=R_0R_1\) is a finite normal subgroup of \(G\); D59-1 (binary finite-normal exclusion under \(K_i=G\), no level-transitivity needed) forces \(R_0=R_1=1\), hence \(F=1\), \(Q\cong S\cong G\), and D62-1 becomes exactly the M2 index-2 self-copy situation of D32/D54. Bellaterra has \(R_i=1\), \(K_i=H\cong C_2^{*4}\), \(Q=H\), and \(G\) is a VF index-2 extension of \(Q\), matching D32.
+
+### Lemma D62-2 (finite-index proper-\(K_i\) sub-dichotomy) — **PROVED; residual OPEN**
+
+Assume additionally that \(K_i\) is proper and has finite index \(m=[G:K_i]<\infty\).
+
+1. **Nontrivial rigid and just-infiniteness.** If \(R_i\ne1\), then \(F=R_0R_1\ne1\) is a nontrivial finite normal subgroup of \(G\), and \(N_i\ne1\) is finite normal in \(K_i\). If \(G\) is just infinite, D54-3(4) excludes this (the normal closure of finitely many conjugates of \(N_i\) is finite normal in \(G\)). Thus in the just-infinite finite-index case \(R_0=R_1=1\).
+2. **Trivial rigid (\(R_i=1\)).** Then \(Q=S\) and \(K_0\cong K_1\cong S\cong Q\), with \([G:S]=2\) and \([G:K_i]=m\). There are three subcases:
+   - \(K_i=S\) (as subgroups). Then \(Q=S=K_i\) is a proper index-2 subgroup with section-surjectivity onto itself; M1 here is an M2-type index-2 self-replication problem for \(S\), not covered by D54-1 unless \(K_i=G\).
+   - \(K_i\ne S\) and \(m=2\). Then \(S\) and \(K_i\) are distinct normal index-2 subgroups and \(N:=S\cap K_i\) has index 4. This is the Bellaterra pattern: \(G\) is a finite \(C_2\times C_2\)-type over \(N\), and \(S\cong K_i\cong Q\). Over \(\mathbf Q\), rational Euler characteristic forces \(m=2\) exactly in the VF case; Bellaterra saturates it.
+   - \(m>2\). If \(K_i\le S\), then \(m\) is even and \(K_i\le S\) is a finite-index subgroup of \(S\) isomorphic to \(S\) (index \(m/2\)): \(S\) (hence \(Q\)) has a proper finite-index self-copy. If \(K_i\not\le S\), then \(SK_i=G\) and the same subgroup \(N=S\cap K_i\) has index \(m\) in \(S\) and index \(2\) in \(K_i\cong S\); thus the abstract group \(Q\) has two finite-index embeddings of the same subgroup with indices \(m\) and \(2\). In the VF case D32 Euler forces \(m=2\), so this alternative is excluded for VF; for non-VF groups no Euler/\(\chi\) argument is available.
+3. **Normal-chain reduction.** In the \(K_i\le S\) subcase of (2) (or whenever \(K_i\cong G\) abstractly, which is not known to be impossible), one obtains a proper finite-index self-copy. If these self-copies can be iterated to an infinite descending chain of finite-index subgroups **normal in the ambient group**, each isomorphic to the ambient group, with finite intersection, then van Limbeek's normal-non-co-Hopfian theorem (arXiv:1710.02179, Theorem 1.1/Corollary 1.15, verified: every term normal in the ambient group, full infinite chain required) forces virtual abelianity, hence VS. One normal step alone is insufficient; neither normality nor iterability is automatic.
+4. **Nontrivial rigid finite-index case.** If \(R_i\ne1\), D62-1 gives the finite quotient \(G/F\) with index-2 subgroup \(Q\), but \(G/F\) is generally no longer a finite-state self-similar tree group; one cannot reapply M1/M2 to it. If \(Q\) is VF/VS, D62-1 closes \(G\); if not, \(G/F\) and \(Q\) are the residual obstruction.
+
+**Exact remaining obstructions for M1.**
+
+- **Quotient-extraction obstruction:** prove \(Q=K_i/N_i\cong S/(R_0R_1)\) is VF/VS, or construct a finite-state \(G\) whose finite-rigid quotient \(Q\) is non-VF/non-VS. The quotient \(Q\) is an abstract group, not equipped with the original faithful tree action; passing to \(G/F\) or \(Q\) destroys the hypotheses needed for D54-1, branch/SIP theorems, and level-transitivity.
+- **Normal-chain obstruction (trivial rigid, finite-index):** find/prove an infinite ambient-normal chain of finite-index isomorphic copies (or another argument forcing VS); if it fails, construct a non-VF/non-VS finite-state group with \(S\cong K_i<G\) and one finite-index self-copy.
+- **Trivial rigid but non-normal/\(K_i\not\le S\):** no Euler characteristic in the non-VF case; the two-index subgroup pattern is unresolved.
+- **Infinite-index \(K_i\):** \(Q\) is infinite and \(K_i\) has infinite index in \(G\); D62-1 still gives equivalence with \(Q\), but no finite-index normal-chain or just-infinite constraint applies.
+- **D31 input:** D31's moved-support commutator/ordered-orbit reductions concern deep rigid elements and class-type data; they yield no additional constraint on the level-1 section groups \(K_i\) here.
+
+### Lemma D62-3 (exact finite-level index divisibility) — **PROVED**
+
+Let \(G_n\) be the level-\(n\) quotient of \(G\), \(K_{i,n}\) the image of \(K_i\) in \(G_n\), and \(e_n=[G_n:K_{i,n}]\) (if finite; \(G_n\) is finite in the binary case). Then
+\[
+  e_n=[G:K_i\,\mathrm{St}_G(n)].
+\]
+If \(m=[G:K_i]<\infty\), then \(e_n\mid m\) and
+\[
+  e_2\le e_3\le\cdots,\qquad e_n\mid m\quad\text{for all }n.
+\]
+Consequently: (i) a strict finite-level image \(K_{i,n}<G_n\) is an exact proof that \(K_i<G\); (ii) if the \(e_n\) are unbounded, \(K_i\) has infinite index; (iii) finite-level surjectivity \(e_2=\cdots=e_N=1\) is only profinite-density diagnostic, not equality \(K_i=G\) unless exact word identities prove membership of all generators (D59-3/D60-4). This is the exact sieve used below.
+
+---
+
+## 3. Exact \(K_i\) diagnostics on open ternary classes
+
+### 3.1 Dataset, tools, and calibration — **COMPUTATIONAL CERTIFICATES**
+
+Datasets:
+
+1. **D61 minimal-2 ternary open classes:** the exact 69 canonical codes listed in D61 §8 (encoding \(\mathrm{sc}(q)=\mathrm{ind}(\pi_q)8+\sum_{a=0}^2 s_{q,a}2^a\), code \(\mathrm{sc}(0)+48\,\mathrm{sc}(1)\)); includes the two bireversible open codes `1402,1739`.
+2. **D60 bireversible minimal-3 ternary open classes:** parsed the 14,369-code D60 appendix (base-162 encoding) and filtered with both standard bireversibility conditions; exactly **128** remained, reproducing D60's count and calibration.
+
+Tools used (single-threaded Python/SymPy):
+
+- Schreier generators of \(S=\mathrm{St}_G(1)\) over all signed state letters, formed from a transversal of the root-permutation group \(H\le S_3\); for each first-level branch \(i=0,1,2\), the sections \(g|_i\) of these Schreier generators generate \(K_i\). (For D61 minimal-2, branches still range over the ternary alphabet \(0,1,2\); there are 3 first-level branches.)
+- Exact signed \(S_3\) word-identity BFS of D60-1/D61-1, cap 2000 (never promoting a cap/`None`).
+- Finite-level permutation groups on \(3^2=9\) and \(3^3=27\) leaves (and selected \(3^4=81\)-leaf groups) via SymPy permutation-group orders. A strict image \(K_{i,n}<G_n\) certifies \(K_i<G\) exactly. Equality \(K_i=G\) is certified only when every state generator \(q\) is expressed by a word \(w_q\) in the \(K_i\) generators with exact `word_identity(q w_q^{-1})=True` (or exact free reduction to the one-letter word \(q\)).
+- To avoid missing exact equalities (the lamplighter calibration below showed first-found quotient words can fail exact identity), length-\(\le4\) free-reduction products of section generators were also checked on the D61 open branches; cap/absence remains **OPEN**, never proper/equal.
+
+**Calibration.**
+
+- **Bellaterra** (`a=(c,c)σ, b=(a,b), c=(b,a)`): exact level-2 section images are all of \(G_2\) (orders \(8=8\)), and level-3 images have order \(16<32\), index 2, matching D32's \(K_i=H\) index 2; our routine returns `PROPER_L3` and rejects exact \(K_i=G\). This confirms finite-level diagnostic ordering and the known proper-\(K\) VF example.
+- **Lamplighter** \(C_2\wr\mathbb Z\) (`a=(b,a)σ,b=(b,a)`): section images are surjective at levels 2–4; exact free products of the section generators express both state generators (e.g. \(b^{-1}(ba)=a\) in branch 0 and \(a^{-1}(ab)=b\) in branch 1), proving \(K_i=G\) exactly. Thus lamplighter is an M2/trivial-rigid calibration, not M1.
+- Finite proper-\(K\) groups from D59 are positive VF calibrations; no binary Prop. 3.7/3.9 or finite-normal exclusion was applied to ternary classes.
+
+### 3.2 Results on 69 D61 open minimal-2 ternary classes — **COMPUTATIONAL CERTIFICATES / OPEN**
+
+Per first-level branch (207 branches total):
+
+| Status | Count | Exact certificate / meaning |
+|---|---:|---|
+| Exact \(K_i=G\) | **126** | 89 at level 2, 36 at level 3, 1 by exact free-reduction product (`1163` branch 0) |
+| Exact \(K_i<G\) | **69** | strict level-2 image; finite-level indices: index 2 (58), index 4 (5), index 6 (6) |
+| Unresolved (OPEN) | **12** | finite-level surjective at levels 2,3,4; no exact membership certificate |
+
+Class-level partition of the 69 classes:
+
+- **34** classes with exact \(K_i=G\) for all three branches;
+- **19** classes with exact \(K_i<G\) for all three branches (all strict at level 2);
+- **4** classes with all three branches unresolved: codes `1547, 1657, 1739, 1851`;
+- **12** mixed classes (some branches exact equal, some exact proper; after the `1163` free-reduction certificate no mixed class has an unresolved branch, and all 12 remaining unresolved branches lie in the four all-open classes).
+
+Examples and calibration details:
+
+- `1402` (open ternary 2-state bireversible): all three branches `PROPER_L2` with index 6; \(G_2=48\), \(K_{i,2}=8\).
+- `1739` (open ternary 2-state bireversible): all three branches unresolved (level-2 order 648=648, level-3 order 816,293,376=816,293,376, level-4 still surjective).
+- `1163`: branch 0 closed to \(K_0=G\) by length-4 free-reduction products (states 0 and 1 both obtained); branches 1 and 2 already exact equal at level 3, so the class is all-\(K_i=G\).
+- `1547`: all three branches unresolved; level-2 order 1296=1296, level-3 order 1,632,586,752=1,632,586,752, level-4 surjective.
+- `1657,1851`: two-state classes with modest level-4 orders (12 digits) but still surjective; unresolved.
+
+The 12 unresolved branches are **not** claimed proper: exact membership candidate failures up to caps are inconclusive; level-3 membership BFS cap was 4000 and word-identity cap 2000 (additional alternate-representation tests with cap 1200 found no further complete equality). No finite/VF/VS/non-VF/non-VS identification is available for the unresolved classes; all 69 were nonabelian, not finite-certified at D61 caps, and had no rigid witness found in D61.
+
+### 3.3 Results on 128 D60 open bireversible minimal-3 ternary classes — **COMPUTATIONAL CERTIFICATES / OPEN**
+
+At levels 2 and 3 for all 128 classes, plus selected level-4 checks on the four open branches of the two mixed classes and on three all-open sample classes:
+
+| Per-branch status (384 branches) | Count | Certificate |
+|---|---:|---|
+| Exact \(K_i<G\) at level 2 | **174** | strict image; indices 2 (63), 3 (42), 6 (69) |
+| Exact \(K_i<G\) at level 3 | **29** | strict image; indices 2 (8), 3 (18), 6 (3) |
+| Exact \(K_i<G\) at level 4 | **4** | indices 2 (4), from the two previously mixed classes |
+| Exact \(K_i=G\) | **0** | no exact membership certificate found |
+| Unresolved (OPEN) | **177** | surjective at levels 2 and 3; in three sampled classes also surjective at level 4 |
+
+Class-level after the bounded level-4 checks:
+
+- **69 classes** have all three \(K_i<G\) exactly (56 strict at level 2, 8 strict at level 3, 3 mixed level-2/3 strict, plus the two classes `63742,63903` whose remaining two branches became strict at level 4 index 2);
+- **59 classes** remain all-unresolved at levels 2–3 (with 3 sampled classes, `6775,8197,15550`, also surjective at level 4);
+- no mixed proper/open classes remain after the level-4 checks on `63742,63903`;
+- no exact \(K_i=G\) certificate was found in any of the 128 bireversible classes.
+
+Examples:
+
+- `6694`: all three branches strict at level 2, index 2 (\(|G_2|=8, |K_{i,2}|=4\)).
+- `15496`: all three branches surjective at level 2 (order \(81=81\)) and strict at level 3, index 3 (\(|G_3|=177147, |K_{i,3}|=59049\)).
+- `63742, 63903`: at level 2 one branch was already strict index 2 and two branches were surjective; level-4 check makes the two remaining branches strict index 2, so both classes become all-proper.
+- `6775`: all branches surjective at levels 2 (1296), 3 (3,265,173,504) and sampled level 4 (order with 28 digits equal); no exact equality certificate found.
+- `8197,15550`: likewise surjective at levels 2–4 in the sampled check.
+
+Level-4 testing was intentionally bounded: it was run on the four mixed open branches (essential to remove mixed status) and on three representative all-open classes; the remaining 56 all-open classes were not level-4-tested in this tick. No capped/surjective-only result is promoted to equality or properness. The 59 all-open classes remain nonabelian, not finite-certified at D60 caps, no rigid witness found, and **not** proved finite-rigid, trivial-rigid, VF, VS, or non-VF/non-VS.
+
+### 3.4 Quotients \(Q\), finite/VF/VS status, and caps — **OPEN**
+
+- No exact quotient \(Q=K_i/N_i\) or finite rigid section subgroup \(N_i=\pi_i(R_i)\) can be formed for these open classes: they have no certified nontrivial finite rigid subgroup (indeed no rigid witness found in D60/D61), and "no witness found" does not prove \(R_i=1\) or finite. Thus no exact \(E_i\)/quotient obstruction is available; our exact data are \(K_i\) properness/equality and finite-level indices only.
+- None of the unresolved or exact-proper classes is certified finite, virtually free, virtually solvable, or non-VF/non-VS. Some may be finite groups beyond the recorded level/cap, some may have infinite rigid stabilizers, and some may genuinely satisfy M1 hypotheses; all are retained as **OPEN**.
+
+---
+
+## 4. Counterexample search and calibration against M1
+
+- **No M1 counterexample found.** A counterexample would need finite rigid stabilizers (all \(R_i\) finite, hence trivial or finite nontrivial) and proper \(K_i<G\) with \(G\) non-VF/non-VS. Among the 197 tested classes:
+  - 69 D60 classes and 19 D61 classes have all branches exactly proper, plus many mixed classes; these are the natural M1 testbeds.
+  - None has a certified finite rigid stabilizer; D60/D61 open classes also have no group-type certificate (not VF/VS, not finite, not non-VF). The exact proper-\(K_i\) condition alone is not enough to satisfy the M1 hypotheses.
+  - The D61 bireversible code `1402` (all \(K_i<G\) index 6 at level 2) and D60 codes `6694,15496` are concrete exact proper-\(K_i\) open candidates for follow-up, not counterexamples.
+- **Known positive calibrations:**
+  - Bellaterra: finite-state binary level-transitive, trivial rigid stabilizers, proper \(K_i=H<G\) index 2, \(G\cong C_2*C_2*C_2\) VF, satisfies D-A′ and D32's \(m=2r=2\).
+  - Lamplighter: finite-state binary level-transitive, trivial rigid stabilizers, \(K_i=G\), VS, exponential growth (outside D-A′ counterexample scope by VS).
+  - Finite nonabelian groups with proper \(K_i\) (D59): finite \(\Rightarrow\) VF/VS, positive.
+- “Trapping”-type examples as such are not defined in the read shared docs; the Bellaterra proper-\(K\), lamplighter \(K_i=G\), and finite proper-\(K\) families are the available sharp calibrations. No calibrated example refutes M1.
+
+---
+
+## 5. Adversarial audit
+
+1. **Goursat/kernel direction — checked.** \(\ker\pi_0=R_1\), \(\ker\pi_1=R_0\); \(N_0=\{x:(x,1)\in L\}=\pi_0(R_0)\), \(N_1=\pi_1(R_1)\). The opposite indexing is a common pitfall; our order formula \([G:K_i]=2|R_{1-i}|\) matches D32. \(N_0\times N_1\subseteq L\), \(\theta^{-1}(N_0\times N_1)=R_0R_1\), and \(F=R_0R_1\triangleleft G\) follow because a root swap swaps \(R_0,R_1\).
+2. **Finite vs infinite index — checked.** D62-1 makes no finite-index claim on \(Q\) or \(K_i\). Finite \(Q\) forces \(G\) finite and gives the order formula; for infinite \(G\) and finite-index \(K_i\), no order/Euler formula is asserted. Infinite-index \(K_i\) is left as a residual quotient problem.
+3. **Quotient extraction hazard — flagged.** \(G/F\) and \(Q\) need not be finite-state/self-similar/tree groups; D54-1 (finite-normal exclusion), branch/SIP theorems, and M1 cannot be reapplied to \(Q\) without a new action or property. The finite-by-free virtually free step is standard and used only to transport VF/VS equivalence.
+4. **Normal-chain condition — checked.** Van Limbeek's theorem requires an infinite descending chain of finite-index subgroups each isomorphic to the ambient group and **each normal in the ambient group** with finite intersection; a single normal self-copy or a chain normal only term-by-term does not suffice. D62-2 states this restriction explicitly.
+5. **No binary theorem transfer to degree 3.** All ternary diagnostics are degree-3 direct computations with \(S_3\) nonabelian products; no binary Prop. 3.7/3.9, no binary finite-normal exclusion D59-1, and no assumption that \(K_0,K_1,K_2\) are conjugate. In degree 3 with root action \(C_2\), the branches are not all conjugate; we computed each branch separately.
+6. **Finite-level diagnostics are not all-\(n\) equalities.** Strict finite-level image \(K_{i,n}<G_n\) is an exact proof of \(K_i<G\). Surjectivity at levels 2–4 is only a diagnostic/lower-bound condition; equality is claimed only from exact word-identity/free-reduction certificates. Caps (`None`, membership BFS limits) are recorded as OPEN, never promoted. Level-4 testing was bounded to 4+9 branches in D60 and 13 branches in D61, not the full 128/69 sets.
+7. **Calibration and implementation audit.** Bellaterra reproduces exact index-2 properness at level 3 (matching D32); lamplighter's exact free products prove \(K_i=G\) and caught a false-negative risk in first-found quotient words, which led to adding length-\(\le4\) free checks and closing D61 `1163` branch 0. The 128 bireversible D60 count matched D60's independent count; 2 bireversible D61 codes matched. SymPy permutation-group orders were used only on finite degree-9/27/81 groups; all strict inequalities are exact finite-level subgroup comparisons.
+8. **No counterexample/classification overclaim.** Absence of a rigid witness, absence of finite-group certificate, nonabelianity, or proper finite-level images do not prove infinite rigid stabilizers, infinitude, trivial rigid stabilizers, or non-VF/non-VS. No M1/D-A′ proof or counterexample is claimed.
+
+---
+
+## 6. Exact open remainder, cross-route implications, and next step
+
+**Exact open remainder.**
+
+- **M1 theoretical:** prove \(Q=K_i/N_i\cong S/(R_0R_1)\) is VF or VS for binary finite-state level-transitive self-similar \(G\) with finite rigid stabilizers and proper \(K_i\), or construct a finite-state non-VF/non-VS counterexample. Residual subgates: (a) quotient extraction from the non-self-similar abstract \(Q\); (b) finite-index trivial-rigid normal-chain/self-copy obstruction; (c) trivial-rigid \(K_i\not\le S\) two-index pattern; (d) infinite-index \(K_i\); (e) nontrivial finite rigid \(R_i\) outside just-infinite groups.
+- **D61 open classes:** 12 unresolved branches in codes `1547,1657,1739,1851` (all four classes unresolved on all branches); exact proper-\(K_i\) classes remain open on rigid finiteness/group type. `1402` is an exact all-proper index-6 level-2 bireversible testbed.
+- **D60 bireversible open classes:** 59 all-open classes (`6775` etc.), 177 unresolved branches; level-4 testing was only sampled. The 69 all-proper classes (e.g. `6694,15496,63742,63903`) remain open on rigid finiteness/group type.
+- **General D-A′:** M2 normal-chain obstruction and L1 profinite-rigid lifting remain as recorded in D54.
+
+**Cross-route implications.**
+
+- D62-1 gives a reusable **quotient-extraction test** for any Route D/B/C analysis of binary finite-rigid groups: all VF/VS questions reduce to the abstract quotient \(Q=S/\mathrm{Rist}_G(1)\). Branch-group criteria cannot shortcut this because infinite finite-rigid groups are not branch.
+- D62-3 finite-level index divisibility \(e_n\mid m\), \(e_n\) nondecreasing is reusable in all finite-state screens (Routes A–D): it separates exact properness (strict finite-level image), potential finite-index bounds, and dense/unresolved \(K_i\), and directly informs L1/profinite-density questions.
+- The exact \(K_i\) diagnostics supply concrete Stage-5 testbeds: bireversible `1402` and D60 all-proper classes are sharp M1 candidates whose finite-rigid status and VF/VS type must be settled before any M1 conclusion.
+
+**Next step.** (i) On the 69 D60 all-proper classes and D61 `1402`, run guarded rigid-witness/finite-order/group-identification tests (not just deeper K_i) to decide whether any actually satisfies finite rigid; (ii) extend bounded level-4 strict-image checks to the remaining 56 D60 all-open classes only with a time cap, or prove equality via exact membership; (iii) attack the theoretical quotient-extraction/normal-chain gate D62-2, especially the trivial-rigid finite-index subcases \(K_i\le S\) and \(K_i\not\le S\); (iv) keep generic d-ary M1 separate: the degree-2 Goursat/index-2 reduction does not automatically transfer to \(m\ge3\), as the ternary branch diagnostics illustrate.
+
+---
+
+# FILE: docs/agent_routeD63_report.md
+
+---
+
+# Route D63 report: scale-invariant and finitely non-co-Hopfian groups vs D-A′ / D62-2 (2026-12-20)
+
+Scope: focused Route D task **D63**. Read `route_recovery_plan_2026-12-20.md`, `strategic_research_frame_2026-12-20.md`, `cross_route_transfer_matrix.md`, and reports D32, D54, D59, D62. No shared docs edited; only this report written. All computation was light, single-threaded Python/SymPy/`fractions`; no GAP, no parallel agents, no heavy quotient BFS. Labels: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **COMPUTATIONAL CERTIFICATE**, **COMPUTATIONAL**, **REFUTED**, **OPEN**.
+
+---
+
+## 0. Headline
+
+**D-A′ is REFUTED**, already in the **binary finite-state level-transitive** class.
+
+Let
+\[
+  B(2,\mathbb Z)=\left\{\begin{pmatrix}a&2c\\ d&e\end{pmatrix}\in \operatorname{GL}_2(\mathbb Z)\right\},
+  \qquad G=B(2,\mathbb Z)\ltimes\mathbb Z^2 .
+\]
+Then:
+
+1. \(G\) is finitely generated, finite-state, level-transitive on the binary rooted tree, and the action is faithful (Nekrashevych–Sidki 2004; independently, an explicit generating set has a closed **19-state** section set below).
+2. **All discrete rigid stabilizers \(\operatorname{rist}_G(v)\) for non-root vertices \(v\) are trivial.** In particular \(R_0=R_1=1\).
+3. \(G\) is **not virtually free** (it contains \(\mathbb Z^2\)) and **not virtually solvable** (it contains the finite-index non-virtually-solvable group \(B(2,\mathbb Z)\le\operatorname{GL}_2(\mathbb Z)\)).
+4. Hence \(G\) is a counterexample to D-A′ under every finite-state/self-similar/fixed-alphabet level-transitive formulation, binary included. Since the root degree is \(2\), it also directly refutes the binary M2/trivial-rigid branch isolated in D54/D62.
+
+The same phenomenon is visible in the simpler affine coset action of \(G_4=\operatorname{GL}_2(\mathbb Z)\ltimes\mathbb Z^2\) on the **4-ary** tree: its first-level rigid stabilizers are trivial, it is level-transitive and finite-state (15-state certificate for the standard generators), and it is non-VF/non-VS. The binary Nekrashevych–Sidki realization is the stronger statement.
+
+This does **not** refute T: \(G\) has exponential conjugacy growth (projection to the linear part \(B(2,\mathbb Z)\) separates conjugacy classes of \((0,b)\), and the virtually free non-elementary group \(B(2,\mathbb Z)\) has exponentially many conjugacy classes).
+
+Consequences for the gates:
+
+- **M1 proper-\(K_i\) reduction (D62-2) is not refuted** by this example. Here \(K_0=K_1=G\), \(R_0=R_1=1\), \(Q=S\cong G\). It lies in **M2 / \(K_i=G\)**, not in the proper-\(K_i\) subcases.
+- It **realizes the normal-chain obstruction** left open in D54/D62: the first self-copy \(S=\operatorname{St}_G(1)\cong G\) is normal of index \(2\), but the next iterate \(\theta^2(G)\cong (2\mathbb Z)^2\rtimes B(2,\mathbb Z)\) is **not normal** in \(G\). Moreover \(\bigcap_n\theta^n(G)=(0\times B(2,\mathbb Z))\) is **infinite**. Thus the natural \(\theta\)-chain is not a finite-intersection ambient-normal chain; the Nekrashevych–Pete scale-invariant chain uses non-normal ray stabilizers. Van Limbeek's theorem remains consistent and sharp.
+- **Audit correction:** D54's parenthetical suggestion that essential freeness \(R_i=1\), self-replication \(K_i=G\), and scale-invariance make the nested \(\theta^n(G)\) have finite intersection is **REFUTED** by this group. Finite intersection of the actual chain used must be checked explicitly (as D62-2 correctly does).
+
+Among the Nekrashevych–Pete Corollary 1.2 families, the lamplighter and Baumslag–Solitar examples are finite-state and (in the checked realizations) have trivial rigid stabilizers, but they are **virtually solvable**, so they satisfy D-A′'s conclusion. The affine non-amenable family is where D-A′ fails.
+
+---
+
+## 1. Exact literature verification
+
+### 1.1 Nekrashevych–Pete, *Scale-invariant groups*
+
+Verified via `https://arxiv.org/abs/0811.0220` and `https://ar5iv.labs.arxiv.org/html/0811.0220` (v4). Published: *Groups Geom. Dyn.* **5** (2011), no. 1, 139–167, DOI **10.4171/GGD/119**.
+
+- **Scale-invariant definition:** a finitely generated infinite group with a nested sequence of finite-index subgroups, all isomorphic to the group, whose intersection is finite.
+- **Strongly scale-invariant (Question 1.1):** there is a single injective endomorphism \(\varphi\) with \(\bigcap_n\varphi^{\circ n}(G)\) finite; Nekrashevych–Pete ask whether this forces polynomial growth.
+- **Theorem 1.1 (exact structure):** let \(H\) be a countable scale-invariant group with a descending chain
+  \[
+    H=H_0>H_1>\cdots,\qquad [H:H_n]<\infty,\ H_n\cong H,\ \bigcap_nH_n=1,
+  \]
+  and let \(A\) be a countable automorphism group of \(H\) leaving all \(H_n\) invariant, acting faithfully on each \(H_n\), with \(A\ltimes H_n\cong A\ltimes H\). Then \(G:=A\ltimes H\) is scale-invariant; in fact it has a subgroup chain of finite-index copies with trivial intersection.
+  The proof takes the right coset tree of \((H_n)\), acts by affine transformations \((H_nx)^{(\alpha,h)}=H_n\,\alpha(x)h\), and chooses a boundary ray with trivial stabilizer by Baire category. The \(G_n\)'s are stabilizers \(\operatorname{St}_G(H_nx_n)\cong A\ltimes H_n\), and **normality is not assumed or generally true**. The action is transitive on every level; existence of a ray with trivial stabilizer implies faithfulness.
+- **Corollary 1.2 (exact examples):** the following are scale-invariant:
+  1. lamplighter groups \(F\wr\mathbb Z\), \(F\) finite abelian;
+  2. solvable Baumslag–Solitar groups \(\operatorname{BS}(1,m)=\langle a,b\mid bab^{-1}=a^m\rangle\), \(m>1\);
+  3. \(\operatorname{GL}(\mathbb Z,d)\ltimes\mathbb Z^d\) and every subgroup \(A\ltimes\mathbb Z^d\) with \(A\le\operatorname{GL}(\mathbb Z,d)\), \(d>1\).
+
+The three constructions use a single injective \(\psi\) on an abelian \(H=A\)-module; hence the coset-tree degrees are constant in the examples:
+
+| family | \(H\) | \(\psi\) | \(A\) | first-level degree |
+|---|---|---|---|---|
+| \(F\wr\mathbb Z\) | finite-support \(F[[t]]\) | multiplication by \(t\) | \(\mathbb Z\) via \(1+t\) | \([H:H_1]=|F|\) |
+| \(\operatorname{BS}(1,m)\) | \(\mathbb Z[1/m]\) additive | multiplication by \(\ell\), \(\gcd(\ell,m)=1\) | \(\mathbb Z\) via multiplication by \(m\) | \(\ell\) |
+| \(A\ltimes\mathbb Z^d\) | \(\mathbb Z^d\) | multiplication by \(2\) | \(A\le\operatorname{GL}_d(\mathbb Z)\) | \(2^d\) |
+
+The paper remarks that most of these are finite-state self-similar, and cites:
+- Grigorchuk–Żuk / Grigorchuk–Nekrashevych–Sushchanskii for \(F\wr\mathbb Z\);
+- Bartholdi–Šunić, *Some solvable automaton groups*, for \(\operatorname{BS}(1,m)\);
+- Brunner–Sidki (1998) for the affine action on the \(2^d\)-ary tree.
+
+### 1.2 The affine finite-state realizations (exact scope)
+
+- **Brunner–Sidki 1998:** A. M. Brunner and S. Sidki, *The generation of \(\operatorname{GL}(n,\mathbb Z)\) by finite state automata*, Internat. J. Algebra Comput. **8** (1998), no. 1, 127–139, DOI **10.1142/S0218196798000077**. Verified metadata: \(\operatorname{GL}(n,\mathbb Z)\) embeds as a group of finite-state automorphisms of the one-rooted regular \(2^n\)-ary coset tree for \(\mathbb Z^n\). The affine/dyadic extension is also stated in Brunner's research summary.
+- **Nekrashevych–Sidki 2004 (binary tree):** V. Nekrashevych and S. Sidki, *Automorphisms of the binary tree: state-closed subgroups and dynamics of \(1/2\)-endomorphisms*, LMS Lecture Note Series **311** (2004), 375–404. Exact statement as reproduced in S. Sidki's 2018 slides, Theorem 19:
+  > Let \(B(n,\mathbb Z)\) be the (pre-Borel) subgroup of finite index in \(\operatorname{GL}_n(\mathbb Z)\) consisting of matrices whose entries above the main diagonal are even integers. The affine linear groups \(\mathbb Z^n\rtimes B(n,\mathbb Z)\) are realizable faithfully as transitive automata groups acting on the binary tree.
+  This is also recalled in Kochloukova–Sidki, *Self-similar groups of type FP\(_n\)*, arXiv:1710.04745, §4(1), with the index-2 subgroup \(H=(2\mathbb Z\times\mathbb Z^{n-1})\rtimes B(n,\mathbb Z)\) and the virtual endomorphism
+  \[
+    f:H\to G,\qquad f(wb)=A(w)\,A b A^{-1},
+  \]
+  where for \(n=2\), \(A=\begin{pmatrix}0&1\\1/2&0\end{pmatrix}\). The paper states \(G\) is a finite-state self-similar group (an automata group).
+- **Lamplighter general \(F\):** P. Silva and B. Steinberg, *On a class of automata groups generalizing lamplighter groups*, Internat. J. Algebra Comput. **15** (2005), 1213–1234: \(F\wr\mathbb Z\) is a transitive finite-state automaton group of degree \(|F|\) (degree 2 for \(F=C_2\), the Grigorchuk–Żuk action \(a=(b,a)\sigma,\ b=(b,a)\)).
+- **BS(1,m):** Nekrashevych–Pete's formulas with \(m,\ell\) coprime give an \(\ell\)-ary action with \(m\) states \(s_0,\ldots,s_{m-1}\):
+  \[
+    (jw)^{s_i}=(mj+i\bmod\ell)\,w^{s_{\lfloor(mj+i)/\ell\rfloor}} .
+  \]
+  Thus \(\ell=2\) gives a binary finite-state action exactly when \(m\) is odd; for even \(m\) one needs an odd \(\ell\ge3\) (or another prime to \(m\)). For \(\ell=2\), \(m=3\), this is the binary \(\operatorname{BS}(1,3)\) action in the D38 3-state classification.
+
+### 1.3 Van Limbeek, *Structure of normally and finitely non-co-Hopfian groups*
+
+Verified via `https://arxiv.org/abs/1710.02179` and `https://ar5iv.labs.arxiv.org/html/1710.02179` (v4); *Groups Geom. Dyn.* **15** (2021), 465–489, DOI **10.4171/GGD/603**.
+
+- **Theorem 1.1:** if finitely generated \(\Gamma=\Gamma_0\supsetneq\Gamma_1\supsetneq\cdots\) with each \(\Gamma_k\triangleleft\Gamma\) of finite index and \(\Gamma_k\cong\Gamma\), then for \(\Gamma_\infty=\bigcap_k\Gamma_k\), the quotient \(\Gamma/\Gamma_\infty\) is nilpotent and, modulo torsion, free abelian. No finiteness of \(\Gamma_\infty\) is assumed here.
+- **Corollary 1.15:** if additionally \(\Gamma_\infty\) is finite, then \(\Gamma\) is virtually abelian.
+- Normality in the **ambient** \(\Gamma\), and the whole infinite chain, are essential. A single proper finite-index subgroup isomorphic to \(\Gamma\) is only “finitely non-co-Hopfian”.
+
+### 1.4 Hurder–Lukina–van Limbeek and Dannenberg
+
+- **Bibliographic correction:** *Cantor dynamics of renormalizable groups*, Groups Geom. Dyn. **15** (2021), no. 4, 1449–1487, DOI **10.4171/GGD/636**, arXiv:2002.01565, is by **Steven Hurder, Olga Lukina, and Wouter van Limbeek** (not Hurder–Lukina).
+- Verified definitions: a group is *finitely non-co-Hopfian* / *renormalizable* if it admits an injective endomorphism with proper finite-index image. A renormalization \(\varphi\) has a discriminant group \(\mathcal D_\varphi\); Theorem 1.1: if \(\mathcal D_\varphi\) is trivial (resp. finite), then \(\Gamma/C(\mathcal G_\varphi)\) is nilpotent (resp. virtually nilpotent). The theorem needs finite generation.
+- Section 7.2 (Propositions 7.6–7.7) connects renormalizable actions to self-replicating tree groups; finite-state is not required there, and the tree action is assumed minimal/level-transitive. It does **not** assert that every self-similar group with an injective section map has finite discriminant or finite rigid stabilizers.
+- **Dannenberg 2022 Stony Brook thesis** (not merely a note), Definition 3.2.3/3.2.4: if a self-similar group \(G\le\operatorname{Aut}(T_d)\) is self-replicating (transitive on the first level and \(g\mapsto g|_i\) onto \(G\) for each \(i\)) and some section map \(g\mapsto g|_k\) is **injective**, then \(G\) is finitely non-co-Hopfian (indeed the section map is an isomorphism from a finite-index subgroup onto \(G\)). Our counterexample satisfies this at both first-level branches.
+
+---
+
+## 2. The binary counterexample to D-A′ — detailed proof
+
+### 2.1 The group and its finite-index subgroup
+
+Let
+\[
+  B:=B(2,\mathbb Z)=\left\{\begin{pmatrix}a&2c\\ d&e\end{pmatrix}\in\operatorname{GL}_2(\mathbb Z)\right\},
+  \qquad G=B\ltimes\mathbb Z^2 .
+\]
+Here \(B\) has index \(3\) in \(\operatorname{GL}_2(\mathbb Z)\). In fact \(B\) is generated by
+\[
+  u=\begin{pmatrix}1&2\\0&1\end{pmatrix},\quad
+  l=\begin{pmatrix}1&0\\1&1\end{pmatrix},\quad
+  s_1=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\quad
+  s_2=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+Proof: \(u\), \(l^2\), and \(-I=s_1s_2\) generate the principal congruence subgroup \(\Gamma(2)=\ker(\operatorname{GL}_2(\mathbb Z)\to\operatorname{GL}_2(\mathbb F_2))\); \(l\) supplies the nontrivial reduction mod \(2\), so the generated group is all of \(B\).
+
+Consequences:
+
+- \(B\) contains a finite-index free non-elementary subgroup (since \(\operatorname{GL}_2(\mathbb Z)\) is virtually free non-elementary). Hence \(B\), and therefore \(G\), is **not virtually solvable**.
+- \(G\) contains \(\mathbb Z^2\) as a subgroup. A finitely generated subgroup of a virtually free group is virtually free, and \(\mathbb Z^2\) is not; hence \(G\) is **not virtually free**.
+- \(G\) is finitely generated (six generators: \(u,l,s_1,s_2\), and the two translation generators \(e_1,e_2\)).
+
+### 2.2 The Nekrashevych–Sidki binary action
+
+Put \(H:=\{(w,b)\in G:w_1\text{ even}\}=(2\mathbb Z\times\mathbb Z)\rtimes B\). Then \([G:H]=2\) and \(H\) is normal. Let
+\[
+  f:H\to G,\qquad f(w,b)=\left(Aw,\theta(b)\right),\quad
+  A=\begin{pmatrix}0&1\\1/2&0\end{pmatrix},
+\]
+where for \(b=\begin{pmatrix}a&2c\\ d&e\end{pmatrix}\),
+\[
+  \theta(b)=A b A^{-1}=\begin{pmatrix}e&2d\\ c&a\end{pmatrix}.
+\]
+The map \(A:(2\mathbb Z\times\mathbb Z)\to\mathbb Z^2\) is a bijection:
+\((2a,b)\mapsto(b,a)\), with inverse \((x,y)\mapsto(2y,x)\). The map \(\theta\) is an involutive automorphism of \(B\). Therefore
+\[
+  f:H\longrightarrow G \quad\text{is a group isomorphism.}
+\]
+
+Use the right transversal \(t_0=1\), \(t_1=e_1=(1,0)\) of \(H\) in \(G\). The coset-tree action is
+\[
+  H t_i g=H t_{i\oplus(w_1\bmod2)}\quad\text{for }g=(w,b),
+\]
+with sections (at input \(i\))
+\[
+  g_i=f\bigl(t_i g t_{i\oplus(w_1\bmod2)}^{-1}\bigr)\in G,
+\]
+where the argument lies in \(H\). Explicitly, if \(i'=i\oplus(w_1\bmod2)\),
+\[
+  g_i=\left(A\bigl(w+i e_1-i' b e_1\bigr),\ \theta(b)\right).
+\]
+For \(h=(w,b)\in H\) (so \(w_1\) is even), the two sections are
+\[
+  \pi_0(h)=f(w,b),\qquad
+  \pi_1(h)=f(t_1 h t_1^{-1})=f\bigl(w+e_1-b e_1,\ b\bigr).
+\]
+Both are isomorphisms \(H\to G\) because \(f\) is an isomorphism and \(H\triangleleft G\).
+
+### 2.3 Finite-state certificate: 19 states
+
+Take the generating set
+\[
+  e_1,e_2,\ u,\ l,\ s_1,\ s_2
+\]
+and their inverses, where \(e_1=((1,0),I)\), \(e_2=((0,1),I)\). Applying the section formula recursively to all generators and inverses gives exactly the following 19 affine pairs \((w,b)\); the set is closed under both sections, proving the action is finite-state:
+
+| linear part \(b\) | translation vectors \(w\) |
+|---|---|
+| \(\begin{pmatrix}-1&0\\0&1\end{pmatrix}\) | \((0,0),(1,0)\) |
+| \(\begin{pmatrix}1&-2\\0&1\end{pmatrix}\) | \((0,0),(1,0),(2,0)\) |
+| \(\begin{pmatrix}1&0\\-1&1\end{pmatrix}\) | \((0,0),(0,1)\) |
+| \(\begin{pmatrix}1&0\\0&-1\end{pmatrix}\) | \((0,0),(0,1)\) |
+| \(I\) | \((-1,0),(0,-1),(0,0),(0,1),(1,0)\) |
+| \(\begin{pmatrix}1&0\\1&1\end{pmatrix}\) | \((0,-1),(0,0)\) |
+| \(\begin{pmatrix}1&2\\0&1\end{pmatrix}\) | \((-2,0),(-1,0),(0,0)\) |
+
+The counts are \(2+3+2+2+5+2+3=19\). For example \(e_1=(1,e_2)\sigma\) and \(e_2=(e_1,e_1)\). **COMPUTATIONAL CERTIFICATE**, independently matching the Nekrashevych–Sidki theorem.
+
+### 2.4 Faithfulness and all-level transitivity
+
+- **Faithfulness** is part of the Nekrashevych–Sidki theorem quoted above.
+- **All-level transitivity** can also be proved directly. Let \(W=\mathbb Z^2\le G\) be the translation subgroup. Let \(V_n\le W\) be the stabilizer of the all-zero vertex at level \(n\). Then
+  \[
+    V_1=2\mathbb Z\times\mathbb Z,\qquad
+    V_{n+1}=\{w\in V_1:Aw\in V_n\}.
+  \]
+  Induction gives
+  \[
+    V_{2k}=2^k\mathbb Z\times 2^k\mathbb Z,\qquad
+    V_{2k+1}=2^{k+1}\mathbb Z\times 2^k\mathbb Z,
+  \]
+  so \([W:V_n]=2^n\), exactly the number of level-\(n\) vertices. Hence \(W\), and thus \(G\), is transitive on every level. (The finite-level check through level \(5\) performed computationally is only a calibration; this lattice computation is the all-\(n\) proof.)
+
+### 2.5 Trivial rigid stabilizers (all vertices)
+
+The first-level stabilizer is
+\[
+  S:=\operatorname{St}_G(1)=H=(2\mathbb Z\times\mathbb Z)\rtimes B.
+\]
+As computed in §2.2, the section maps \(\pi_0,\pi_1:S\to G\) are both **isomorphisms**. In a rooted tree,
+\[
+  \operatorname{rist}_G(i)=\ker(\pi_{1-i}|_S)\quad(i=0,1),
+\]
+because an element fixing the root and having trivial section outside branch \(i\) is exactly an element supported in branch \(i\). Thus
+\[
+  \operatorname{rist}_G(0)=\operatorname{rist}_G(1)=1.
+\]
+Every deeper rigid stabilizer is contained in the first-level rigid stabilizer of its first-level ancestor: an element supported inside a smaller subtree also fixes everything outside the larger first-level subtree. Therefore
+\[
+  \operatorname{rist}_G(v)=1\quad\text{for every non-root vertex }v.
+\]
+This is an exact discrete statement, not a finite-level observation.
+
+### 2.6 Not virtually free or virtually solvable; conjugacy growth
+
+Already proved in §2.1: \(G\) contains \(\mathbb Z^2\) and the non-virtually-solvable subgroup \(B\), so \(G\notin\mathrm{VF}\cup\mathrm{VS}\). Thus all D-A′ hypotheses are met and its conclusion fails: **D-A′ REFUTED**.
+
+Nevertheless \(G\) is not a counterexample to T. For \(b\in B\), consider \((0,b)\in G\). If \((0,b)\) and \((0,b')\) are conjugate in \(G\) by \((v,c)\), then
+\[
+  (v,c)(0,b)(v,c)^{-1}=((I-cbc^{-1})v,\ cbc^{-1}),
+\]
+so \(b'=cbc^{-1}\) is \(B\)-conjugate to \(b\). Hence distinct \(B\)-conjugacy classes give distinct \(G\)-conjugacy classes of elements \((0,b)\). Word length in \(G\) is at most word length in the generating set of \(B\subset G\). Since \(B\) is virtually free non-elementary, it has exponential conjugacy growth (D3). Therefore \(G\) has exponential conjugacy growth.
+
+### 2.7 The 4-ary affine realization (backup / geometric intuition)
+
+If instead one uses the direct affine action of \(\operatorname{GL}_2(\mathbb Z)\ltimes\mathbb Z^2\) on \(\mathbb Z_2^2\) (identified at level \(n\) with \((\mathbb Z/2^n\mathbb Z)^2\)), the first-level vertex set is \((\mathbb F_2)^2\), so the degree is \(4=2^2\). The action \(x\mapsto Ax+v\) is faithful, and translations by \(\mathbb Z^2\) are transitive on every level. It is finite-state for standard generators \(e_1,e_2,S,T,D\): section closure has 15 states. Any nonidentity affine map \(x\mapsto Ax+v\) fixing an open ball pointwise in \(\mathbb Z_2^2\) satisfies \((A-I)2^m y=0\) for all \(y\in\mathbb Z_2^2\), hence \(A=I\) and \(v=0\); therefore all vertex rigid stabilizers are trivial. Non-VF/non-VS are as above. This gives a 4-ary counterexample without invoking \(B(2,\mathbb Z)\), though the binary N-S realization is decisive for the binary problem.
+
+---
+
+## 3. Testing every Nekrashevych–Pete Corollary 1.2 family against D-A′
+
+| family | finite-state / degree | level-transitive + faithful | rigid stabilizers | VF/VS? | D-A′ status |
+|---|---|---|---|---|---|
+| \(F\wr\mathbb Z\), finite abelian \(F\) | degree \(|F|\); finite-state (Silva–Steinberg; degree 2 for \(F=C_2\) via \(a=(b,a)\sigma,b=(b,a)\)) | yes (coset tree; translations act transitively) | trivial in the binary \(C_2\) case (D38); no nontrivial rigid needed for conclusion | solvable, hence **VS**; exponential growth | satisfies conclusion |
+| \(\operatorname{BS}(1,m)\), \(\gcd(m,\ell)=1\) | \(\ell\)-ary with \(m\) states \(s_i\); \(\ell=2\) exactly for odd \(m\) | yes; affine maps \(u\mapsto m^n u+c\) on \(\mathbb Z_\ell\), translations by \(\mathbb Z\) dense | **trivial**: fixing an open ball forces \(m^n=1\) and \(c=0\) | metabelian, **VS**; exponential growth | satisfies conclusion |
+| \(A\ltimes\mathbb Z^d\), \(d\ge2\), arbitrary \(A\le\operatorname{GL}_d(\mathbb Z)\) | direct affine action degree \(2^d\); finite-state at least for \(\operatorname{GL}_d(\mathbb Z)\) (Brunner–Sidki) and for \(B(2,\mathbb Z)\); not automatic for arbitrary infinitely generated/non-automata \(A\) | faithful for integer affine action; level-transitive via translations; finite generation requires f.g. \(A\) | **trivial** in the affine \(\mathbb Z_2^d\) coordinate action (same open-ball argument); binary N-S action also trivial | if \(A\) is non-virtually-solvable (e.g. \(B(2,\mathbb Z)\)), then **neither VF nor VS** | **REFUTES D-A′** |
+| Nekrashevych–Sidki binary \(B(n,\mathbb Z)\ltimes\mathbb Z^n\) | degree 2, finite-state (19 states for \(n=2\)) | yes (N–S theorem; all-level proof above) | **trivial** for \(n=2\) (\(f:H\to G\) iso) | neither VF nor VS | **REFUTES binary D-A′** |
+
+Notes:
+
+- For \(A\le\operatorname{GL}_d(\mathbb Z)\) finite or virtually solvable (e.g. finite \(A\), triangular \(A\)), the affine group is VS and cannot refute D-A′. Non-virtually-solvable \(A\) is essential.
+- Arbitrary \(A\le\operatorname{GL}_d(\mathbb Z)\) in Nekrashevych–Pete Corollary 1.2 is only guaranteed scale-invariant abstractly; the N–S binary finite-state statement is specifically for \(B(n,\mathbb Z)\) (or subgroups with suitable finite-state generators). The counterexample uses \(A=B(2,\mathbb Z)\) and therefore falls inside the verified automata theorem.
+- "Finite rigid" here is genuinely **trivial**, not infinite or merely finite-level. There is no infinite-rigid escape.
+
+---
+
+## 4. D62-1/D62-2 and the normal-chain obstruction
+
+For the binary counterexample \(G=B(2,\mathbb Z)\ltimes\mathbb Z^2\):
+
+- \(R_0=R_1=1\), \(S=\operatorname{St}_G(1)=H\), and
+  \[
+    K_0=K_1=\pi_i(S)=G,\qquad F=R_0R_1=1,\qquad Q=S/F=H\cong G.
+  \]
+- Thus it is in the **\(K_i=G\) (M2)** case, not the proper-\(K_i\) M1 case. D62-1 is consistent: \(Q\cong G\); the finite-normal exclusion D54-1/D59-1 correctly forces \(R_i=1\) since \(K_i=G\).
+- The section-based injective endomorphism of D32/D54 is \(\theta:=\pi_0^{-1}=f^{-1}:G\to S\subset G\):
+  \[
+    \theta(x,B)=\left(A^{-1}x,\theta^{-1}(B)\right),\qquad
+    A^{-1}(x_1,x_2)=(2x_2,x_1).
+  \]
+  It has index \(2\): \(\theta(G)=S=H\) is normal (all index-2 subgroups are normal). But
+  \[
+    \theta^2(G)=\theta(H)=(2\mathbb Z)^2\rtimes B.
+  \]
+  This subgroup is **not normal in \(G\)**: \(l=\begin{pmatrix}1&0\\1&1\end{pmatrix}\in B\), so \((0,l)\in\theta^2(G)\), while for \(t=(e_1,I)\),
+  \[
+    t(0,l)t^{-1}=((e_1-l e_1),\,l)=((0,-1),\,l)\notin (2\mathbb Z)^2\rtimes B.
+  \]
+- Iterating,
+  \[
+    \bigcap_{n\ge1}\theta^n(G)=\{0\}\times B,
+  \]
+  which is **infinite**, not finite. (Every \((0,b)\) remains because \(\theta\) preserves pure matrices; the translation coordinate must be divisible by arbitrarily high powers of \(2\), hence is zero.)
+- Therefore:
+  1. D54-2's conditional theorem (ambient-normal infinite chain **with finite intersection** ⇒ virtually abelian/VS) is not contradicted; rather its hypotheses fail at step \(2\) and in the intersection.
+  2. The Nekrashevych–Pete scale-invariant chain for this group is formed by stabilizers of a generic boundary ray; its terms are finite-index copies of \(G\) with trivial intersection, but they are **not normal** in \(G\). Indeed, by van Limbeek, since \(G\) is not virtually abelian, no infinite descending chain of ambient-normal finite-index copies of \(G\) with finite intersection can exist.
+  3. This gives an exact realization of the D62-2 normal-chain obstruction in the M2 setting: the first self-copy is normal, the iterated self-copy is not, and the intersection is infinite.
+
+For the N–P Corollary 1.2 families, no **proper** \(K_i\cong S\) M1 pattern arises in the binary realizations checked:
+
+- lamplighter \(C_2\wr\mathbb Z\): \(K_i=G\) (D62 calibration);
+- \(\operatorname{BS}(1,3)\) binary: root stabilizer sections generate \(s_0,s_1\), hence \(G\) (verified via Schreier generators; also matches D38);
+- binary \(B(2,\mathbb Z)\ltimes\mathbb Z^2\): \(K_i=G\).
+
+So the scale-invariant/finitely-non-co-Hopfian examples do not refute D62-2 M1; the decisive counterexample is in M2.
+
+---
+
+## 5. Proper-\(K_i\) finite-index / m>2 two-index exploration (light computation)
+
+D62-2's residual trivial-rigid proper \(K_i\) subcases are still not resolved by this literature. Light checks are as follows.
+
+1. **VF constrains m to 2:** D32-1(5): if \(G\) is non-elementary VF, \(R_i=1\), and \(m=[G:K_i]<\infty\), then \(m=2\). Bellaterra realizes \(m=2\). Hence no VF \(m>2\) example can exist.
+2. **Finite trivial-rigid groups also force \(m=2\):** D62-1(3) gives \(m=2|R|=2\) when \(R=0\).
+3. **D58 open bireversible 4-state binary classes** (15 classes, trivial \(R(1)\) under Grigorchuk–Savchuk Prop. 3.9/3.7, group type open):
+   codes
+   `11996, 12029, 14075, 14199, 14291, 16307, 20987, 22011, 24429, 45786, 45910, 48018, 53722, 54746, 56140`.
+   Using the exact signed-state Schreier generator construction and finite-level permutation group orders (calibration: Bellaterra gives section image index \(2\) at level \(3\); lamplighter gives index \(1\)):
+   - At finite level \(3\) (section generators evaluated as level-3 tree automorphisms), **five** classes have strict index \(2\) on both branches: `16307, 24429, 48018, 53722, 56140`; the other ten are level-3 surjective.
+   - At level \(4\), those same five still have strict index \(2\) on both branches; no index \(>2\) appeared.
+   - Since a strict finite-level image proves \(K_i<G\) exactly, these five are exact proper-\(K_i\) examples (with trivial rigid under literature hypotheses); but their true index (2 or a larger multiple) and group type remain open. No \(m>2\) or two-index \(K_i\not\le S\) pattern is certified.
+   This is **COMPUTATIONAL** finite-level evidence only; no claim of finite index in \(G\) is inferred from the level indices.
+4. **Ternary / Stage 3–4 open proper-\(K\) classes:** D62 found 69 exact proper minimal-2 ternary open classes and 69 all-proper D60 bireversible classes, none with finite-rigid/non-VF/VS certified. They remain open.
+
+**Exact open residual:** construct or rule out a binary finite-state level-transitive \(G\) with trivial rigid stabilizers, proper finite-index \(K_i\), and \(G\) non-VF/non-VS; in particular the \(m>2\) trivial-rigid subcases \(K_i\le S\) (proper finite-index self-copy of \(S\)) and \(K_i\not\le S\) (two indices \(m\) and \(2\) inside \(Q\)), plus the \(m=2\) non-Bellaterra/non-VS possibility. None is supplied by the scale-invariant/non-co-Hopfian literature at present.
+
+---
+
+## 6. Adversarial audit
+
+1. **No circularity in the refutation.** The group \(G=B(2,\mathbb Z)\ltimes\mathbb Z^2\) is finitely generated, finite-state on a binary tree (19-state exact section closure; N–S theorem confirms faithfulness), level-transitive (all-\(n\) lattice proof), and has trivial discrete rigid stabilizers (section maps are isomorphisms). It is non-VF (contains \(\mathbb Z^2\)) and non-VS (contains \(B\supset\) free subgroup). All D-A′ hypotheses are met. This is not a finite-level coincidence.
+2. **Binary vs \(2^d\)-ary vs arbitrary A.** The N–S theorem is specifically for \(B(n,\mathbb Z)\) and the binary tree. The direct affine action of \(A\ltimes\mathbb Z^d\) has degree \(2^d\), not binary. We used the correct subgroup \(B(2,\mathbb Z)\); full \(\operatorname{GL}_2(\mathbb Z)\) has matrices with odd upper entry, so its direct \(A\le\operatorname{GL}_2(\mathbb Z)\) scale-invariant action is 4-ary, while N–S's binary construction uses the even-upper-entry subgroup. Both are valid; the binary one is decisive.
+3. **Finite-state vs self-similar.** N–P says "most examples are finite-state"; their general self-similarity alone is insufficient. We verified finite state by exact 19-state closure and by the N–S theorem, not merely self-similarity. Arbitrary countable \(A\le\operatorname{GL}_d(\mathbb Z)\) may not be finitely generated or finite-state; we do not assert otherwise.
+4. **Faithfulness, residual finiteness, level-transitivity.** Faithfulness is part of the N–S theorem; the action is on finite quotients, so \(G\) is residually finite. Level-transitivity is proved for all levels via \([W:V_n]=2^n\); finite level-5 checks were diagnostic only.
+5. **Rigid stabilizers: discrete vs finite-level.** The proof that \(R_i=1\) uses injectivity of the exact section isomorphisms on \(S\); it is not a finite-level absence claim. Compared with Bellaterra (D32/D54: discrete rigid trivial but finite-level \(R_n\ne1\) through \(n=10\)), here the all-level structure is controlled directly.
+6. **Audit of D54-2 finite-intersection wording.** D54's statement that \(R_i=1\), \(K_i=G\), and scale-invariance force the nested \(\theta^n(G)\) to have finite intersection is false for this \(G\): the intersection is \(B\cong\{0\}\times B\), infinite. Scale-invariance supplies *some* finite-intersection chain (N–P generic-ray stabilizers), not the natural \(\theta\)-chain. D62-2 already states the finite-intersection condition explicitly and is unaffected; future uses of D54-2 must do the same.
+7. **Normality audit.** Index-2 subgroups are normal, so one might misread this as a normal self-copy chain. The second iterate is not normal; conjugation by the translation \(e_1\) moves it outside \((2\mathbb Z)^2\rtimes B\). Van Limbeek's theorem requires normality of every term in the ambient group; one normal step is insufficient.
+8. **Hurder–Lukina–van Limbeek scope.** Their finite-discriminant theorem is about a renormalization of the group and the quotient by the contraction kernel; it does not say that every self-replicating finite-state tree group has trivial rigid stabilizers or finite discriminant. No such inference is used. Also corrected author list (three authors, including van Limbeek).
+9. **Dannenberg citation.** It is a 2022 Stony Brook thesis. Its criterion (self-replicating + injective section map ⇒ finitely non-co-Hopfian) is consistent with our example and highlights why finite-state/self-similar alone does not prevent the affine construction.
+10. **Caps/diagnostics.** The finite-state closure is exhaustive, not capped: all sections of six generators and their inverses lie in the displayed 19-state set. The level-3/4 index computations used exact finite permutation groups (SymPy) and are labelled computational; no all-\(n\) infinite-index claim is inferred. The level-transitivity calibration through level 5 was superseded by the all-\(n\) proof.
+11. **T not refuted.** Projection to the linear part separates conjugacy classes \((0,b)\); \(B\) virtually free non-elementary has exponential conjugacy growth. Thus this counterexample to D-A′ is class-exponential and does not touch T. This is important: D-A′ is false, but the Route-D universal strategy must be repaired, not abandoned as a route to T.
+
+---
+
+## 7. Cross-route implications, exact open remainder, next step
+
+### Cross-route implications
+
+- **Universal gate D-A′ must be withdrawn as stated**, including its binary/trivial-rigid/M2 subcase. Any Route A/B/C/D argument that invokes D-A′ to split off finite-rigid groups must handle the new affine class \(B(2,\mathbb Z)\ltimes\mathbb Z^2\) (and its finite-index/semidirect relatives). Fortunately this class has exponential conjugacy growth via its virtually free linear quotient, so a modified Route D can split “scale-invariant affine/virtually-free-by-abelian” from the rest.
+- **D62-1 (finite-normal quotient reduction \(Q=S/(R_0R_1)\)) is untouched** and correctly identifies the counterexample: \(Q=S\cong G\), \(K_i=G\). The failure of D-A′ is not a failure of the Goursat reduction; it is a false structural conclusion about the abstract quotient/group.
+- **D62-2 (proper-\(K_i\) M1) and its normal-chain criterion remain open/valid.** The counterexample realizes the M2 normal-chain obstruction and shows why the ambient-normal + finite-intersection hypotheses cannot be dropped. D54-2 should be cited only with finite intersection explicit.
+- **Van Limbeek/Hurder–Lukina–van Limbeek/Dannenberg** are useful diagnostics (normal chains force virtual abelianity; injective self-replication gives finite non-co-Hopfianity), but none can prove D-A′: the affine group itself is finitely non-co-Hopfian and has trivial rigid stabilizers.
+- **Route B/C:** the explicit 19-state binary group and its 15-state 4-ary sibling are new exact finite-state testbeds. They also warn that “finite-state + small finite quotient at low levels + trivial rigid” does not force VF/VS; however, their 6-state/19-state size lies outside the completed ≤4-state binary sweeps, so those sweeps remain valid (and their finite-rigid classifications do not contradict this finding).
+
+### Exact open remainder
+
+1. **Repair Route D's structural gate:** replace D-A′ by a property that excludes the affine scale-invariant groups or classifies them. Candidate ingredients suggested by this example: finitely co-Hopfian (or no finite-index self-copy), non-scale-invariant, absence of infinite virtually-free quotient with abelian kernel, or a direct theorem that finite-rigid non-VF/non-VS groups built from self-replications have exponential conjugacy growth. This is the new core gate.
+2. **M1 proper-\(K_i\) D62-2:** still open: the finite-index trivial-rigid \(m=2\) non-VF case, \(m>2\) self-copy/two-index pattern, and infinite-index \(K_i\); the five D58 bireversible candidates with exact finite-level index \(2\) (`16307, 24429, 48018, 53722, 56140`) are concrete testbeds, as are D62's ternary proper-\(K_i\) classes.
+3. **D54-2 normal chain:** exact conditional statement with finite intersection remains; no unconditional normality can be inferred in the M2 case (shown false here).
+4. **L1 profinite rigid lifting:** separate, still open; the new affine binary action has trivial discrete rigid and is a useful addition to Bellaterra-type finite-level tests.
+5. **Strongly scale-invariant:** our group is scale-invariant via a non-normal trivial-intersection chain; the natural \(\theta\)-chain has infinite intersection. No claim about strong scale-invariance of this group or N–P Question 1.1 is made.
+
+### Next step
+
+Use the newly refuted D-A′ as a pivot: (i) record the exact counterexample \(B(2,\mathbb Z)\ltimes\mathbb Z^2\) in the shared ledger/matrix and revise Route D to split off the affine/scale-invariant class; (ii) prove exponential conjugacy growth for the full affine class \(A\ltimes\mathbb Z^d\) with non-virtually-solvable \(A\) using the same virtually-free quotient projection, so it is harmless for T despite refuting D-A′; (iii) continue D62-2 on the five exact proper-\(K_i\) 4-state bireversible testbeds and the remaining M1 obstruction.
+
+---
+
+# FILE: docs/agent_routeD64_report.md
+
+---
+
+# Route D64 report: repairing D-A′ via BCLM — affine/scale-invariant class and the finite-rigid gate (2026-12-20)
+
+Scope: focused Route D task **D64**. Read `docs/route_recovery_plan_2026-12-20.md`, `docs/strategic_research_frame_2026-12-20.md`, `docs/cross_route_transfer_matrix.md`, reports D3/D4/D54/D62/D63 and the corresponding ledger rows. No shared doc was edited; only this report was written. No computation was needed. Labels: **PROVED**, **PROVED UNDER LITERATURE HYPOTHESES**, **SOURCE VERIFIED**, **COMPUTATIONAL** (none new), **REFUTED**, **OPEN / GOAL**.
+
+---
+
+## 0. Headline
+
+1. **D-A′ remains REFUTED (D63) and is not restored.** The counterexample
+   \[
+     G=B(2,\mathbb Z)\ltimes\mathbb Z^2,\qquad
+     B(2,\mathbb Z)=\left\{\begin{pmatrix}a&2c\\ d&e\end{pmatrix}\in\operatorname{GL}_2(\mathbb Z)\right\}
+   \]
+   (and its 4-ary affine siblings) still satisfies finite-state, level-transitive, trivial discrete rigid stabilizers, non-VF, non-VS.
+
+2. **D64 repair theorem (Theorem D64-5, PROVED UNDER LITERATURE HYPOTHESES).**
+   Let \(G=A\ltimes\mathbb Z^d\) be finitely generated, with \(A\le\operatorname{GL}_d(\mathbb Z)\) (or an affine group with translation lattice \(\mathbb Z^d\) and rational linear parts; then the linear parts preserve the lattice and become integral in a lattice basis). Then
+   \[
+     G\ \text{is virtually nilpotent (polynomial growth, outside T)}
+     \quad\text{or}\quad
+     G\ \text{has exponential conjugacy growth.}
+   \]
+   The direct proof uses the faithful affine linearisation
+   \[
+     (v,A)\longmapsto \rho(v,A)=\begin{pmatrix}A&v\\0&1\end{pmatrix}\in\operatorname{GL}_{d+1}(\mathbb Z)\subset\operatorname{GL}_{d+1}(\mathbb Q)
+   \]
+   and BCLM Theorem 1.1. A finer case split uses BCLM Theorem 1.2 (characteristic polynomials) when \(G\) is not virtually solvable and Breuillard–de Cornulier (BC) Theorem 1.1 when \(G\) is virtually solvable and not virtually nilpotent. The virtually-nilpotent case is characterised by \(A\) being virtually unipotent (Lemma D64-4).
+
+3. **Applications (D64-6).** The D63 counterexample in both the binary Nekrashevych–Sidki action and the 4-ary affine action, the 4-ary \(\operatorname{GL}_2(\mathbb Z)\ltimes\mathbb Z^2\), and every finitely generated Nekrashevych–Pete Corollary 1.2 example (\(F\wr\mathbb Z\), \(\operatorname{BS}(1,m)\), \(A\ltimes\mathbb Z^d\)) has either polynomial growth or exponential conjugacy growth. None is a counterexample to T. Some affine ones refute D-A′ structurally, but they are harmless for T because their linear part/embedding yields exponential classes.
+
+4. **Provisional replacement gate D-E (= D-A″) is formulated and labelled OPEN / GOAL.** For a finitely generated finite-state level-transitive finite-rigid \(G\), the sufficient exits are:
+   (i) a linear representation/quotient with non-virtually-solvable image (BCLM);
+   (ii) \(G\) virtually solvable (polynomial if VN; exponential classes by BC otherwise);
+   (iii) \(G\) virtually free with exponential growth (D3);
+   (iv) residual: not VF, not VS, and no non-VS linear quotient (genuinely non-linear in the relevant sense).
+   **No known finite-state example is certified to lie in (iv).** The unresolved binary/ternary sweep classes are candidate testbeds only, not examples.
+
+---
+
+## 1. Exact literature verification
+
+### 1.1 Breuillard–de Cornulier–Lubotzky–Meiri (BCLM)
+
+Source verified: E. Breuillard, Y. de Cornulier, A. Lubotzky, C. Meiri, *On conjugacy growth of linear groups*, Math. Proc. Cambridge Philos. Soc. **154**(2) (2013), 261–277, DOI **10.1017/S030500411200059X**, arXiv:**1106.4773**, `https://arxiv.org/abs/1106.4773`, `https://ar5iv.labs.arxiv.org/html/1106.4773`.
+
+Exact statements (short fragments verified against the ar5iv text):
+
+- **Standing setup (§1):** "Let \(\Gamma\) be a finitely generated group which is generated by a finite set \(\Sigma\)." For a finite symmetric \(\Sigma\), the \(n\)-ball is the set of products of at most \(n\) elements of \(\Sigma\cup\Sigma^{-1}\), and \(c_\Sigma(n)\) counts conjugacy classes of \(\Gamma\) meeting it; exponential conjugacy growth means \(\liminf n^{-1}\log c_\Sigma(n)>0\); *uniform* means with a positive lower bound independent of the finite generating set. For \(\Sigma\subset\operatorname{GL}_d(F)\), \(\chi_\Sigma(n)\) is the number of elements of \(F[X]\) occurring as characteristic polynomials of elements of \(\Sigma^n\).
+- **Theorem 1.1:** "Let \(\Gamma\) be a linear group, i.e. isomorphic to a subgroup of \(\operatorname{GL}_d(F)\) for some field \(F\)", and suppose \(\Gamma\) is not virtually nilpotent. Then \(\Gamma\) has uniform exponential conjugacy growth.
+  - *Scope caveat:* the theorem sentence itself omits "finitely generated", but §1's standing setup supplies it (growth balls require a finite generating set), and Corollary 1.3 below repeats "finitely generated". We only apply it to finitely generated groups. The field \(F\) is arbitrary; in our use \(F=\mathbb Q\).
+- **Theorem 1.2:** For every integer \(d\) there is \(c(d)>0\) such that, for every field \(F\) and every finite symmetric \(\Sigma\subset\operatorname{GL}_d(F)\) generating a **non-virtually-solvable** subgroup,
+  \[
+    \liminf_{n\to\infty}\frac1n\log\chi_\Sigma(n)\ge c(d).
+  \]
+  The constant is independent of \(F,\Sigma\) and the subgroup; it depends only on \(d\).
+- **Corollary 1.3:** For any field \(F\) and finitely generated \(\Gamma\le\operatorname{GL}_d(F)\), exactly one of:
+  (i) \(\Gamma\) virtually nilpotent (polynomial growth);
+  (ii) \(\Gamma\) virtually solvable but not virtually nilpotent — exponential conjugacy growth, while \(\chi_\Sigma(n)\) is polynomially bounded with degree depending only on \(\Gamma\), not on \(\Sigma\);
+  (iii) \(\Gamma\) not virtually solvable — \(\chi_\Sigma(n)\) grows exponentially with rate bounded below by \(\mu>0\) depending only on \(d\).
+- **Proposition 9.3:** If finite \(\Sigma\subset\operatorname{GL}_d\) over any field generates a virtually solvable group \(\Gamma\), then \(\chi_\Sigma(n)\) is polynomially bounded, and is bounded iff \(\Gamma\) is virtually unipotent.
+
+**Why characteristic polynomials separate conjugacy classes.** If \(x,y\in\Gamma\subset\operatorname{GL}_d(F)\) are conjugate in \(\Gamma\), they are conjugate in \(\operatorname{GL}_d(F)\), so \(\chi_x=\chi_y\). Contrapositively, distinct characteristic polynomials imply non-conjugacy in \(\Gamma\). Hence
+\[
+  c_{\Gamma,\Sigma}(n)\ \ge\ \chi_\Sigma(n).
+\]
+This gives the exponential conjugacy lower bound from Theorem 1.2 in the non-VS case. It **cannot** be used in the virtually solvable non-VN case: by Proposition 9.3/Corollary 1.3(ii), \(\chi_\Sigma(n)\) is only polynomial there; the exponential classes come from BC and arise from splitting inside a single characteristic-polynomial/\(\operatorname{GL}_d\)-class orbit.
+
+**Metric/representation transfer.** If \(\rho:G\hookrightarrow\operatorname{GL}_d(F)\) is injective and \(S\) is a finite symmetric generating set of \(G\), then \(\rho(S)\) is a finite symmetric generating set of \(\rho(G)\) and
+\[
+  \ell_{\rho(S)}(\rho(g))=\ell_S(g)\qquad(g\in G),
+\]
+because pulling back a word in \(\rho(S)\) through the injective homomorphism is a word in \(S\) of the same length. Thus balls and conjugacy classes correspond bijectively and \(c_{G,S}(n)=c_{\rho(G),\rho(S)}(n)\). Changing finite generating sets changes word balls by linear rescaling, so positivity of the exponential rate (and its uniformity over generating sets) is unaffected. If one applies BCLM to a finite-index subgroup rather than to the whole image, Route D Claim D1 supplies the transfer: any finite-index subgroup has a normal core \(K\triangleleft G\) of finite index; each \(G\)-conjugacy class meeting \(K\) is a union of at most \([G:K]\) \(K\)-conjugacy classes, and finite-index word metrics are linearly equivalent.
+
+### 1.2 Breuillard–de Cornulier, and Guba–Sapir
+
+Source verified: E. Breuillard, Y. de Cornulier, *On conjugacy growth for solvable groups*, Illinois J. Math. **54**(1) (2010), 389–395, DOI **10.1215/ijm/1299679754**, arXiv:**1011.2987**, `https://arxiv.org/abs/1011.2987`, `https://ar5iv.labs.arxiv.org/html/1011.2987`.
+
+- **Theorem 1.1 (BC):** "If \(G\) is virtually solvable and not virtually nilpotent then \(G\) has exponential conjugacy growth." Moreover the lower bound on the exponential rate is independent of the finite generating set (uniform exponential conjugacy growth). The paper assumes finite generation throughout; the arXiv abstract phrases the result for solvable groups, while the theorem (and finite-index transfer) gives virtually solvable.
+- The paper is an addendum to Guba–Sapir, *On the conjugacy growth functions of groups*, Illinois J. Math. **54**(1) (2010), 301–313, arXiv:1003.1293. Guba–Sapir had framed the amenable/solvable expectation and proved special classes; the general virtually-solvable theorem is BC's. (Hull independently proved the polycyclic case.) In citations below we use BC for all virtually solvable non-VN groups.
+
+### 1.3 Nekrashevych–Pete Corollary 1.2 scope caveat
+
+Source: `https://ar5iv.labs.arxiv.org/html/0811.0220`. The definition of a scale-invariant group explicitly starts "A finitely generated infinite group \(G\)". Corollary 1.2(3) says "\(\operatorname{GL}(\mathbb Z,d)\ltimes\mathbb Z^d\), and its subgroups \(A\ltimes\mathbb Z^d\) for any \(A\le\operatorname{GL}(\mathbb Z,d)\), \(d>1\)" without repeating "finitely generated". If \(A\) is not finitely generated then \(A\ltimes\mathbb Z^d\) is not finitely generated (its quotient is \(A\)), so it is not a scale-invariant group in the paper's definition, not a finite-state automaton group, and outside the finite-generation setting of T/BCLM. All instances relevant here therefore have \(A\) finitely generated.
+
+---
+
+## 2. Lemmas and the affine repair theorem
+
+### Lemma D64-1 (faithful affine linearisation) — **PROVED**
+
+Let \(G=A\ltimes\mathbb Z^d\) with \(A\le\operatorname{GL}_d(\mathbb Z)\), written as affine pairs \((v,A)\) with
+\[
+  (v,A)(w,B)=(v+Aw,\,AB).
+\]
+Then
+\[
+  \rho(v,A)=\begin{pmatrix}A&v\\ 0&1\end{pmatrix}\in\operatorname{GL}_{d+1}(\mathbb Z)
+\]
+is an injective group homomorphism, and for all \(g,h\in G\),
+\[
+  g\sim_G h\quad\Longleftrightarrow\quad \rho(g)\sim_{\rho(G)}\rho(h),
+  \qquad\text{and}\qquad
+  g\sim_G h\ \Longrightarrow\ \rho(g)\sim_{\operatorname{GL}_{d+1}(\mathbb Q)}\rho(h)
+\]
+(the second implication is one-way: conjugacy in the larger \(\operatorname{GL}_{d+1}(\mathbb Q)\) need not preserve \(\rho(G)\)-classes). In particular, distinct characteristic polynomials imply non-conjugacy in \(G\). Faithfulness: \(\rho(v,A)=I\) gives bottom-right \(1\), top-left \(A=I\) and top-right \(v=0\). Homomorphism: block multiplication gives \(\rho(v,A)\rho(w,B)=((AB,Aw+v),1)\). Inverse: \(\rho(v,A)^{-1}=\rho(-A^{-1}v,A^{-1})\in\operatorname{GL}_{d+1}(\mathbb Z)\).
+
+If \(A\le\operatorname{GL}_d(\mathbb Q)\) and \(G\) is realised with translation lattice \(L\cong\mathbb Z^d\subset\mathbb Q^d\), normality of \(L\) forces \(A(L)=L\); choosing a \(\mathbb Z\)-basis of \(L\) makes the linear parts integral and the same formulas apply (in a rational basis, \(\rho\) lands in \(\operatorname{GL}_{d+1}(\mathbb Q)\)). If \(A\le\operatorname{GL}_d(\mathbb Q)\) does not preserve any lattice used as translation subgroup, \(A\ltimes\mathbb Z^d\) is not a well-defined semidirect product.
+
+### Lemma D64-2 (quotient transfer of exponential class growth) — **PROVED**
+
+Let \(\pi:G\twoheadrightarrow Q\) be a surjective homomorphism of finitely generated groups, and let \(S\) be a finite symmetric generating set of \(G\). Then, with \(\pi(S)\) as generating set of \(Q\),
+\[
+  c_{G,S}(n)\ \ge\ c_{Q,\pi(S)}(n)\qquad(n\ge0).
+\]
+Hence if \(Q\) has exponential conjugacy growth, so does \(G\).
+
+Proof. Every \(Q\)-conjugacy class meeting the \(n\)-ball \(B_{\pi(S)}(n)\) contains an element \(q\) expressible as a word of length \(\le n\) in \(\pi(S)\). Lift that word letter-by-letter to a word of length \(\le n\) in \(S\); its value \(g\in B_S(n)\) maps to \(q\). If two chosen lifts \(g_1,g_2\) were \(G\)-conjugate, then \(\pi(g_1),\pi(g_2)\) would be \(Q\)-conjugate, so they come from the same \(Q\)-class. Thus distinct \(Q\)-classes give distinct \(G\)-classes meeting \(B_S(n)\). ∎
+
+In particular, exponential class growth passes from any exponential-class quotient to \(G\); no splitting or injectivity of \(\pi\) is needed.
+
+### Lemma D64-3 (metric transfer under representations and finite-index subgroups) — **PROVED**
+
+1. Under a faithful homomorphism \(\rho:G\hookrightarrow H\) and finite symmetric generating set \(S\) of \(G\), the Cayley-word metrics satisfy \(\ell_{\rho(S)}(\rho(g))=\ell_S(g)\) for all \(g\in G\); hence \(c_{G,S}(n)=c_{\rho(G),\rho(S)}(n)\).
+2. For any two finite symmetric generating sets \(S,T\) of the same f.g. group, with \(C=\max_{s\in S}\ell_T(s)\), one has \(B_S(n)\subseteq B_T(Cn)\) and hence \(c_{G,S}(n)\le c_{G,T}(Cn)\). Thus positive exponential rate and its positivity/uniformity over generating sets are independent of the choice of generating set.
+3. If \(K\triangleleft G\) has finite index \(m\), finite-index word metrics are linearly equivalent and each \(G\)-conjugacy class meeting \(K\) is a union of at most \(m\) \(K\)-conjugacy classes (Route D Claim D1), so exponential class growth of \(K\) implies that of \(G\). For a finite-index subgroup not normal, pass to its finite-index normal core.
+
+∎
+
+### Lemma D64-4 (when is \(A\ltimes\mathbb Z^d\) virtually nilpotent?) — **PROVED**
+
+Let \(A\le\operatorname{GL}_d(\mathbb Z)\) be finitely generated and \(G=A\ltimes\mathbb Z^d\). Then
+\[
+  G\ \text{virtually nilpotent}
+  \quad\Longleftrightarrow\quad
+  A\ \text{is virtually unipotent}
+\]
+(has a finite-index subgroup all of whose matrices are unipotent).
+
+Proof sketch. \((\Leftarrow)\) Choose finite-index \(B\le A\) consisting of unipotent matrices. By Kolchin over characteristic \(0\), \(B\) is simultaneously upper-unitriangularisable over \(\mathbb Q\), hence is finitely generated nilpotent, and the augmentation ideal \(J\) generated by \(\{b-1:b\in B\}\) acts nilpotently on \(M=\mathbb Z^d\) (some \(J^kM=0\) after viewing \(M\otimes\mathbb Q\)). Put \(G_B=B\ltimes\mathbb Z^d\), finite index in \(G\). Modulo \(M\) it is \(B\), nilpotent; once a lower-central term lies in \(M\), each further commutator with \(G_B\) applies \(J\), so the series reaches \(0\) after at most \(k\) further steps. Thus \(G_B\) is nilpotent and \(G\) is virtually nilpotent.
+
+\((\Rightarrow)\) Suppose \(H\le G\) is nilpotent of finite index. Put \(L:=H\cap\mathbb Z^d\) (finite index in \(\mathbb Z^d\), hence spans \(M\otimes\mathbb Q\cong\mathbb Q^d\)) and \(B:=\pi_A(H)\le A\) (finite index in \(A\)). For \(h\in H\) with linear part \(b\in B\), conjugation on the abelian normal subgroup \(L\) is the linear map \(b|_L\). If \(H\) has nilpotency class \(c\), then \((b-1)^c\) annihilates \(L\) (iterated commutators lie in \(\gamma_{k+1}(H)\)). Hence \(b\) is unipotent on \(L\otimes\mathbb Q=\mathbb Q^d\). Thus every \(b\in B\) is unipotent, and \(A\) is virtually unipotent. ∎
+
+Examples. If \(A\) is finite, then \(B=1\) is unipotent and \(G\) is virtually abelian, hence VN/polynomial. If \(A\) is generated by an integer unipotent matrix such as \(\begin{pmatrix}1&1\\0&1\end{pmatrix}\), then \(G\) is nilpotent. If \(A=\langle\operatorname{diag}(2,1)\rangle\cong\mathbb Z\), then no finite-index subgroup is unipotent, so \(G\not\cong\) VN; this is the important case where \(A\) is abelian/nilpotent but its action on \(\mathbb Z^2\) is not unipotent.
+
+### Theorem D64-5 (Route D affine repair theorem) — **PROVED UNDER LITERATURE HYPOTHESES**
+
+Let \(G=A\ltimes\mathbb Z^d\) be finitely generated, with \(A\le\operatorname{GL}_d(\mathbb Z)\) (or lattice-realised \(A\le\operatorname{GL}_d(\mathbb Q)\) after choosing a lattice basis). Then either \(G\) is virtually nilpotent, in which case \(G\) has polynomial growth and lies outside T, or \(G\) has exponential conjugacy growth. In the non-virtually-solvable case the rate is uniform in the generating set with a positive lower bound depending only on \(d+1\), by Theorem 1.2; in the virtually solvable non-VN case the rate is uniform by BC/BCLM Theorem 1.1.
+
+#### Proof A (short, uniform, all cases)
+
+Let \(S\) be any finite symmetric generating set of \(G\). By Lemma D64-1, \(\rho(G)\le\operatorname{GL}_{d+1}(\mathbb Q)\) is a finitely generated linear subgroup isomorphic to \(G\), and \(\rho(S)\) is a finite symmetric generating set. If \(G\) is not virtually nilpotent, so is \(\rho(G)\). BCLM Theorem 1.1 gives uniform exponential conjugacy growth of \(\rho(G)\); by Lemma D64-3(1), \(c_{G,S}(n)=c_{\rho(G),\rho(S)}(n)\), so \(G\) has exponential conjugacy growth. If \(G\) is virtually nilpotent, Gromov's theorem gives polynomial word growth, hence \(c_{G,S}(n)\le |B_S(n)|\) is polynomial; \(G\) is outside T. ∎
+
+#### Proof B (explicit case split; uses only \(\chi\) when non-VS and BC when VS)
+
+Recall that \(G\) is virtually solvable iff \(A\) is virtually solvable, since \(\mathbb Z^d\) is abelian normal and a quotient of a VS group is VS as is a finite extension of a solvable group.
+
+1. **\(G\) virtually solvable and not virtually nilpotent.** BC Theorem 1.1 directly gives exponential conjugacy growth (uniform). Note that \(G\) is linear via \(\rho\), but \(\chi_{\rho(S)}(n)\) is only polynomial by BCLM Proposition 9.3, so the characteristic-polynomial argument cannot be used here. In particular this covers:
+   - \(A\) virtually solvable and not virtually nilpotent (then \(G\) is not VN since \(A\) is a quotient);
+   - \(A\) virtually nilpotent but not virtually unipotent (then \(G\) is not VN by Lemma D64-4; e.g. \(A=\langle\operatorname{diag}(2,1)\rangle\)).
+2. **\(G\) not virtually solvable.** Then \(A\) is not virtually solvable. Apply BCLM Theorem 1.2 to \(\rho(S)\subset\operatorname{GL}_{d+1}(\mathbb Q)\): \(\liminf n^{-1}\log\chi_{\rho(S)}(n)\ge c(d+1)>0\). Distinct characteristic polynomials in the word ball are non-conjugate in \(\operatorname{GL}_{d+1}(\mathbb Q)\), hence give distinct \(G\)-conjugacy classes; so \(c_{G,S}(n)\ge\chi_{\rho(S)}(n)\) and \(G\) has (uniform, \(d\)-dependent-rate) exponential conjugacy growth.
+3. **\(G\) virtually nilpotent.** By Lemma D64-4 this is equivalent to \(A\) virtually unipotent. Gromov gives polynomial word growth and therefore polynomial conjugacy growth; outside T.
+
+**Projection-to-\(A\) variant for \(A\) non-VS or \(A\) VS non-VN.** Let \(S_G\) contain lifts of a finite symmetric generating set \(S_A\) of \(A\) and \(\{\pm e_1,\dots,\pm e_d\}\). For \(a\in B_{S_A}(n)\), the element \((0,a)\in B_{S_G}(n)\). If \((0,a)\) and \((0,a')\) are conjugate in \(G\) by \((v,b)\), direct computation gives
+\[
+  (v,b)(0,a)(v,b)^{-1}=(v-bab^{-1}v,\;bab^{-1}),
+\]
+so \(a'=bab^{-1}\) is \(A\)-conjugate to \(a\). Thus distinct \(A\)-conjugacy classes in the \(S_A\)-ball give distinct \(G\)-conjugacy classes in the \(S_G\)-ball (this is also a special case of Lemma D64-2 for the projection \(G\twoheadrightarrow A\)). Hence exponential class growth of \(A\) implies that of \(G\):
+- \(A\) non-VS (linear subgroup of \(\operatorname{GL}_d(\mathbb Q)\)): BCLM Theorems 1.1/1.2 give it;
+- \(A\) VS non-VN: BC gives it.
+The one case where the projection alone is insufficient is \(A\) virtually nilpotent but not virtually unipotent: its own conjugacy growth is only polynomial, while \(G\) is virtually solvable non-VN and BC on \(G\) gives exponential classes (as in Proof B.1). This is why the theorem statement is "unless \(G\) is virtually nilpotent", not "unless \(A\) is virtually solvable/nilpotent". ∎
+
+---
+
+## 3. Applications to D63 and Nekrashevych–Pete Corollary 1.2
+
+### Theorem/Claim D64-6 (applications) — **PROVED UNDER LITERATURE HYPOTHESES**
+
+1. **D63 binary/4-ary counterexample \(G=B(2,\mathbb Z)\ltimes\mathbb Z^2\).**
+   \(B=B(2,\mathbb Z)\) is finitely generated (six generators in D63), index \(3\) in \(\operatorname{GL}_2(\mathbb Z)\), non-VS. Hence \(G\) is finitely generated affine with \(A\le\operatorname{GL}_2(\mathbb Z)\), not virtually nilpotent (quotient \(B\) not VN), so Theorem D64-5 gives exponential conjugacy growth. Concretely, projection to \(B\) and the elements \((0,b)\) already give the D63 lower bound; the sharper linearisation embeds \(G\hookrightarrow\operatorname{GL}_3(\mathbb Z)\) and gives a uniform \(c(3)>0\) characteristic-polynomial lower bound. This applies to the abstract group, hence to **both** the 19-state binary Nekrashevych–Sidki action and its 4-ary affine action. The two actions differ in finite-state/level-transitive/rigid-stabilizer properties; conjugacy growth is an abstract-group invariant.
+2. **\(G_4=\operatorname{GL}_2(\mathbb Z)\ltimes\mathbb Z^2\) (4-ary affine).** \(A=\operatorname{GL}_2(\mathbb Z)\) is virtually free non-elementary (contains a free subgroup of finite index), hence not virtually solvable; \(G_4\) is finitely generated, not VN, and Theorem D64-5 gives uniform exponential conjugacy growth. (Equivalently \(B(2,\mathbb Z)\) is a finite-index subgroup of \(\operatorname{GL}_2(\mathbb Z)\), so the D63 group embeds/lives inside \(G_4\).)
+3. **All Nekrashevych–Pete Corollary 1.2 families (finitely generated instances).** See table.
+
+| N–P family | Finite generation / solvability | \(G\) VN? | Conjugacy growth |
+|---|---|---|---|
+| \(F\wr\mathbb Z\), \(F\) finite abelian nontrivial | f.g.; metabelian/solvable | no: exponential growth (not polynomial) | exponential by BC Theorem 1.1 |
+| \(F\wr\mathbb Z\), \(F=1\) | \(=\mathbb Z\) | yes (abelian) | polynomial, outside T |
+| \(\operatorname{BS}(1,m)\), \(m>1\) | f.g.; metabelian/solvable | no: exponential growth | exponential by BC Theorem 1.1 |
+| \(\operatorname{GL}_d(\mathbb Z)\ltimes\mathbb Z^d\) or \(A\ltimes\mathbb Z^d\), \(A\) f.g. \(\le\operatorname{GL}_d(\mathbb Z)\), \(d>1\) | f.g. | by Lemma D64-4: VN iff \(A\) virtually unipotent | exponential by Theorem D64-5 unless VN; then polynomial outside T |
+| \(A\ltimes\mathbb Z^d\) with \(A\) non-f.g. | G not f.g. | not defined in f.g. sense | outside scale-invariant (NP def. requires f.g.), finite-state and T settings |
+
+For the affine row: if \(A\) is non-VS (e.g. \(B(2,\mathbb Z)\), \(\operatorname{GL}_2(\mathbb Z)\), or other non-VS subgroups of \(\operatorname{GL}_d(\mathbb Z)\)), then \(G\) is non-VS and lies in the D-A′ counterexample regime when the action is finite-state with trivial rigid stabilizers; nevertheless it has exponential classes by Theorem D64-5 (case 2 / projection to \(A\)). If \(A\) is VS non-VN, \(G\) is VS non-VN and BC gives exponential classes. If \(A\) is VN but not virtually unipotent, \(G\) is VS non-VN and BC gives exponential classes. If \(A\) is virtually unipotent (including finite \(A\)), \(G\) is VN and has polynomial growth.
+
+**Conclusion.** Every finitely generated N–P Corollary 1.2 scale-invariant example has either polynomial growth (VN, outside T) or exponential conjugacy growth. None is a counterexample to T. The non-VS affine examples (and \(B(2,\mathbb Z)\ltimes\mathbb Z^2\)) still refute D-A′ structurally, but they are class-exponential and hence do not threaten T.
+
+---
+
+## 4. Repaired universal gate D-E (provisional D-A″) — **OPEN / GOAL**
+
+The failed gate was:
+> D-A′: finite rigid stabilizers ⇒ virtually free or virtually solvable.
+
+It is replaced, not restored, by the following provisional structural gate for finite-state level-transitive groups with finite (eventually trivial) discrete rigid stabilizers. Let \(G\) be such a group and suppose \(G\) has exponential word growth (otherwise \(G\) is outside T or polynomial/intermediate; VN polynomial is already outside T).
+
+**Gate D-E (provisional D-A″).** At least one of the following sufficient exits holds:
+
+1. **(i) Non-VS linear exit.** \(G\) admits a linear representation over some field with non-virtually-solvable image (equivalently, has a non-virtually-solvable linear quotient). Then BCLM Theorem 1.1 (or Theorem 1.2 in the faithful/non-VS case) gives exponential conjugacy growth of the image, and Lemma D64-2 (quotient transfer) gives exponential conjugacy growth of \(G\). More generally, any linear quotient that is not virtually nilpotent gives exponential classes by BCLM Theorem 1.1.
+2. **(ii) Virtually solvable exit.** \(G\) is virtually solvable. If \(G\) is VN, it has polynomial growth (outside T); if \(G\) is VS and exponential-growth, it is VS non-VN and BC Theorem 1.1/D4 gives exponential conjugacy growth.
+3. **(iii) Virtually free exit.** \(G\) is virtually free. If \(G\) is virtually cyclic it is VN/polynomial; if non-elementary VF it has exponential growth and D3 gives exponential conjugacy growth.
+4. **(iv) Residual.** \(G\) is not VF, not VS, and has no linear representation/quotient with non-virtually-solvable image. Equivalently (since a faithful finite-dimensional linear image of a non-VS group would be non-VS, and a faithful image that is VS would make \(G\) VS), \(G\) is genuinely non-linear over any field in the non-VS residual, and all its linear quotients are virtually solvable. This residual is **OPEN**.
+
+**Status of D-E.** Exits (i)–(iii) are proved (using BCLM/BC/D3); the content of D-E is the dichotomy claim that every finite-state level-transitive finite-rigid group falls into (i), (ii), (iii), or is polynomial (VN), i.e. that residual (iv) is empty. This is **not proved and not refuted**. D-A′ is not restored: the affine non-VS examples satisfy (i), not D-A′'s conclusion.
+
+**Exact open remainder in the residual.**
+- Construct a finite-state level-transitive finite-rigid \(G\) satisfying (iv), or prove every such \(G\) is in (i)–(iii) (or otherwise has exponential classes).
+- Even if D-E is proved, Route D still has:
+  - infinite-rigid type-poor groups (revised D-C′ / U1–U3: \(\mathrm{Bas}_s(O_m^d)\) with \(d>1\), GS3/Hanoi3/a3_094, binary a3 candidates, unresolved ternary classes);
+  - non-level-transitive D-intrans;
+  - the finite-rigid proper-\(K_i\) M1 quotient-extraction/normal-chain problems of D62-2 and the profinite rigid-lifting L1 problem of D32/D54;
+  - finite-rigid groups in degree \(d\ge3\) have no automatic binary Goursat/index-2 reduction, so D62's reduction does not cover them.
+- A residual group could have exponential growth (T-candidate) or intermediate growth (outside T); determining its word growth would also be part of resolving the residual.
+
+**Are there any known finite-state examples in (iv)?** No certified example exists in the current corpus or verified literature.
+- Finite groups: VN/VS (trivial subgroup finite index).
+- Polynomial-growth automaton groups (e.g. \(\mathbb Z^2\)-automaton, virtually abelian/VS): branch (ii)/outside T.
+- Lamplighter \(F\wr\mathbb Z\), \(\operatorname{BS}(1,m)\), Bellaterra \(C_2*C_2*C_2\), affine/non-VS linear groups: branches (ii)/(iii)/(i).
+- The D58/D59/D60/D61 unresolved binary/ternary sweep classes are **candidate testbeds only**: none is certified finite-rigid together with non-VF/non-VS and absence of a non-VS linear quotient. In particular the 15 open 4-state binary bireversible classes (trivial \(R(1)\) under literature hypotheses in the binary bireversible setting, among them 5 with exact proper \(K_i\) at levels 3/4), the remaining 127 open D58 non-bireversible classes, the D59 open finite-rigid/D-A′ survivors, and the D60/D61 binary/ternary open classes are unresolved, not examples of (iv).
+
+---
+
+## 5. Adversarial audit
+
+1. **Embedding checked.** \(\rho(v,A)=\begin{pmatrix}A&v\\0&1\end{pmatrix}\) has determinant \(\det A=\pm1\), inverse \(\rho(-A^{-1}v,A^{-1})\), kernel trivial, and is multiplicative with the convention \((v,A)(w,B)=(v+Aw,AB)\). Conjugacy in \(G\) maps to conjugacy in \(\rho(G)\), hence to conjugacy in \(\operatorname{GL}_{d+1}(\mathbb Q)\); distinct conjugacy classes remain distinct. No conjugacy or word-metric information is lost.
+2. **Word metric checked exactly.** For any finite symmetric \(S\subset G\), \(\ell_{\rho(S)}(\rho(g))=\ell_S(g)\); balls correspond bijectively. BCLM's balls are word-metric balls of the linear image with its finite generating set; there is no distortion because we take the image generating set \(\rho(S)\), not an unrelated matrix-entry metric. Different generating sets only rescale the exponential rate linearly; uniformity over generating sets transfers because \(\rho\) bijects finite generating sets.
+3. **BCLM hypotheses checked.** Theorems 1.1/1.2 allow arbitrary field \(F\) (we use \(F=\mathbb Q\) or \(\mathbb Z\) embedded in \(\mathbb Q\)); Theorem 1.2 requires non-virtually-solvable image and gives \(c(d+1)>0\) independent of \(F,\Sigma\), subgroup. Theorem 1.1's missing phrase "finitely generated" in the theorem sentence is supplied by §1's standing setup and our hypothesis; Corollary 1.3 explicitly requires finite generation. No non-f.g. group is inserted.
+4. **VS vs non-VS separation checked.** Distinct characteristic polynomials separate conjugacy classes and prove the non-VS case via Theorem 1.2. In the VS non-VN case, Proposition 9.3 says \(\chi\) is polynomially bounded, so that argument cannot be used; BC Theorem 1.1 (and BCLM Theorem 1.1/Cor 1.3(ii)) supplies the exponential conjugacy growth. No illicit "\(\chi\) exponential for VS" claim is made.
+5. **Projection-to-\(A\) formula checked.** With \((v,b)(0,a)(v,b)^{-1}=(v-bab^{-1}v,bab^{-1})\), \(G\)-conjugacy of \((0,a),(0,a')\) implies \(A\)-conjugacy. Word length in \(G\) is at most that in \(A\) for \((0,a)\) using split lifts plus translation generators. Thus \(A\)'s exponential class growth transfers, but \(A\)'s polynomial class growth does not obstruct \(G\)'s exponential growth.
+6. **The subtle almost-nilpotent case is covered.** \(A=\langle\operatorname{diag}(2,1)\rangle\cong\mathbb Z\) is nilpotent but not virtually unipotent; \(G=A\ltimes\mathbb Z^2\) is solvable, not virtually nilpotent (by Lemma D64-4), and has exponential conjugacy growth by BC, even though \(A\) itself has polynomial conjugacy growth. The theorem is stated with "unless \(G\) is virtually nilpotent", correctly excluding this case only when the action is virtually unipotent.
+7. **Virtually nilpotent precision.** "Virtually nilpotent" means has a nilpotent finite-index subgroup, and includes all finite groups and virtually abelian groups. Gromov's theorem gives polynomial growth for f.g. VN groups, hence polynomial bound on conjugacy classes meeting balls, so these groups are outside T's exponential-growth scope. Conversely polynomial growth ⇒ virtually nilpotent (Gromov), so no exponential-growth affine group is missed.
+8. **Rational matrices checked.** If \(A\le\operatorname{GL}_d(\mathbb Q)\) preserves the translation lattice \(L\), a lattice basis makes the matrices integral; if it does not preserve any lattice used as \(\mathbb Z^d\), \(A\ltimes\mathbb Z^d\) is not defined. Non-f.g. \(A\) gives non-f.g. \(G\), outside finite-state/T and outside N-P's f.g. definition; this is recorded rather than silently applying \(c(d)\) to non-f.g. groups.
+9. **Quotient transfer checked.** Lemma D64-2 needs no injectivity/splitting; distinct quotient conjugacy classes lift via word representatives of bounded length and remain non-conjugate. This is stronger than the special \((0,A)\) argument and justifies gate exit (i) for any non-VS linear quotient, faithful or not.
+10. **N-P examples checked.** Lamplighter with nontrivial finite abelian \(F\) and \(\operatorname{BS}(1,m)\), \(m>1\), are solvable non-VN, hence BC; trivial \(F\) gives \(\mathbb Z\) (VN/poly). Affine f.g. examples are covered by D64-4/D64-5. Non-VS affine examples still refute D-A′ when finite-state level-transitive trivial-rigid; they do not refute T because they are class-exponential.
+11. **No D-A′ resurrection / no D-E overclaim.** D-A′ stays REFUTED. D-E is explicitly a GOAL; its exits (i)–(iii) are sufficient conditions, not a proven exhaustion. In particular no claim is made that arbitrary finite-state finite-rigid groups are linear or have a non-VS linear quotient, and no claim is made that the residual is empty.
+12. **No certified residual example.** Unresolved sweep classes are labelled COMPUTATIONAL/OPEN from their reports; absence of a rigid witness/finite certificate/non-linear quotient test does not certify membership in (iv). No T refutation is claimed; T remains OPEN.
+
+---
+
+## 6. Cross-route implications, exact open remainder, next step
+
+**Cross-route implications.**
+
+- **D-A′:** remains REFUTED (D63). The affine/scale-invariant class is now fully class-ruled by D64-5; no Route D argument should attempt to exclude it from T by structural non-VF/VS arguments—it is already class-exponential.
+- **Quotient transfer (D64-2):** any f.g. group with an exponential-class quotient has exponential classes itself. Hence any hypothetical T-counterexample must have *all* its quotients of subexponential conjugacy growth (in particular no non-VS linear quotient, no VS non-VN quotient, no virtually free non-elementary quotient). This is a reusable sieve across Routes A–D and residual screens.
+- **BCLM characteristic-polynomial criterion (D64-5 B.2):** any finite-state (or arbitrary f.g.) group with a linear representation/quotient whose image is non-VS is immediately disqualified as a T counterexample, with explicit rate \(\ge c(d)\). This applies beyond affine groups and makes gate D-E exit (i) concrete.
+- **D64-4:** in the scale-invariant/N–P affine family, polynomial vs exponential split is exactly virtual unipotence of the linear part (plus non-VS/VS cases already exp); useful for any future scale-invariant self-replication analysis (D54/D62/D63).
+- **Route B/C:** D64-2 gives a quotient obstruction: if a shell/kernel/centralizer construction produces a quotient with exponential classes, the ambient group is done; conversely T-candidates are "quotient class-poor". BCLM/BC supplies exact rates for linear/VS quotients that arise from centralizers/abelianizations.
+- **D-E residual:** sharpens the finite-rigid universal gate. Proving D-E (empty residual) would close the finite-rigid level-transitive part of Route D, but not infinite-rigid type-poor (U1–U3) or D-intrans.
+
+**Exact open remainder.**
+
+1. Prove or refute Gate D-E: every f.g. finite-state level-transitive finite-rigid group is VF, VS, or has a non-VS linear quotient (or otherwise exponential classes).
+2. Decide whether residual (iv) contains a finite-state group; no known example exists. Test candidate open sweep classes for linear quotients/representations and group type.
+3. Handle finite-rigid groups with proper \(K_i\) (D62-2 M1 quotient extraction/normal chain), L1 profinite rigid lifting, and degree \(\ge3\) finite-rigid groups.
+4. Continue the independent open fronts: infinite-rigid type-poor D-C′/U1–U3 (\(\mathrm{Bas}_s(O_m^d)\), \(d>1\); GS3/Hanoi3/a3_094; binary a3; remaining ternary) and D-intrans.
+
+**Next step.** Apply the D64-2/D-E sieve concretely: for the unresolved finite-rigid/D-A′ sweep candidates, test whether they admit any infinite non-VS linear quotient (or VS non-VN quotient); for the theoretical front, attempt to prove that a finite-state finite-rigid non-VF/non-VS group must either be linear with non-VS image or belongs to a genuinely non-linear residual, and isolate the smallest structural obstruction in that residual.
+
+---
+
+## Sources verified
+
+- BCLM: https://arxiv.org/abs/1106.4773 , https://ar5iv.labs.arxiv.org/html/1106.4773 , DOI https://doi.org/10.1017/S030500411200059X
+- BC: https://arxiv.org/abs/1011.2987 , https://ar5iv.labs.arxiv.org/html/1011.2987 , DOI https://doi.org/10.1215/ijm/1299679754
+- Guba–Sapir: https://arxiv.org/abs/1003.1293 , https://ar5iv.labs.arxiv.org/html/1003.1293
+- Nekrashevych–Pete: https://arxiv.org/abs/0811.0220 , https://ar5iv.labs.arxiv.org/html/0811.0220
+
+---
 
 # FILE: docs/agent_routeD6_report.md
 
@@ -52632,6 +55785,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD6_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD6_report.md`
 
+---
 
 # FILE: docs/agent_routeD7_report.md
 
@@ -52833,6 +55987,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD7_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD7_report.md`
 
+---
 
 # FILE: docs/agent_routeD8_report.md
 
@@ -53017,6 +56172,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD8_parity.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD8_report.md`
 
+---
 
 # FILE: docs/agent_routeD9_report.md
 
@@ -53217,6 +56373,7 @@ Files:
 - `/home/pedro/Documents/code/geometry_cohomology_gap/output/routeD9_audit.json`
 - `/home/pedro/Documents/code/geometry_cohomology_gap/docs/agent_routeD9_report.md`
 
+---
 
 # FILE: docs/agent_routeD_report.md
 
@@ -54016,6 +57173,7 @@ The main new obstructions are:
 
 No shared docs were modified.
 
+---
 
 # FILE: docs/agent_routes_ab_report.md
 
@@ -54259,6 +57417,7 @@ C-G2 (GOAL): connect the finite-window residual G1-G3 (from the main
 - Files: docs/agent_routes_ab_report.md,
   scripts/route_ab_data_summary.py, output/route_ab_data_summary.json.
 
+---
 
 # FILE: docs/analytic_proof_worklog.md
 
@@ -62206,6 +65365,66 @@ File: `docs/agent_routeD57_report.md`.
 - **Audit:** root-degree correction validated against D49 recursion; exact section-image proof uses weak regular branch over G' and Schreier abelianization; finite-index reduction core argument valid; positive-word K computations diagnostic. No invalidating error.
 
 
+## 2026-12-20 Route D58 4-state binary trivial-rigid sweep integration (audited)
+File: `docs/agent_routeD58_report.md`.
+- **Criteria (PROVED):** exact word-identity BFS for binary finite-state automata via signed state sections/parity; rigid-witness criterion; exact commutator abelianity certificate.
+- **Sweep counts (COMPT CERT):** raw `1,048,576=32^4`; canonical minimal-4 classes `7,276`; `7,062` proved nontrivial `Rist(1)` (272 local +6,790 exact witnesses; all 29 bireversible survive). Remaining `214`: `62` abelian; `29` bireversible (`Rist(1)=1` lit); six nonabelian bireversible identified with VF/VS published groups (2 F4,3 C2*C2*C2*C2,1 rank-2 lamplighter); `15` nonabelian bireversible open (four high-growth codes log2|G6|=48); `131` nonabelian non-bireversible open (3 non-level-transitive). No counterexample/new non-VF-non-VS certified; D-A′ open.
+- **Audit caveats:** Caponi thesis PDF inaccessible (Cloudflare403/meta only); 3-state calibration 195 vs194 convention discrepancy; finite quotients through level6 diagnostics only; Prop3.7/3.9 the trivial-freeness equivalence used only for binary finite-state.
+
+
+## 2026-12-20 Route D59 4-state finite-rigid Stage2 integration (audited)
+File: `docs/agent_routeD59_report.md`.
+- **D59-1 (PROVED):** D54-1 finite-normal exclusion needs only binary root action onto C2, finite generation, self-similarity, K0=K1=G (NO level-transitivity). Hence finite rigid + K_i=G ⇒ R_i=1 without level-transitivity.
+- **D59-2 (PROVED, proof corrected):** finite binary torsion is 2-power; if u^M (M even) fixes vertex v and section=u^r odd, u has infinite order. Correct proof via order divisibility; repeated-path formula in report corrected in ledger.
+- **D59-3/4 (PROVED certificates):** exact K_i=G via word identities; strict finite-level image proves proper K_i; Schreier-kernel exact identities prove finite group.
+- **Stage2 counts (COMPT CERT):** reproduced D58 7,276/7,062/214. On 7,062 rigid classes: 3,171 have infinite-order rigid witness (3,035 original+136 extra); 1,018 exact K_i=G with nontrivial rigid ⇒ infinite rigid; 160 proved finite groups (orders8–512, proper K_i); remaining 2,713 OPEN (435 finite-witness:242 proper+193 surj5; 2,278 unresolved:564 proper+1,714 surj5). D58 residual214: 44 finite groups orders4–16 trivial Rist(1), closing codes3423/4074/14719/15339; D58 open146→142 (15 birev+127 nonbirev).
+- **Audit:** D59-1 proof rechecked; root-action C2 holds for nontrivial minimal4; D59-2 conclusion valid but iteration proof corrected; finite-level diagnostics separated from exact certificates; no counterexample, D-A′ OPEN.
+
+
+## 2026-12-20 Route D60 ordered sweep Stage3 3-state ternary screen (audited)
+File: `docs/agent_routeD60_report.md`.
+- **Reusable criteria (PROVED):** D60-1 exact signed S3 word-identity BFS for ternary finite-state tree automata (full nonabelian S3 sequential permutation product; signed inverse rule; cap returns inconclusive only); D60-2 degree-3 rigid witness (root identity + two exact identity sections + third nontrivial ⇒ Rist(1)≠1); D60-3 exact commutator abelianity; D60-4 Schreier-kernel finite-group certificate and degree-independent K_i adapters.
+- **Enumeration (COMPUTATIONAL):** raw 3-state ternary invertible automata `162^3=4,251,528`; minimal-state raw counts k=1:118,098, k=2:303,750, k=3:3,829,680; full 72-symmetry orbit reduction gives raw 72-orbits 3,010/5,547/68,520 and minimized classes 3/141/59,963 (60,107 total). Stage3 analyzes all 59,963 minimal-3 classes.
+- **Stage3 partition (COMPT CERT/OPEN):** 44,630 proved nontrivial Rist(1) via exact witnesses; remaining 15,333 = 611 exact abelian (root C2 546, C3 65; outside T, positive VS) + 353 certified finite nonabelian (orders 6–216; total finite remainder 784 incl 431 abelian) + 14,369 OPEN (root C2 1,865, C3 2,360, S3 10,144; 128 bireversible). Correct bireversible (two-condition) total 197: 42 abelian, 27 finite nonabelian, 128 open, none rigid-eliminated. Binary Prop3.7/3.9 not transferred to ternary. Zero trivial minimal-3; 19,683 all-root-identity raw =638 raw orbits minimize to unique trivial 1-state.
+- **Audit:** reverse-adjacency capacity bug (3 vs max indegree 9) initially caused 263 false local eliminations; all reprocessed, final 54 valid local; one-sided bireversibility filter corrected 556→197; finite-cert buffer guarded; independent C/Python checks on 720 words, 2,334 witnesses, 7 finite certificates. Caps never proofs; level-4 finite cert failure not infiniteness. No counterexample; D-A′ OPEN.
+
+
+## 2026-12-20 Route D61 ordered sweep Stage4 2-state m-ary screen (audited)
+File: `docs/agent_routeD61_report.md`.
+- **Criteria (PROVED):** D61-1 signed S_m word-identity BFS for m-ary 2-state automata (full nonabelian product, inverse rule, cap inconclusive); D61-2 degree-m rigid witness (`m-1` exact identity sections); D61-3 one-commutator abelianity and Schreier-kernel finite cert; D61-4 minimal-2 iff root perms distinct, and 2-state activity dichotomy: every nonabelian 2-state m-ary group has exponential Sidki activity α(n)=m^n, so polynomial-activity eliminations reduce to cyclic/abelian.
+- **Exact enumeration (COMPUTATIONAL):** m=2 raw64/min2 32 →9 classes; m=3 raw2304/min2 1920 →141 classes (agrees with D60 minimal-size-2 count); m=4 raw147456/min2 141312 →2144 classes under 96 symmetries; minimal-1 classes 2/3/5 finite cyclic.
+- **Disjoint screen (COMPT CERT/OPEN):** m=2 rigid0/abelian6/finite0/open3; m=3 26/36/10/69; m=4 241/219/116/1568. Bireversible minimal-2 totals 2/12/78, rigid overlap0; open bireversible 0/2/19. Exact finite totals before disjoint 4/33/250; root-subgroup distributions recorded; all open classes exact nonabelian, no trivial state, capped searches inconclusive; no infinite/trivial-rigid claim. No counterexample; D-A′ OPEN.
+- **Audit/clarifications:** literature scope corrected (Woryna BIR_{2,3} infinite family changing-alphabet only; Reznykov semigroup growth; Klimann free semigroup≠free group). The 3 m=2 classes not closed by exact sieve are covered by the classical 2-state binary classification (six VF/VS groups), so m=2 has no genuine open family (mapping not computed). No binary Prop3.7/3.9 transfer to m≥3; per-state caps/levels recorded.
+
+
+## 2026-12-20 Route D62 D-A′ M1 quotient reduction and K_i diagnostics (audited)
+File: `docs/agent_routeD62_report.md`.
+- **D62-1 (PROVED):** binary level-transitive finite-state self-similar G with finite R_i. S=St_G(1), K_i=π_i(S), N_i=π_i(R_i) (opposite indexing: θ(R0)=N0×1, θ(R1)=1×N1), F=R0R1 finite normal order r^2; Q:=S/F≅K0/N0≅K1/N1; G VF iff Q VF, G VS iff Q VS. If Q finite then G finite and [G:K_i]=2|R_{1-i}|. K_i=G ⇒ F=1 by D59-1 and recovers M2. Proof check: S embeds subdirectly into K0×K1; Goursat fiber product; finite-by-free extension splits over finite-index free subgroup.
+- **D62-2 (PROVED reductions; OPEN residual):** finite-index proper K_i: just-infinite ⇒ R_i=1; trivial rigid ⇒ S≅K_i≅Q and subcases K_i=S, K_i≠S with m=2 (Bellaterra pattern), m>2 (finite-index self-copy or two-index pattern); normal-chain condition exactly stated (van Limbeek needs infinite ambient-normal chain of finite-index self-copies); nontrivial rigid quotient G/F is abstract and loses tree action. Residual M1 obstructions: quotient-extraction Q VF/VS, normal-chain, K_i not≤S, infinite-index K_i, nontrivial finite rigid outside just-infinite.
+- **D62-3 (PROVED):** e_n=[G_n:K_{i,n}]=[G:K_i St_G(n)], e_n|m and nondecreasing; strict finite-level image proves K_i<G, surjectivity only diagnostic.
+- **Exact ternary diagnostics (COMPT CERT):** 69 D61 open minimal-2 classes (207 branches): 126 exact K_i=G, 69 exact K_i<G (L2 indices2/4/6), 12 unresolved; class split 34 all-equal/19 all-proper/4 all-open(1547,1657,1739,1851)/12 mixed. 128 D60 open bireversible (384 branches): 207 exact proper (174 L2,29 L3,4 L4 index2), 0 exact equal, 177 unresolved; after bounded L4 69 all-proper+59 all-open. Calibrations Bellaterra proper index2, lamplighter K_i=G, finite proper-K. No counterexample; no tested class certified finite-rigid or non-VF/non-VS.
+- **Audit corrections:** authorship corrected (Grigorchuk–Leemann–Nagnibeda arXiv:2006.16121; Francoeur–Leemann hal-03058573/arXiv:2011.13310); branch/SIP/structure-lattice theorems do not apply to infinite finite-rigid groups; binary reduction not transferred to ternary; caps inconclusive; level-4 sampling bounded.
+
+
+## 2026-12-20 Route D63 scale-invariant counterexample REFUTES D-A′ (audited)
+File: `docs/agent_routeD63_report.md`.
+- **Counterexample (PROVED):** `G=B(2,Z)⋉Z²`, `B(2,Z)={[[a,2c],[d,e]]∈GL₂(Z)}` (index3 in GL₂(Z)), with the Nekrashevych–Sidki binary coset-tree action (H=(2Z×Z)⋊B, virtual endomorphism f(w,b)=(Aw,θ(b)) with A=[[0,1],[1/2,0]], θ(b)=[[e,2d],[c,a]]). G is f.g. (6 generators), finite-state (independently verified closed 19-state section set; N–S 2004 theorem), faithful, all-level transitive (`V_{2k}=2^k Z²`, `V_{2k+1}=2^{k+1}Z×2^k Z`, `[Z²:V_n]=2^n`), and all discrete vertex rigid stabilizers trivial (`St_G(1)=H`, both section maps isomorphisms). G contains Z² so non-VF; contains B (virtually free non-elementary with free F₂) so non-VS. Thus **D-A′ REFUTED** even binary finite-state level-transitive/trivial-rigid/M2. 4-ary sibling GL₂(Z)⋉Z² has 15-state closure and trivial rigid stabilizers.
+- **T not refuted:** projection to linear part sends G-conjugacy of `(0,b)` to B-conjugacy; B virtually free non-elementary has exponential conjugacy growth (D3), so G has exponential conjugacy growth. D-C unaffected.
+- **D62/M2 consequence:** example has `K_i=G,R_i=1,Q=S≅G` (M2 not proper-K M1). D62-1 remains valid. Natural θ-chain: `θ(G)=H` normal index2, `θ²(G)=(2Z)²⋊B` is NOT normal (conjugate by translation e1 and l exits), and `∩θ^n(G)={0}×B` is infinite. Corrects D54-2 wording: scale-invariance/R=1/K_i=G do not imply finite intersection of the natural θ-chain; finite-intersection and ambient-normality of all terms must be checked. NP scale-invariant chain uses non-normal generic-ray stabilizers.
+- **Other NP families:** F wr Z and BS(1,m) are VS; affine A⋉Z^d with non-VS A is refuting class. Five D58 open bireversible 4-state classes 16307/24429/48018/53722/56140 have exact strict level-3/4 index-2 K_i (COMPT; group type open).
+- **Audit:** checked source N–S/Brunner–Sidki statements (arXiv:1710.04745 §4), re-derived/verified 19-state closure, transitivity, rigid triviality, VF/VS non-membership, and exponential-class projection. No circularity; D-A′ withdrawn, replacement gate OPEN.
+
+
+## 2026-12-20 Route D64 linear/affine repair and gate D-E (audited)
+File: `docs/agent_routeD64_report.md`.
+- **Literature verified:** BCLM arXiv:1106.4773 / Math Proc Cambridge Philos Soc 154 (2013) 261–277: f.g. linear non-VN groups have uniform exponential conjugacy growth; Thm1.2 uniform χ-separation rate c(d) for non-VS; Cor1.3 trichotomy. BC arXiv:1011.2987: VS non-VN exponential classes. Guba–Sapir background. N–P Cor1.2(3) f.g. quantifier caveat recorded.
+- **D64-1..4 PROVED:** faithful affine linearization `(v,A)↦[[A,v],[0,1]]`; quotient transfer D64-2; metric/finite-index transfer D64-3; `A⋉Z^d` VN iff A virtually unipotent.
+- **D64-5 (PROVED UNDER LIT HYP):** every f.g. `G=A⋉Z^d` with `A≤GL_d(Z)` is virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth. Direct proof via linear embedding + BCLM Thm1.1; split non-VS (Thm1.2 χ) vs VS non-VN (BC). Important subtle case A VN not virtually unipotent (`diag(2,1)`) still G VS non-VN exp classes.
+- **D64-6 applications:** D63 `B(2,Z)⋉Z²` both actions, `GL2(Z)⋉Z²`, all f.g. N–P Cor1.2 examples (`F wr Z`, `BS(1,m)`, `A⋉Z^d`) polynomial or exponential classes; affine D-A′ counterexample class harmless for T.
+- **Gate D-E (replacement for D-A′; OPEN/GOAL):** finite-rigid exponential finite-state groups exit via (i) non-VS linear representation/quotient (BCLM+D64-2), (ii) VS (BC/D4), (iii) VF non-elementary (D3), or residual (iv) genuinely non-linear non-VF/non-VS; no certified finite-state example in (iv), sweep classes candidate only. T remains OPEN.
+
+---
+
 # FILE: docs/atlas_discovery.md
 
 ---
@@ -62260,6 +65479,7 @@ File: `docs/agent_routeD57_report.md`.
 - `data/`, `scripts/`, `output/`, `docs/` created at the working-directory root.
 - Original database backed up to `atlas_backup/atlas.sqlite` before any write; new tables and notes are recorded in `docs/atlas_writeback.md`.
 
+---
 
 # FILE: docs/atlas_notes_summary.md
 
@@ -62455,6 +65675,7 @@ note states it).  No guessing.
   `THEORY_NOTES.md` are a different framework from the prompt's
   $(k_1, k_2^\theta, k_3)$ axes; no existing tables or notes are overwritten.
 
+---
 
 # FILE: docs/atlas_schema.md
 
@@ -62750,6 +65971,7 @@ sha256: `192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555`
 - `relation` has 5 `alias` and 305 `letter_symmetry` construction relations.
 - `meta` has 61 key/value free-text notes; `info` notes and markdown files provide the structural/branch statements used for evidence-only labels.
 
+---
 
 # FILE: docs/atlas_writeback.md
 
@@ -62850,6 +66072,7 @@ CREATE TABLE framework_notes (
         );
 ```
 
+---
 
 # FILE: docs/atlas_writeback_entropy_gap.md
 
@@ -62864,6 +66087,7 @@ CREATE TABLE framework_notes (
 - Existing tables verified unchanged: 47; meta intact: True; framework_notes intact: True.
 - New framework_notes entry: `entropy-gap-obstruction-v1.0`.
 
+---
 
 # FILE: docs/atlas_writeback_extrapolation.md
 
@@ -62919,6 +66143,7 @@ CREATE TABLE extrapolation_direction_groups (
         );
 ```
 
+---
 
 # FILE: docs/atlas_writeback_osin_layer.md
 
@@ -62933,6 +66158,7 @@ CREATE TABLE extrapolation_direction_groups (
 - Tables: {'osin_layer_candidates': 79, 'osin_ansatz_extrapolation': 6}
 - Existing tables verified unchanged: 45; meta intact: True; framework_notes intact: True.
 
+---
 
 # FILE: docs/atlas_writeback_proper_quotient_witness_correction.md
 
@@ -62947,6 +66173,7 @@ CREATE TABLE extrapolation_direction_groups (
 - Existing tables verified unchanged: 47; meta intact: True; framework_notes intact: True.
 - New framework_notes entry: `quotient-witness-audit-correction-v1.0`.
 
+---
 
 # FILE: docs/atlas_writeback_q_distortion.md
 
@@ -62963,6 +66190,7 @@ CREATE TABLE extrapolation_direction_groups (
 - No existing atlas record/table/note was modified; additions only.
 
 
+---
 
 # FILE: docs/atlas_writeback_quotient_witness.md
 
@@ -62977,6 +66205,7 @@ CREATE TABLE extrapolation_direction_groups (
 - Existing tables verified unchanged: 47; meta intact: True; framework_notes intact: True.
 - New framework_notes entry: `quotient-witness-strategy-v1.0`.
 
+---
 
 # FILE: docs/atlas_writeback_seeds.md
 
@@ -63014,6 +66243,7 @@ Ingested seeds are new explicit constructions recorded in seed_registry; they ar
 not renamed or injected into the original presentation, level or growth tables.
 Existing atlas records are never modified.
 
+---
 
 # FILE: docs/atlas_writeback_v2.md
 
@@ -63126,6 +66356,7 @@ CREATE TABLE pilot_generator_verification (
         );
 ```
 
+---
 
 # FILE: docs/ball_affine_orbit_incidence_audit.md
 
@@ -63229,6 +66460,7 @@ now conjugated back by the tracked conjugator before applying `h^{-1}`;
 this changed longrun_03's `T_h`-coset bound from the previously reported
 26 to **22** (still >17) and leaves all conclusions valid.
 
+---
 
 # FILE: docs/boundary_extrapolation_results.md
 
@@ -63273,6 +66505,7 @@ Files: `output/boundary_extrapolation_results.json/.csv`,
 `data/boundary_extrapolation_results.json`,
 `data/boundary_extrapolation_live.json`.
 
+---
 
 # FILE: docs/branching_subgroup_audit.md
 
@@ -63320,6 +66553,7 @@ K³ fits in B8. The direct finite-level Fink multiset route therefore does
 not certify `E_cl(B_8) ≥ 17`; the cohomological/split-extension formula and
 ball-support interaction are the stronger algebraic handles.
 
+---
 
 # FILE: docs/counterexample_engineering.md
 
@@ -63884,6 +67118,7 @@ Atlas/census check on the 70 stage1 exact cores
 `L_2 cap J_2`; in 70/70 `order2>order1`, `order3>order2`, and exact
 `E_cl(B8)` lies in 27..256.
 
+---
 
 # FILE: docs/counterexample_extrapolation.md
 
@@ -64010,6 +67245,7 @@ nice 19 reserving two cores) reran successfully in 46.9 s:
 Files: `output/smart_large_sa_results.json/.csv`,
 `data/smart_large_sa_results.json`, `data/smart_large_sa_live.json`.
 
+---
 
 # FILE: docs/cross_route_transfer_matrix.md
 
@@ -64039,6 +67275,13 @@ Every proved lemma/criterion should be checked for reuse across all routes/gates
 | **D55 binary-a3 section/Goursat obstructions and 4-block matched-cost lifting** | `L=ψ(St(1))` subdirect, `G'×G'⊄L`, `H×H≤L`; natural `K=<<V>>` fails regular branching; b has exact blocks `q0..q3` with one-section 4-cycle giving all-pairs q=2 one-step lifts for every k; collision `q1q2²q1=q2q1²q2`; cc lacks 4-cycle; IDs 2423/866 | U3 binary a3; D-C′/Route B/C/D | General reusable tests: (i) finite-level non-containment of `G'×G'` rules out abelianization-code section lifts (D53-3 contrast); (ii) level-4 size obstruction refutes regular branching from finite-level normal generation; (iii) one-sided root-swap block transducers give matched-cost q=2 lifting templates with mixed-alphabet iterability as the exact obstruction; classification IDs give exact testbeds for Route A/B/C. |
 | **D56 class-level q=3 invariant / K-collapse / free-product entropy obstruction** | Root-fixing parent class multiset + L-conjugator condition; `K_n`-distinctness safe; Hanoi `R=Σ|s_i|_H+2c`, GS3 syllable bound; `bababa` class diagonal length6; finite cyclic L=8 seed collapses under `K` and H2 conjugacy; Perron λ<1.70 gives generic triple fraction O(0.60939^L L³)→0 in c=0 free-product model | U2 GS3/Hanoi; D-C′; Route B/C/D | Reusable audit template for any class-level lifting count: count child class multisets but enforce K-distinctness and conjugator-code constraints; cyclic/free-product class graphs can overcount. Finite-state parent-language entropy paired with 2^L supply gives quantitative distortion obstruction for matched-cost protocols; extends to Route B shell/C lifts. Sparse iterative families and c>0 remain open. |
 | **D57 generalized Basilica exact section code / finite-index reductions** | Bas_2(O_m^d): root degree m, `ψ(St(1))` full preimage of `[u_k]_{1,j}` independent of k code in `G^ab=Z^{2d}`, rank d(m+1) saturated; `K^m≤ψ(K)⇒[K]=0`; finite-index class transfer and `N↪Q_0^r` quotient-core reduction; `C^m≤ψ(N)` reservoir; K_n counts and two-phase budget | U1 Bas_2(O_2²); finite-index methods; Route A/B/C/D | Validity of section tuples in Bas_2(O_m^d) is pure abelianization, so segment/tail positive-word obstructions are distortion-only; no finite-index subgroup can be regularly branch over itself; core/embedding and one-sided branch-reservoir templates transfer to any weakly regular branch over G' with D52 quotient theorem. Multi-phase budget check shows single above-critical phase insufficient; K-distinctness/finite-quotient collapse must be tracked in all class counts. |
+| **D58 4-state binary sweep criteria and trivial-Rist(1) reductions** | Exact signed-section parity word-identity BFS (binary and d-ary product-permutation variant), rigid-witness criterion, commutator abelianity certificate, symmetry/minimization + bireversible screen; 7,276 minimal-4 classes, 7,062 nontrivial Rist(1), 62 abelian, 29 bireversible (6 VF/VS,15 open), 131 non-bireversible open | D-A′ / ordered (n,m) sweep Stage1; reusable finite-state screen | Exact word-identity/rigid-witness/abelianity criteria transfer to every finite-state screen (Routes A/B/C/D, U2/U3, F8/G3). Important scope: essential-freeness Prop3.7/3.9 binary finite-state only; finite quotient data diagnostic; Caponi data inaccessible; 146 open 4-state classes isolated rather than falsely closed. Ordered plan: Stage2 4-state finite-rigid, Stage3 3-state ternary, Stage4 2-state m-ary/bounded activity, Stage5 structural gates. |
+| **D64 linear/affine class repair and gate D-E** | BCLM Thm1.1/1.2 + BC: every f.g. affine `A⋉Z^d` (`A≤GL_d(Z)`) is VN/polynomial or exponential-class; D64-2 quotient transfer `c_G≥c_Q`; D64-3 metric transfer; D64-4 VN iff A virtually unipotent; D-A′ affine counterexample class and all N–P Cor1.2 f.g. examples harmless; Gate D-E exits i–iii proved, residual nonlinear non-VF/non-VS open | Route D finite-rigid replacement; universal sieve A–D | Quotient transfer D64-2: any f.g. group with exponential-class quotient is done; T-candidate must have all quotients class-subexponential. BCLM linearity criterion disqualifies any group with non-VS linear representation/quotient (rate c(d)). D64-4 splits scale-invariant affine growth by virtual unipotence. D-E residual is exact finite-rigid frontier; exit iii uses D3. |
+| **D63 affine scale-invariant counterexample — D-A′ REFUTED** | `G=B(2,Z)⋉Z²` with Nekrashevych–Sidki binary action: finite-state 19-state, faithful, all-level transitive, trivial discrete rigid stabilizers, non-VF (Z²), non-VS (B virtually free non-elementary); 4-ary GL₂(Z)⋉Z² 15-state sibling; exponential conjugacy growth via projection to B; θ²(G) nonnormal, ∩θ^n(G)=B infinite; five D58 bivev classes exact proper K_i L3/4 | D-A′ (REFUTED; Route D replacement gate); scale-invariant/M1 diagnostics; all routes | Shows finite-state/level-transitive/small-state-rigid screens cannot assume VF/VS: any D-A′ invocation must be withdrawn. New testbed warns T remains consistent because linear quotient supplies exponential classes; replacement criterion should class-rule affine/scale-invariant finite-rigid groups via virtually-free quotient. D54-2 normal-chain finite-intersection must be explicit. D62-1 quotient reduction intact. |
+| **D62 M1 rigid quotient reduction / K_i index sieve** | D62-1 binary finite-rigid G: F=R0R1 finite normal, Q=S/F≅K_i/N_i, G VF/VS iff Q VF/VS; finite Q⇒G finite, [G:K_i]=2|R_{1-i}|; K_i=G⇒F=1 recovers M2. D62-2 finite-index proper-K subcases/self-copy/normal-chain obstruction. D62-3 e_n=[G_n:K_{i,n}]|[G:K_i] nondecreasing; strict finite-level image proves proper K_i; branch/SIP theorems inapplicable to finite-rigid non-branch groups | D-A′ M1/M2; Stage5; reusable quotient-extraction and K_i sieve | Quotient-extraction test transfers to any binary finite-rigid group/quotient strategy; K_i index sieve and exact membership diagnostics transfer to all finite-state screens. Abstract quotient Q lacks inherited self-similar action—do not reapply D54-1/branch/SIP. Authors corrected (Grigorchuk–Leemann–Nagnibeda; Francoeur–Leemann). Open codes 1402, 6694/15496 etc are sharp M1 testbeds. |
+| **D61 2-state m-ary exact screen and activity dichotomy** | D61-1 signed S_m word-identity BFS; D61-2 degree-m rigid witness (`m-1` identity sections); D61-3 commutator abelianity + Schreier finite cert; D61-4 minimal-2 iff π0≠π1 and every nonabelian 2-state m-ary group has exponential activity α(n)=m^n; m=2/3/4 minimal-2 classes 9/141/2144; disjoint rigid/abelian/finite/open 0/6/0/3, 26/36/10/69, 241/219/116/1568; birev 2/12/78 (open 0/2/19) | D-A′ / ordered sweep Stage4; universal finite-state sieve and Stage5 | Exact criteria and activity dichotomy transfer to Stage5/all screens: Sidki polynomial-activity theorems add nothing beyond cyclic/abelian for 2-state classes. Scope warnings: Woryna BIR_{2,3} infinite-family result changing-alphabet; Reznykov/semigroup activity not group growth; Klimann free semigroup ≠ free group; no binary Prop3.7/3.9 for m≥3. D61 open codes (69+1568) add exact testbeds; m=2' 3 computational survivors closed by classical six-group binary classification. |
+| **D60 degree-d exact screen criteria and ternary Stage3 sweep** | D60-1 exact signed S_d word-identity BFS (full nonabelian S_d product; inverse rule; cap inconclusive); D60-2 degree-d `(d-1)`-identity-section rigid witness; D60-3 commutator abelianity; D60-4 Schreier-kernel finite-group certificate and degree-independent K_i adapters; raw ternary 4,251,528 → 59,963 minimal-3 classes; 44,630 Rist(1), 611 abelian, 353 finite nonabelian, 14,369 open (128 bireversible) | D-A′ / ordered sweep Stage3; universal finite-state sieve | D60-1–4 replace binary parity in every Stage4/Stage5 and general route screen; root permutations nonabelian for d≥3. Nonbinary caution: binary Prop3.7/3.9 do not transfer; bireversible ternary not proved trivial-rigid. Engineering warning: reverse-adjacency indegree bound is `d|Q|` not `|Q|` (caused false local eliminations when undersized); bireversible requires both forward transition bijection and combined map bijection. Ternary 14,369 open codes are exact D-A′ testbeds alongside 4-state 2,713+142. |
+| **D59 finite-rigid Stage2 criteria and exact certificates** | D59-1 finite-normal exclusion without level-transitivity (root action onto C2, K_i=G); D59-2 order-divisibility/infinite-order and nonfixed-counterexample tests; D59-3 exact K_i=G word identities and strict finite-level image for proper K_i; D59-4 Schreier-kernel exact finite-group certificates; Stage2 4-state: 3,171 infinite rigid, 1,018 K_i=G, 160 finite groups, 2,713 open; D58 residual 214→44 finite, 4 codes closed | D-A′ / ordered 4-state sweep Stage2; reusable finite-state screen | Word-identity/K_i/order certificates transfer to every finite-state rigid-stabilizer screen (Route A/B/C/D, U1–U3, F8/G3). D59-1 removes level-transitivity from all binary K_i=G arguments; keep fixed-vertex condition in D59-2 and finite-level surjectivity diagnostic. Ordered sweep next: Stage3 3-state ternary; within 4-state resolve 2,713 Stage2 and 142 D58 open classes. |
 | **A36/A37/A31 derived-length exact results** | binary a3 `ell(G_n)≥1+⌊n/2⌋`; Basilica `ell(B_n)=⌈2n/3⌉`, `δ_B=⌊3k/2⌋+1`; WB-R projection | Route A-O3/A-O4 refutation | Exact D′-NF/derived-length benchmarks constrain Route B/C tower densities/rates (e.g. kernel order/derived growth) and U2/U3 classification; D′-NF alone cannot imply S′-NF (Basilica witness). |
 | **G1p/G1r/G1s F8/H8 results** | universal F8 refuted; delayed-kernel H8 lifts; cyclic-section invariant; root-kernel/girth constraints | F8 repair | Root-kernel length/girth and cyclic-section invariants cross-link to Route B kernel girth and Route A/D finite-state classification; H8 conditions may constrain small-state automata families in U3. |
 
@@ -64051,6 +67294,7 @@ Every proved lemma/criterion should be checked for reuse across all routes/gates
 2. After every new lemma, record at least one cross-route implication or explicit reason it is route-local.
 3. Never pursue a family variant unless it tests/extends a matrix row; mark fully resolved families closed.
 
+---
 
 # FILE: docs/cross_study_analysis.md
 
@@ -64210,6 +67454,7 @@ Supplementary profile-space direction proposal (low-margin vs high-margin ball r
 - Outputs: `output/seed_registry_v2.{csv,json}`, `output/seed_cloud_v2.{csv,json}`, `output/seed_cloud_*_v2.{csv,json}`, `output/seed_validation_report.json`, `output/cross_study_profiles_metrics.{csv,json}`, `output/cross_study_correlations.{csv,json}`, `output/class_regime_profile_stats.{csv,json}`, `output/prior_candidates_profiles.{csv,json}`, `output/candidate_aim_ranking.{csv,json}`, `output/candidate_direction_proposal.json`.
 - Atlas write-back: status **success**; tables seed_registry=46, seed_cloud=601, cross_study_profiles=564, class_regime_profile_stats=11, prior_candidates_profiles=14, candidate_aim_ranking=112, candidate_direction_proposal=1; backup `atlas_backup/atlas.sqlite` (sha256 `192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555`); modified sha256 `bc6d6c20d8685072a1902732b7f9bc9a31d5a37b23b6249f1f445ea314cd9b22`; existing tables verified unchanged: 40. Details: `docs/atlas_writeback_seeds.md`.
 
+---
 
 # FILE: docs/definitions.md
 
@@ -64406,6 +67651,7 @@ symplectic/algebraic structure is claimed.  Effective geometry consists of:
   represented separately and excluded from the 2-axis cloud, not silently
   dropped or converted.
 
+---
 
 # FILE: docs/entropy_gap_literature_analysis.md
 
@@ -64469,6 +67715,7 @@ finite-level conjecture; to make it analytic one must prove a self-similar
 section/activity lower bound on conjugacy splitting or restrict to powerful
 quotients where the |G|^{1/d} bound applies.
 
+---
 
 # FILE: docs/environment.md
 
@@ -64529,6 +67776,7 @@ formulas; plots use deterministic jitter; timestamps appear only in
 `data/profiles_full.json` computed_at fields, DB `computed_at`/`created_at`,
 and `docs/atlas_writeback.md` / `docs/results.md` generation times.
 
+---
 
 # FILE: docs/expert_route_agreement.md
 
@@ -64623,6 +67871,7 @@ central layer, impose length<=8 relator equations, then compute recursive
 wreath-type plus subgroup-conjugator classes on the B_8 lifts. Next do
 q=9 and q=5, then noncentral/odd derived kernels and inversion branches.
 
+---
 
 # FILE: docs/extrapolation_results.md
 
@@ -64684,6 +67933,7 @@ This is a **computable affine step in the effective profile coordinates**, not a
 - Data: `data/extrapolation_directions_full.json`, `data/extrapolation_direction_verification.json`.
 - Atlas write-back: status **success**; tables extrapolation_directions=2, extrapolation_direction_groups=2; backup `atlas_backup/atlas.sqlite` (sha256 `192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555`); modified sha256 `26e11622681c734aab6cd8ece75b1349c03ab5b7b10fee4e9584457f2a660f01`; existing tables verified unchanged: 42. Details: `docs/atlas_writeback_extrapolation.md`.
 
+---
 
 # FILE: docs/four_axis_framework.md
 
@@ -64849,6 +68099,7 @@ group-isomorphism decision procedure for infinite groups. A kept seed is
 "novel under canonical reduced automaton + level-profile + k1_v2 invariants",
 and the filter report records all matches/drops explicitly.
 
+---
 
 # FILE: docs/four_axis_long_run_results.md
 
@@ -64913,6 +68164,7 @@ report_seeds.py` completed. Registry: 8 initial + 4 new = 12 seeds; seed cloud:
 existing 37 tables unchanged; original backup hash verified unchanged.
 Modified atlas sha256: `ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77b62204fa`.
 
+---
 
 # FILE: docs/framework.md
 
@@ -64986,6 +68238,7 @@ Modified atlas sha256: `ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77
   never unique recovery.  Only the generative-parameter seed table is
   produced; the operator R(p,d) is left for a later task.
 
+---
 
 # FILE: docs/full_proof_architecture.md
 
@@ -65216,6 +68469,7 @@ The empirical atlas/census corpus (all 70 stage1 exact cores satisfy
 small-core census/Corners A,B,C) is consistent with this normal form
 and shows no counterexample survives.
 
+---
 
 # FILE: docs/geometric_group_audit.md
 
@@ -65277,6 +68531,7 @@ No published result directly yields the finite-level bound; the section
 recursion of Fink/Brieussel remains the most promising geometric-group-
 theory import.
 
+---
 
 # FILE: docs/higher_state_synthetic_results.md
 
@@ -65315,6 +68570,7 @@ Screen: Myhill-Nerode k1_v2>=3, C-core levels 1-3 (order cap12000);
 Files: `output/higher_state_synthetic_results.json`,
 `data/higher_state_synthetic_results.json`.
 
+---
 
 # FILE: docs/lemma13_generic_audit.md
 
@@ -65369,6 +68625,7 @@ The caveat remains: these per-example bounds still use exact class data to
 compute `qmax`/single-coset hits; the open problem is deriving `t_z` and
 `qmax` a priori from the ball/automaton structure.
 
+---
 
 # FILE: docs/lemma_audit_2026-12-16.md
 
@@ -67120,6 +70377,49 @@ hypotheses).
 - **D57-3/4 checked:** K-invariant uses full cycle products (D41 compliant); counts/exponents labeled finite/computational; exact two-phase chain budget arithmetic `2.205<3.25` correct; one-rep zero-edge not claimed as obstruction. D51 raw 14-class family collapses to 5 K/G4 values; correction logged. No invalidating error; U1 OPEN.
 
 
+## Audit addendum 2026-12-20: Route D58
+- **D58-1/2/3 checked:** signed-section parity BFS terminates and decides identity on binary tree; rigid-witness criterion valid; exact commutator abelianity certificate valid. No overclaim from caps (aborted/inconclusive only).
+- **Sweep logic:** 96 symmetry transformations (state/alphabet/inversion) preserve generated group up to isomorphism/same subgroup; bisimulation minimization removes duplicate tree actions; coverage claim sound. `7,062` eliminations prove `Rist(1)≠1` via exact witnesses; 62 abelian exact; 29 bireversible use binary finite-state literature only. 214 breakdown consistent.
+- **Caveats:** Caponi PDF inaccessible (not used); 3-state 195 vs194 convention discrepancy; finite level≤6 data diagnostic only; 15+131 remain open. No invalidating error; D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D59
+- **D59-1 checked:** D54-1 proof uses root action onto C2 + K0=K1=G + finite generation + self-similarity; no level-transitivity. Root action C2 applies to nontrivial minimal-4 automata. Valid.
+- **D59-2 checked:** infinite-order criterion conclusion valid; repeated-path formula wrong, corrected via order divisibility (M even ⇒ ord(u^M)≤T/2 vs ord(u^r)=T). Nonfixed equality counterexample valid; fixed-vertex requirement retained.
+- **D59-3/4 checked:** strict finite-level image proves proper K_i; exact word-identity membership proves equality; Schreier-kernel exact identities prove finiteness. Finite-level surjectivity kept diagnostic.
+- **Stage2 counts:** output reproduces D58; 3,171 infinite witnesses, 1,018 K_i=G eliminations, 160+44 finite groups; 2,713+142 open. No counterexample. Caponi still inaccessible; no invalidating error beyond corrected infinite-order proof.
+
+
+## Audit addendum 2026-12-20: Route D60 (ternary Stage3)
+- **D60-1 checked:** S3 signed inverse formula `(-q)|_a=-(q|_{\pi_q^{-1}(a)})`, sequential nonabelian root permutation product, BFS section recursion and cap-as-inconclusive all sound. D60-2 rigid witness (two exact identity sections in degree3) valid. D60-3 pairwise commutators valid. D60-4 Schreier-kernel finite certificate valid; finite-cert failure only diagnostic, not infiniteness.
+- **Scale/scope checked:** `162^3=4,251,528`; raw/minimal counts sum correctly; 72 symmetries valid; minimized classes 3/141/59,963; disjoint partition sums 44,630+611+353+14,369=59,963; bireversible 42+27+128=197; root counts sum 14,369.
+- **Corrections verified in report:** reverse-adjacency overflow fixed (capacity max indegree `d|Q|=9`); 263 false local eliminations reprocessed, final 54 valid; bireversible convention corrected 556→197; independent checks 0 failures. **Cautions:** ternary bireversible does NOT imply trivial Rist(1) by binary Prop3.7/3.9; no binary-to-ternary transfer; open remainder not proved infinite or trivial-rigid. No counterexample; general D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D61 (Stage4 2-state m-ary)
+- **D61-1–4 checked:** signed S_m word-identity BFS/section recursion correct; degree-m rigid witness requires m-1 exact identity sections (valid); one-commutator abelianity and Schreier-kernel finite cert valid; minimal-2 iff root permutations distinct, and if both states nontrivial every section of every vertex is a state, giving α(n)=m^n (dichotomy valid). If one state trivial, group cyclic/abelian.
+- **Counts checked:** raw/min2 counts 64/32, 2304/1920, 147456/141312 correct; canonical 9/141/2144; disjoint sums 0+6+0+3=9, 26+36+10+69=141, 241+219+116+1568=2144; bireversible 2/12/78 splits consistent; open root-group counts sum correctly.
+- **Audit clarification:** D61 leaves 3 m=2 classes computationally open, but classical 2-state binary classification covers all 2-state binary automata by the six groups (trivial,C2,C2^2,Z,D∞,C2 wr Z), all VF/VS; hence m=2 is closed under literature hypotheses (mapping not done). Literature scopes corrected (Woryna changing alphabet; Reznykov semigroup; Klimann free semigroup). Caps/levels diagnostic; no counterexample; D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D62 (D-A′ M1 reduction)
+- **D62-1 checked:** θ:S↪K0×K1 subdirect; kerπ0=R1, kerπ1=R0; N0=π0(R0), N1=π1(R1); θ(R0R1)=N0×N1; S/(R0R1)≅Q; root swap makes F=R0R1 normal of order r²; VF/VS equivalence via finite kernel/extension and finite-by-free splitting; finite index formula [G:K_i]=2|R_{1-i}| correct. K_i=G⇒F=1 via D59-1 valid.
+- **D62-2/3 checked:** finite-index proper-K subcase analysis correct; Bellaterra m=2 pattern; van Limbeek normal-chain condition correctly restricted; e_n formula/divisibility/monotonicity valid.
+- **Diagnostics/calibration checked:** 207=126+69+12 and 384=207+177 counts consistent; class splits sum; exact membership vs finite-level strict image separated; caps inconclusive; no binary theorem transfer to ternary. **Bibliographic corrections:** Grigorchuk–Leemann–Nagnibeda arXiv:2006.16121; Francoeur–Leemann HAL hal-03058573/arXiv:2011.13310; branch/SIP/structure-lattice hypotheses fail for infinite finite-rigid M1 groups. No counterexample; M1/D-A′ OPEN.
+
+
+## Audit addendum 2026-12-20: Route D63 — D-A′ REFUTED
+- **Counterexample audited:** `G=B(2,Z)⋉Z²` (B upper-right entry even, index3 in GL₂(Z)) with Nekrashevych–Sidki binary action. Independently verified the 19-state section closure under the report's formula; N–S/Brunner–Sidki theorem (arXiv:1710.04745 §4; N–S 2004) establishes faithful finite-state transitive binary-tree action. All-level transitivity lattice proof `V_{2k}=2^kZ²`, `V_{2k+1}=2^{k+1}Z×2^kZ`, index 2^n is correct. `St_G(1)=H` and both section maps are isomorphisms, so all discrete rigid stabilizers are trivial (exact, not finite-level). Contains Z² (non-VF) and virtually-free-non-elementary B (non-VS). Therefore D-A′ false even in the binary finite-state level-transitive trivial-rigid case; 4-ary sibling valid.
+- **T not refuted:** projection to B sends conjugacy to B-conjugacy; B has exponential conjugacy growth (D3), so G does. D54-2 finite-intersection caveat: natural θ²(G) nonnormal and intersection {0}×B infinite; verified algebra. D62-1 intact; example in M2 not M1.
+- **Scope/audit:** source N–S theorem and NP Theorem1.1/Cor1.2 checked; F wr Z/BS(1,m) VS; arbitrary A affine may not be finite-state but B(2,Z) is. Five D58 bireversible classes exact proper K_i levels3/4 computational only. **Outcome:** D-A′ gate WITHDRAWN/REFUTED; Route D package needs replacement class-exponential gate; T remains OPEN.
+
+
+## Audit addendum 2026-12-20: Route D64 affine/linear repair
+- **D64-1–4 checked:** affine embedding faithful/multiplicative; quotient transfer lifts words with no splitting; metric transfer exact; VN iff A virtually unipotent proof uses Kolchin + nilpotent action and converse iterated commutators on finite-index lattice—valid (finite A has trivial unipotent finite-index subgroup).
+- **D64-5 checked:** BCLM Thm1.1 applies to f.g. linear non-VN groups (finite-generation in standing setup/Cor1.3); non-VS χ-separation gives conjugacy classes since GL-conjugate elements have equal characteristic polynomials; VS non-VN uses BC because χ is only polynomial there. Subtle A=⟨diag(2,1)⟩ case G VS non-VN covered by BC, not projection to A. **D64-6:** all N–P f.g. Cor1.2 examples are polynomial or class-exponential; N–P Cor1.2(3) non-f.g. quantifier caveat noted. **D-E:** exits i–iii proved, residual open, no known finite-state example certified; D-A′ not restored. No counterexample to T; T OPEN.
+
+---
+
 # FILE: docs/level_state_reduction_audit.md
 
 ---
@@ -67177,6 +70477,7 @@ Revised empirical threshold: exact unsaturated survivors have `g3≤3`;
 stage1-proxy records have `g3≤4`; every tested exact `g3=4` core already
 has `E_cl≥17`.
 
+---
 
 # FILE: docs/long_run.md
 
@@ -67337,6 +70638,7 @@ crash left `data/seed_batch_longrun_raw.json` without a newer filtered batch.
 Reports: `data/post_run_filter_report.json`,
 `output/post_run_filter_report.json`.
 
+---
 
 # FILE: docs/no_automata_survives_dashboard.md
 
@@ -67596,6 +70898,13 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
 - Latest reduction (2026-12-20): **Route D55 (U3 binary a3)** exact section-image/Goursat obstructions (`L` subdirect, `G'×G'⊄L`, `H×H≤L`); natural branching refuted (`K=<<V>>` fails level4); exact 4-block one-step matched-cost q=2 pair lifting for `b` (iterability/open mixed-alphabet clique); `cc` no 4-cycle; classification b=4421~2423, cc=1554~866 in arXiv:0803.3555. U3 type/conjugacy growth OPEN.
 - Latest reduction (2026-12-20): **Route D56 (U2 class-level q=3)** root-fixing class invariant + L-conjugator constraint; Hanoi `R=Σ|s_i|+2c` and GS3 syllable bounds; class diagonal witness `bababa` beats exact diagonal obstruction; K-collapse kills cyclic Hanoi L=8 seed; free-product cancellation-free entropy λ<1.70 forces generic triple fraction decay. No iterable K-distinct q=3 family; U2 class growth OPEN.
 - Latest reduction (2026-12-20): **Route D57 (U1 Bas_2(O_2^2))** exact abelianization-code section image for Bas_2(O_m^d) (rank d(m+1); root degree2 corrected), no finite-index self-regular-branch subgroup; finite-index class/quotient reductions; K_n certified counts; D51 clean14→5 K/G4; exact K-distinct two-phase 17→132→516 subcritical. U1 class growth/finite-index embedding OPEN.
+- Latest reduction (2026-12-20): **Route D58 (4-state binary trivial-Rist(1) sweep)** exact word-identity/rigid-witness/abelianity criteria; 7,276 minimal-4 classes; 7,062 proved nontrivial Rist(1); 62 abelian; 29 bireversible with trivial Rist(1) (6 identified VF/VS, 15 open); 131 non-bireversible open. No counterexample; Caponi PDF inaccessible; D-A′ OPEN; Stage1 reduced and Stage2 (4-state finite-rigid) next in ordered sweep.
+- Latest reduction (2026-12-20): **Route D59 (4-state finite-rigid Stage2)** D59-1 no-level-transitivity finite-normal exclusion (root action C2 + K_i=G); D59-2 finite/infinite order tests (proof corrected); D59-3/4 exact K_i/finite-group certificates. Stage2 7,062: 3,171 infinite rigid witnesses, 1,018 K_i=G infinite-rigid, 160 finite groups, 2,713 open (435 finite-witness: 242 proper+193 surj5; 2,278 unresolved: 564 proper+1,714 surj5). D58 residual214: 44 finite groups orders4–16 close codes 3423/4074/14719/15339; D58 open 146→142 (15 birev+127 nonbirev). No counterexample; D-A′ OPEN.
+- Latest reduction (2026-12-20): **Route D60 (ordered sweep Stage3 3-state ternary)** full exact enumeration raw 4,251,528 → 59,963 minimal-3 canonical classes (+3 size1, 141 size2). 44,630 proved nontrivial Rist(1) via exact ternary witnesses; 611 exact abelian; 353 certified finite nonabelian; **14,369 open** (root C2 1,865/C3 2,360/S3 10,144; 128 bireversible). Correct bireversible 197 (42 abelian+27 finite nonab+128 open), no binary Prop3.9 transfer. Audit fixed reverse-adjacency capacity bug (263 false local eliminations reprocessed; 54 valid) and bireversible convention 556→197. No counterexample; D-A′ OPEN; next Stage4 2-state m-ary/bounded activity.
+- Latest reduction (2026-12-20): **Route D61 (ordered sweep Stage4 2-state m-ary)** exact signed S_m word-identity, degree-m rigid witness, activity dichotomy. Minimal-2 classes m=2/3/4: 9/141/2144. Disjoint screen rigid/abelian/finite/open: m=2 0/6/0/3 (3 computational survivors closed by classical six-group binary classification); m=3 26/36/10/69; m=4 241/219/116/1568. Bireversible 2/12/78 (open 0/2/19). No trivial state in open; caps inconclusive; no binary Prop3.9 transfer; no counterexample, D-A′ OPEN; Stage5 structural gates next.
+- Latest reduction (2026-12-20): **Route D62 (D-A′ M1)** binary finite-rigid quotient reduction Q=S/(R0R1)≅K_i/N_i; G VF iff Q VF, G VS iff Q VS, finite index formula; finite-index subdichotomies and normal-chain obstruction; e_n|m divisibility. Exact ternary K_i diagnostics: 69 D61 open →126 equal/69 proper/12 unresolved; 128 D60 bireversible →207 proper/177 unresolved. Authorship/scope corrections recorded; branch/SIP theorems inapplicable. No counterexample; M1/D-A′ OPEN.
+- Latest reduction (2026-12-20): **Route D63 — D-A′ REFUTED** by `G=B(2,Z)⋉Z²` with the Nekrashevych–Sidki binary action: 19-state finite-state, faithful, level-transitive, all vertex rigid stabilizers trivial, non-VF (contains Z²) and non-VS (linear part B virtually free non-elementary). 4-ary sibling also works. **T NOT refuted:** projection to B gives exponential conjugacy growth. D62-1 intact; example is M2 not M1; θ²(G) nonnormal and ∩θ^n(G)={0}×B infinite (D54-2 finite-intersection correction). D-A′ gate withdrawn; Route D replacement gate OPEN; M1 proper-K testbeds remain open.
+- Latest reduction (2026-12-20): **Route D64 affine/linear repair** BCLM/BC: every f.g. `A⋉Z^d` (`A≤GL_d(Z)`) is polynomial (VN) or has exponential conjugacy growth; thus D63 counterexample and all N–P Cor1.2 f.g. examples are harmless for T. Replacement gate **D-E** proposed: finite-rigid exponential groups exit via non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or nonlinear residual (OPEN; no known example). Renewed T plan written in `no_automata_survives_proof_plan.md`; T remains OPEN.
 
 ## How to use this board
 1. Pick an OPEN GOAL branch (or a RUNNING result when it lands).
@@ -67608,6 +70917,7 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
    and `docs/proof_programme_status.md` in sync with this board.
 
 
+---
 
 # FILE: docs/no_automata_survives_proof_plan.md
 
@@ -67641,6 +70951,45 @@ sieve theorem (the stage-4 shadow). It is **not by itself** T. To obtain
 T from finite-window algebra one needs either the structural dichotomy
 S' (Route A), the radius-growth / typical-fiber theorem (Route B), or a
 scaled/uniform-in-R promotion and diagonal transfer (Route C).
+
+---
+
+## RENEWED PLAN FOR T (2026-12-20)
+
+**Status.** T remains OPEN; no counterexample to T is known. Two major route-level changes:
+- **D-A′ is REFUTED (D63)** even in binary finite-state level-transitive groups by `G=B(2,Z)⋉Z²` (19-state Nekrashevych–Sidki action; trivial vertex rigid stabilizers; non-VF; non-VS). It is NOT a T counterexample because it has exponential conjugacy growth.
+- **D64 repairs the affine/linear part:** every finitely generated affine `G=A⋉Z^d` with `A≤GL_d(Z)` is either virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth (BCLM/BC). Thus the D63 counterexample class and all Nekrashevych–Pete Corollary 1.2 f.g. examples are harmless for T.
+
+### Current universal sieve (apply before any new proof attempt)
+1. **Growth:** finite/polynomial/intermediate word growth ⇒ outside T.
+2. **Quotient transfer (D64-2):** if any f.g. quotient has exponential conjugacy growth, G does. In particular, any **non-VS linear representation/quotient** gives exponential classes by BCLM (Thm 1.1/1.2) with explicit rate `c(d)`; any virtually solvable non-VN quotient gives them by BC; any non-elementary virtually free quotient gives them by D3. A T-counterexample must have **all quotients class-subexponential**.
+3. **Type-rich:** exponential cycle-type variety ⇒ exponential classes (D6).
+4. **Disqualified families/sweeps:** VF exponential (D3), VS exponential (D4/BC), type-rich (D6), Basilica/p-Basilica/Bas_s(O_m^d d=1)/odd F_k/ternary (81,2187) closed; D58–D62 exact small-state strata reduced as recorded in the dashboard/log. Do not reopen without a new invariant.
+5. **Survivor partition (the renewed Route D):**
+   - **Finite rigid stabilizers:** use **Gate D-E** (replacement for refuted D-A′): exits are (i) non-VS linear representation/quotient (BCLM + D64-2), (ii) virtually solvable (BC/D4), (iii) virtually free non-elementary (D3), or (iv) **residual: genuinely non-linear, non-VF, non-VS, finite-rigid**. Prove residual empty or class-exponential; no certified finite-state example is known in (iv). Conditional tools: D62-1 `Q=S/(R0R1)` VF/VS reduction, D62-2 proper-`K_i` normal-chain obstructions, D54-1 finite-normal exclusion, M1 proper-`K_i` testbeds, L1 profinite lifting.
+   - **Infinite rigid stabilizers:** if type-rich, D6. If type-poor, need **revised D-C′**: direct exponential class growth via `K_n`/cycle-product matched-cost lifting (D42–D57), or construction of a genuine class-poor counterexample. Open probes U1 `Bas_s(O_m^d) d>1`, U2 GS3/Hanoi/a3_094 (GS3 word growth OPEN), U3 binary a3/residual ternary/minimal-2 open classes.
+   - **Non-level-transitive:** D-intrans separate; pro-2/Bellaterra constraints and congruence quotients.
+
+### Parallel route packages still open
+- **Route A (replacement for refuted S′-NF/A-O4):** A-O1/A-O2 shallow-window type supply, general A-O3 D′-NF, A-O5 restricted Burnside/rate, A-G5.
+- **Route B:** B-G1 stable-limit shell inequality, B-G2 superlinear girth/constant-chain, B-G3/B-G4 kernel product-sum and centralizer control.
+- **Route C:** C-MH1′ kernel-ball entropy saturation/H_lift plus C-MH2a centralizer-coset access or C-MH2b tree-aligned product cube.
+- **F8:** universal F8 refuted; F8-H8 conditional repair secondary and never sufficient alone for T.
+
+### Renewed priority order for loop ticks
+1. **Gate D-E residual (new finite-rigid frontier):** test whether finite-rigid finite-state non-VF/non-VS groups necessarily have a non-VS linear quotient / VS / VF, or construct a residual example; also push the concrete proper-`K_i` testbeds (five D58 bireversible 4-state codes `16307,24429,48018,53722,56140`, D62 ternary proper-`K_i` classes) and L1.
+2. **U2/U1/U3 infinite-rigid type-poor class growth:** iterable `K_n`/matched-cost q=3 families, critical-exponent lifting, distortion obstructions; settle growth/type when needed.
+3. **Route B/C closed gates:** alternate pushing B-G1–G4 and C-MH1′/MH2a/b, since either can close T without the finite-rigid/infinite-rigid split.
+4. **Route A gates** and **D-intrans**.
+5. **F8 repair** only as secondary.
+
+### Hard stop/correction discipline
+- Never cite D-A′ as a theorem; cite only its valid conditional lemmas and D63 counterexample.
+- Every new lemma audited and labelled; integrate only after audit; update transfer matrix with cross-route implication.
+- Check quotient transfer/linearity sieve before trying to prove class-poor behavior; any T candidate must survive it.
+- No commits unless asked; keep agents single-threaded/light and shared docs synchronized.
+
+---
 
 ## The proved ladder
 
@@ -68563,6 +71912,28 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 - **Route D57 U1 Bas_2(O_2^2) report (2026-12-20):** exact abelianization-code section image (root degree2 corrected), branch/finite-index reductions, K_n counts and D51 clean-family collapse, K-distinct two-phase chain subcritical; no exp/class-poor proof; U1 open.
 
 
+- **Route D58 4-state binary sweep report (2026-12-20):** exact word-identity/rigid-witness/abelianity criteria; 7,276 minimal-4 classes, 7,062 nontrivial Rist(1), 62 abelian, 29 bireversible (6 VF/VS,15 open), 131 non-bireversible open; no counterexample; ordered Stage1 reduced, D-A′ open.
+
+
+- **Route D59 4-state finite-rigid Stage2 report (2026-12-20):** D59-1 no-level-transitivity finite-normal exclusion; D59-2 order tests (proof corrected); exact K_i/finite-group certificates; 3,171 infinite-witness, 1,018 K_i=G, 160 finite groups; 2,713+142 open; no counterexample, D-A′ open.
+
+
+- **Route D60 ordered sweep Stage3 3-state ternary report (2026-12-20):** exact S3 word-identity/rigid-witness/abelianity/finite-group criteria; raw 4,251,528 → 59,963 minimal-3 classes; 44,630 proved nontrivial Rist(1), 611 abelian, 353 finite nonabelian, 14,369 open (128 bireversible; no binary Prop3.9 transfer); audit fixed local-filter capacity and bireversible convention; no counterexample, D-A′ open.
+
+
+- **Route D61 ordered sweep Stage4 2-state m-ary report (2026-12-20):** exact S_m/activity-dichotomy criteria; m=2/3/4 minimal-2 classes 9/141/2144; disjoint screen 0/6/0/3, 26/36/10/69, 241/219/116/1568 (rigid/abelian/finite/open); Birev 2/12/78 with 0/2/19 open; literature scope corrections; m=2 closed by classical six groups; no counterexample, D-A′ open.
+
+
+- **Route D62 D-A′ M1 report (2026-12-20):** finite-normal quotient Q=S/(R0R1) with VF/VS equivalence, D62-2 finite-index subdichotomies, D62-3 e_n|m; exact K_i diagnostics 126/69/12 and 207/177; authorship/scope corrections (Grigorchuk–Leemann–Nagnibeda, Francoeur–Leemann); no counterexample, M1/D-A′ open.
+
+
+- **Route D63 D-A′ REFUTED (2026-12-20):** `G=B(2,Z)⋉Z²` Nekrashevych–Sidki binary action (19-state, faithful, level-transitive, trivial rigid stabilizers) is non-VF and non-VS; D-A′ withdrawn. T NOT refuted: projection to linear part B gives exponential conjugacy growth. D62-1 valid; M2 normal-chain behavior: θ²(G) nonnormal, intersection infinite; correction to D54-2 finite intersection; Route D replacement criterion OPEN.
+
+
+- **Route D64 affine/linear repair (2026-12-20):** BCLM Thm1.1/1.2 + BC: every f.g. `A⋉Z^d` (`A≤GL_d(Z)`) is VN/polynomial or exponential-class; D64-2 quotient transfer; D64-4 VN iff A virtually unipotent. D63 counterexample class and all f.g. N–P Cor1.2 examples harmless for T. Replacement gate **D-E**: finite-rigid exponential groups exit by non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or genuinely nonlinear residual OPEN (no known finite-state example). Renewed plan inserted above; T remains OPEN.
+
+---
+
 # FILE: docs/osin_extrapolation_results.md
 
 ---
@@ -68639,6 +72010,7 @@ Files: `output/osin_extrapolation_round2_results.json/.csv`,
 `data/osin_extrapolation_round2_results.json`,
 `data/osin_extrapolation_round2_live.json`.
 
+---
 
 # FILE: docs/osin_layer_analysis.md
 
@@ -68693,6 +72065,7 @@ Caveat: Small GAP probe only; a timeout or absence of small quotients does not p
 Files: `output/osin_layer_candidates.json/.csv`,
 `output/osin_ansatz_extrapolation.json`, `data/` copies.
 
+---
 
 # FILE: docs/other_automata_direction_results.md
 
@@ -68742,6 +72115,7 @@ not produced an exact unsaturated class-poor stage-1 candidate; the promising
 profiles still fail either exact stage-4 (h_exact ~0.40-0.42) or the proxy
 ball-margin threshold (~0.18 vs 0.05), or collapse to finite groups.
 
+---
 
 # FILE: docs/proof_ledger.md
 
@@ -69379,6 +72753,13 @@ REPAIRED F8: classify additional hypotheses (tight zero-excess, bounded states,
 | D51-1..3 | PROVED partial / COMPT screen / OPEN (d>1) | D51-1 PROVED clean zero-tail block template cannot persist two lifts: any valid lift of zero-tail pair with c1>0 has nonzero tail or N-block starting g0; clean sufficient condition one-step only (does NOT rule out alternating-tail protocols). D51-2 PROVED necessary tail-support disjointness: compatible aligned signatures have at most one nonzero tail per gap ⇒ t(s)+t(t)≤m; t>m/2 signatures pairwise incompatible. D51-3 COMPT exact screens: clean family (2,2,2,2) 14→84/105 pairs exponent1.679 just below 8^{1/4}; second lift 2812 signatures all tails≥4, 0 edges; max compatible families grow exponentially (3,48,1683). No general class-poor/subexp bound; Bas_2(O_2²)/d>1 OPEN; counts diagnostic without conjugacy invariant. |
 | D52-1..2 | PROVED (lit-based) / COMPT / OPEN (Bas_2(O_2²)) | D52-1 PROVED Bas_2(O_2²) just non-(virtually nilpotent) using Petschick-Rajeev arXiv:2103.05452 Lemma 7.3(i) (G''=ψ^{-1}(γ3(G)^2)) + Francoeur arXiv:2004.01696 Thm4.10 (weakly regular branch over G' ⇒ proper quotients virtually nilpotent iff G/G'' so). Consequences: no epimorphism G→Basilica or any exp-word-growth group; every proper quotient virtually nilpotent polynomial ⇒ no quotient witness of exponential conjugacy growth. D52-2 COMPT: no self-similar Basilica pair in G_n n≤4; no section-preserving hom to B_3; G_4' not iso B_4'; G_5' ab C2^10 ⇒ d(G')≥10; finite class counts k(G3)=16,k(G4)=124. Abstract subgroup/finite-index transfer/class growth OPEN. |
 | D54-1..4 | PROVED / PROVED UNDER LIT HYP / COMPT / GOAL (D-A′) | D54-1 PROVED: binary f.g. level-transitive self-similar `G` with `K_0=K_1=G` has no nontrivial finite normal subgroup (finite subgroup is a 2-group → central involution → all-vertex section-surjectivity → central root-swap `a=(u,u^{-1})σ` → centrality forces `S` graph `(x,uxu^{-1})` → `G≅S×C2≅G×C2`, contradiction in `G_ab`). Cor D54-1A: with finite rigid and `K_i=G`, automatically `R_0=R_1=1`; M2 finite-nontrivial-rigid gap CLOSED. D54-2 PROVED UNDER LITERATURE HYP (van Limbeek arXiv:1710.02179 Thm1.1/Cor1.15): if `θ^n(G)◁G` for all n (or a normal finite-index isomorphic chain with finite intersection exists), scale-invariance plus normal-chain theorem forces `G` virtually abelian, hence VS; exact remaining M2 obstruction is non-normality of `θ^n(G)`. D54-3 PROVED M1 reductions: finite/virtually-cyclic `K_i` VF/VS; just-infinite finite-index proper `K_i` forces `R_i=1`; trivial-rigid finite-index gives `S≅K_i` with `[G:S]=2,[G:K_i]=m`; Bellaterra `m=2` VF retained. D54-4 PROVED continuity criterion: when `R_i=1`, `\hat R(0)=1` iff `α=π0∘π1^{-1}` is continuous in the tree filtration (and `\hat R(1)` iff `α^{-1}` is). Bellaterra COMPT: `H=K_0=K_1≅C2^{*4}`, `β` swaps free factors `a↔b`, `cac↔cbc`; `β(St(m))⊆St(m-3)` verified m=4..7 (sharp m=5,6); all-n conjecture D54-B OPEN. General D-A′ (M1 proper `K_i`, residual M2 normality, L1) remains OPEN. |
+| D64-1..6 (+ D-E replacement gate) | PROVED UNDER LITERATURE HYPOTHESES / SOURCE VERIFIED / OPEN (D-A′ repair) | D64-1 faithful affine linearization `(v,A)↦[[A,v],[0,1]]∈GL_{d+1}(Z)`; D64-2 quotient transfer `c_G(n)≥c_Q(n)`; D64-3 metric transfer under faithful embedding/finite generating sets/finite-index; D64-4 `A⋉Z^d` virtually nilpotent iff `A` virtually unipotent (Kolchin/Jennings). D64-5 PROVED UNDER LIT HYP (BCLM Thm1.1/1.2, BC Thm1.1): every f.g. affine `G=A⋉Z^d` with `A≤GL_d(Z)` is virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth; non-VS case uniform χ-separation rate `c(d+1)`, VS non-VN via BC. D64-6 applications: D63 `B(2,Z)⋉Z²` (both actions), `GL₂(Z)⋉Z²`, all f.g. N–P Cor1.2 examples `F wr Z`, `BS(1,m)`, `A⋉Z^d` are polynomial or class-exponential—no T counterexample; D-A′ counterexample class harmless. **Gate D-E (provisional D-A″) OPEN:** finite-state level-transitive finite-rigid exponential groups exit via (i) non-VS linear representation/quotient (BCLM+D64-2), (ii) VS (BC/D4), (iii) VF exponential (D3), or residual (iv) genuinely nonlinear non-VF/non-VS; no certified example in (iv). D-A′ remains REFUTED; T OPEN. Source caveats recorded (BCLM Thm1.1 finite-generation from standing setup; N–P Cor1.2(3) f.g. quantifier implicit). |
+| D63-1..3 (+ D-A′ REFUTED) | PROVED counterexample / SOURCE VERIFIED / COMPT CERT (D-A′ refuted; T unaffected) | D63-1 **D-A′ REFUTED**, even binary finite-state level-transitive: `G=B(2,Z)⋉Z²`, `B(2,Z)={[[a,2c],[d,e]]∈GL₂(Z)}` index3 in GL₂(Z), with the Nekrashevych–Sidki binary coset-tree action. G is finitely generated (6 generators), finite-state (explicit closed 19-state section set; N–S 2004/Brunner–Sidki theorem), faithful, level-transitive all levels (`V_{2k}=2^k Z²`, `V_{2k+1}=2^{k+1}Z×2^k Z`, `[Z²:V_n]=2^n`), with all discrete vertex rigid stabilizers trivial (`S=St_G(1)=H=(2Z×Z)⋊B`, both section maps isomorphisms). G contains Z² (not VF) and B (virtually free non-elementary, contains free F₂, not VS). Hence D-A′ failed in every finite-state/fixed-alphabet level-transitive formulation, binary/M2/trivial-rigid included. 4-ary sibling GL₂(Z)⋉Z² has 15-state closure and trivial rigid stabilizers. **T not refuted:** projection to B separates G-conjugacy classes of `(0,b)` by B-conjugacy; B virtually free non-elementary has exponential conjugacy growth (D3), so G has exponential conjugacy growth. D63-2: example lies in M2 (`K_i=G`, `R_i=1`, `Q=S≅G`), not proper-K M1; D62-1 remains valid. Natural θ-chain: `θ(G)=S=H` normal index2 but `θ²(G)=(2Z)²⋊B` is **not normal** in G (conjugate by e₁ and l exits), and `∩θ^n(G)={0}×B` is infinite. Corrects D54-2 parenthetical: scale-invariance/R=1/K_i=G do NOT force the natural θ-chain to have finite intersection; finite-intersection + ambient-normality of every term must be checked explicitly. N–P scale-invariant chain uses non-normal generic-ray stabilizers. D63-3: N–P families F wr Z and BS(1,m) are VS; affine A⋉Z^d with non-VS A is the refuting class; van Limbeek remains sharp; five D58 open 4-state bireversible classes (16307,24429,48018,53722,56140) have exact strict level-3/4 index-2 K_i (COMPT; group type open). D-A′ gate withdrawn; Route D needs replacement class-exponential criterion; T remains OPEN. |
+| D62-1..3 (+ M1 diagnostics) | PROVED reduction / COMPT CERT / OPEN (D-A′ M1; Stage5) | D62-1 PROVED: binary level-transitive finite-state self-similar G with finite R_i, S=St_G(1), K_i=ψ_i(S), N_i=ψ_i(R_i) (N0=π0(R0), N1=π1(R1)), F=R0R1 finite normal order r^2, Q:=S/F≅K0/N0≅K1/N1; G VF iff Q VF, G VS iff Q VS; if Q finite then G finite and [G:K_i]=2|R_{1-i}|; K_i=G recovers M2 (D59-1 forces F=1). D62-2 finite-index proper-K dichotomies: just-infinite ⇒ R_i=1; trivial rigid ⇒ S≅K0≅K1≅Q with subcases K_i=S, K_i≠S m=2 (Bellaterra), m>2 (self-copy/two-index pattern), normal-chain condition explicit (van Limbeek needs ambient-normal infinite chain); nontrivial rigid quotient G/F loses self-similarity; quotient-extraction residual OPEN. D62-3 finite-level index divisibility: e_n=[G_n:K_{i,n}]=[G:K_i St_G(n)], if m finite e_n|m and nondecreasing; strict finite-level image proves K_i<G; surj not equality. Exact ternary diagnostics: 69 D61 open minimal-2 ternary classes (207 branches): 126 exact K_i=G, 69 exact K_i<G (indices2/4/6 at L2), 12 unresolved; class partition 34 all-equal/19 all-proper/4 all-open/12 mixed. 128 D60 open bireversible minimal-3 (384 branches): 207 exact proper (174 L2,29 L3,4 L4 index2), 0 exact equal, 177 unresolved; 69 all-proper +59 all-open. No counterexample; M1/D-A′ OPEN. Bibliographic corrections: arXiv:2006.16121 is Grigorchuk–Leemann–Nagnibeda; hal-03058573/arXiv:2011.13310 is Francoeur–Leemann; branch/SIP/structure-lattice theorems require branch/just-infinite and do not apply to infinite finite-rigid M1 groups. |
+| D61-1..4 (+ Stage4 2-state m-ary) | PROVED criteria / COMPT CERT / LIT HYP / OPEN (D-A′; ordered sweep Stage4) | D61-1 exact signed S_m word-identity BFS (m-ary, full nonabelian product, inverse rule; cap inconclusive); D61-2 degree-m rigid witness (`m-1` exact identity sections); D61-3 one-commutator abelianity + Schreier-kernel finite-group cert; D61-4 minimal-2 iff π0≠π1 and 2-state activity dichotomy: every nonabelian 2-state m-ary group has exponential Sidki activity α(n)=m^n, so polynomial-activity eliminations add nothing beyond cyclic/abelian. Exact enumeration: m=2 raw64/min2 raw32 → 9 classes; m=3 raw2304/min2 1920 →141 classes (matches D60); m=4 raw147456/min2 141312 →2144 classes under 96 symmetry (minimal-1 classes 2/3/5 finite cyclic). Disjoint screen (rigid→abelian→finite→open): m=2 0/6/0/3; m=3 26/36/10/69; m=4 241/219/116/1568. Bireversible minimal-2 counts 2/12/78 (rigid0; open birev 0/2/19); no binary Prop3.7/3.9 transfer to m≥3. Open all exact nonabelian, no trivial state, capped searches inconclusive; no counterexample, D-A′ OPEN. Literature scope: Woryna BIR_{2,3} infinity is changing-alphabet only; Reznykov B_m and semigroup activity are semigroup results; Klimann free semigroup ≠ free group. Audit clarification: the 3 m=2 classes unresolved by D61 exact screen are covered by the classical 2-state binary classification (six groups trivial,C2,C2^2,Z,D∞,C2 wr Z, all VF/VS) and thus closed under literature hypotheses; no genuine m=2 open family. |
+| D60-1..4 (+ Stage3 ternary) | PROVED criteria / COMPT CERT / OPEN (D-A′; ordered sweep Stage3) | D60-1 PROVED exact signed S3 word-identity BFS for ternary finite-state tree automata (root π_q∈S3, sections; signed inverse `(-q)|_a=-(q|_{\pi_q^{-1}(a)})`, sequential nonabelian permutation product; cap ⇒ inconclusive only). D60-2 PROVED degree-3 rigid-witness criterion (root identity, two exact identity sections, third nontrivial ⇒ Rist(1)≠1); D60-3 exact commutator abelianity; D60-4 exact Schreier-kernel finite-group certificate and degree-independent K_i adapters. Sweep: raw 162^3=4,251,528; minimal counts k=1:118,098, k=2:303,750, k=3:3,829,680; full 72-symmetry orbit reduction 3,010/5,547/68,520 raw orbits, minimized classes 3/141/59,963 = 60,107; Stage3 analyzes all 59,963 minimal-3 classes. Partition: 44,630 PROVED nontrivial Rist(1) via exact witnesses (54 local + 44,576 Schreier/free/exact searches; capped searches inconclusive only); remainder 15,333 = 611 exact abelian (root C2 546, C3 65; outside T/VS) + 353 certified finite nonabelian (orders 6–216; total finite remainder 784 incl 431 abelian) + 14,369 OPEN (root C2 1,865, C3 2,360, S3 10,144; 128 bireversible). Correct bireversible (forward transition maps + combined map bijective) = 197 total: 42 abelian, 27 finite nonabelian, 128 open, 0 rigid-eliminated; binary Prop3.7/3.9 NOT transferred to ternary. Exact trivial groups: 0 minimal-3; 19,683 all-root-identity raw =638 raw orbits minimizing to unique trivial 1-state. No counterexample; general D-A′ OPEN. Audit corrections: fixed reverse-adjacency capacity 3→9 bug that initially caused 263 false local eliminations (all reprocessed; final exact 54 local); corrected one-sided bireversible filter 556→197; guarded finite-cert buffers. |
+| D59-1..4 (+ Stage2) | PROVED criteria / COMPT CERT / OPEN (D-A′; ordered sweep Stage2) | D59-1 PROVED: D54-1 finite-normal exclusion does NOT use level-transitivity; with binary root action onto C2, finite-state self-similar fg G and K0=K1=G has no nontrivial finite normal subgroup; hence finite rigid ⇒ R_i=1 even without level-transitivity. D59-2 finite-order/infinite-order tests: finite binary torsion is 2-power; if u^M (M even) fixes vertex v and section =u^r (r odd) then u has infinite order (audit correction: proof via order divisibility: ord(section)|ord(u^M)≤ord(u)/2 vs ord(u^r)=ord(u), NOT via repeated path formula). D59-3 exact K_i=G / K_i<G certificates (word identities / strict finite-level image). D59-4 exact Schreier-kernel finite-group certificate. Stage2 computations reproduce D58 7,276/7,062/214; of 7,062 rigid classes: 3,171 proved infinite-order rigid witness (3,035 original+136 extra), eliminating finite-rigid; 1,018 exact K_i=G with nontrivial rigid ⇒ infinite rigid by D59-1A; 160 proved finite groups (orders8–512, proper K_i, positive finite-rigid D-A′); remaining 2,713 OPEN (435 finite-witness candidates 242 proper+193 surj5; 2,278 unresolved 564 proper+1,714 surj5). D58 residual 214: 44 proved finite groups (orders4–16, trivial Rist(1)), closing 4 open codes 3423/4074/14719/15339; open146→142 (15 birev +127 nonbirev). No counterexample; D-A′ OPEN. |
+| D58-1..3 (+ sweep) | PROVED criteria / COMPT CERT / LIT HYP / OPEN (D-A′; ordered sweep Stage1) | D58 reusable criteria: exact word-identity BFS for binary finite-state tree automata via signed state sections/parity; rigid-witness criterion (one section identity + other nontrivial finite-level ⇒ Rist(1)≠1); exact commutator abelianity certificate. Sweep: raw 4-state binary invertible automata `32^4=1,048,576`; canonical minimal-4 classes under symmetry/minimization `7,276`; `7,062` PROVED nontrivial Rist(1) (272 local trivial-section, 6,790 exact Schreier/free-section/identity witnesses; 29 bireversible all survive as consistency check). Remaining `214`: `62` PROVED abelian (polynomial/VS/outside T), `29` bireversible ⇒ trivial Rist(1) under Grigorchuk-Savchuk Prop3.9+3.7; six nonabelian bireversible matched computationally to published VF/VS groups (two F4, three C2*C2*C2*C2, one rank-2 lamplighter), leaving **15 nonabelian bireversible** (`Rist(1)=1`, group type OPEN; four high-growth codes 14075/14199/45786/45910 log2|G6|=48) and **131 nonabelian non-bireversible** (`Rist(1)`/group type OPEN; 3 non-level-transitive). No new non-VF/non-VS certified; D-A′ remains OPEN. Caponi thesis PDF inaccessible (Cloudflare403/meta only); 3-state calibration 195 vs literature194 convention difference recorded. |
 | D57-1..5 | PROVED UNDER LIT HYP / PROVED reductions / COMPT / OBSTRUCTION / OPEN (U1; D-C′) | D57-1 PROVED UNDER WEAK-BRANCH LIT HYP: for `G=Bas_2(O_m^d)` root degree is m (Bas_2(O_2²) degree2, 4 generators ds=4); `ψ(St_G(1))` is full preimage of abelianization code `{[u_k]_{1,j} independent of k}` in `G^ab=Z^{2d}`; rank d(m+1) saturated (m=2,d=2 rank6 in Z8, recovers D49). Validity is pure abelianization code; D50-D51 segment/tail obstructions concern positive-word distortion only. D57-1a PROVED: `K^m≤ψ(K)⇒[K]=0`, so no finite-index subgroup is regularly branch over itself. D57-2 PROVED: (a) exponential class growth in any finite-index subgroup implies exponential in G; (b) any non-VN quotient of a finite-index subgroup reduces via core/D52 to open embedding `N↪Q_0^r`; (c) every finite-index normal N has finite-index `C≤N∩G'` with `C^m≤ψ(N∩St)`, gap `C^m≤ψ(C)` open. D57-3 COMPT CERT: full-cycle-product K_n separates ≥4,10,20,44,92,207,478,1122 positive word classes lengths1..8; `|G3|=64,k=16,|G4|=4096,k=124`; cyclic collapse `(2,2,2,2)` 318 necklaces→19 G4/37 K12; D51 clean family14→5 K12/G4. D57-4 COMPT/OBSTRUCTION: K-distinct length8 graphs `(2,4,1,1)` 17 nodes/132 edges exponent1.724>8^{1/4}, `(2,3,2,1)` 28/286=1.697; exact two-phase all-lifts chain 17→132→516 lengths8→15→26 but phase2 exponent1.279/product2.205<3.25 subcritical; one-rep phase3 graph0 edges diagnostic only. No exp class lower bound and no class-poor upper bound; U1 OPEN. |
 | D56-1..7 | PROVED / COMPT / SPECTRAL CERT / OBSTRUCTION / OPEN (U2; D-C′) | D56-1 PROVED root-fixing wreath invariant: G-conjugacy implies equal unordered multiset of child G-classes; converse inside G requires conjugator tuple in section image L; K_n multiset distinctness safe (D56-1a). D56-2 class-level q=3 lift definition (representatives independently chosen inside classes). D56-3 PROVED Hanoi group-metric identity `|w|=Σ|s_i|_H+2c(w)` (parity flip ⇒ section length changes ±1), hence class-level q=3 forces minimal-length conjugates and c≤C0/2. D56-4 PROVED GS3 syllable bound `|w|≥2max|s_i|-1`; full lifting capacity gives q≥3. D56-5/6 PROVED code constraints: GS3 diagonal-valid abelianizations exactly `x=0`; common-line triples valid iff equal; Hanoi diagonal-valid exactly even-weight E and E-triples valid iff equal. D56 finite cyclic-class lift graphs computed: Hanoi L=8 apparent 3-class closure collapses under K_n (36 classes→12 K values; seed same K; two already H_2-conjugate) and max K-distinct full closure 1, distinct-triple clique 3; GS3 L=4 10 K-distinct classes/6 triples no closure. D56-3 class diagonal witness PROVED/CERT: Hanoi `bababa` length6 has sections `(ab,ba,ba)` so class of `ab` has q=3 diagonal lift, beating exact `(ab,ab,ab)` length12. D56-7 PROVED IN FREE-PRODUCT CANCELLATION-FREE MODEL (integer Perron certificate λ<1.70): only O(λ^{3L}) of Θ((2^L/L)^3) cyclic class triples lift at cost3L; fraction O((λ³/8)^L L³)=O(0.60939^L L³)→0. Caveat: free-product c=0 model, not H-metric or c>0; doesn't rule out sparse iterative family. No D53-2 instantiation; exact missing all-level K-distinct positive-density iterable q=3 family; U2 class growth OPEN. |
 | D55-1..5 | PROVED / COMPT CERTS / OBSTRUCTION / OPEN (U3; D-C′) | D55-1 PROVED exact recursions/root stabilizers/Schreier section pairs for binary a3 candidates `b=a3_b6433869c4` and `cc=a3_cc0577ec6c`; `L=ψ(St(1))≤G×G` subdirect, finite-level indices b `1,4,8,8,16`, cc `1,4,4,16,32` (m=1..5). Level-4 certificate PROVES `G'×G'` not contained in `L`, so `L` is NOT a full abelianization-code preimage (contrast D53-3); `H=<<h>>` satisfies `H×H≤L`, so finite index of `H` implies finite index of `L`; finite index of `H/L` OPEN. D55-2 PROVED A36 normal-closure `Q_m=<<V>>` is not regular branching; level-4 certificate `|ψ(K4∩St)|=64<|K3|²=256` refutes `K×K≤ψ(K)` for natural `K=<<V>>`, joining A32 refutations for `G'`, `H`; other finite-index `K` OPEN. D55-3 PROVED block transducer for b: `q0=C^{-1}A,q1=A^{-1}B,q2=A^{-1}C,q3=B^{-1}A` satisfy 4-cycle one-section recursions; for every k EVERY unordered pair of block words over `{q1,q2}` of block length k lifts to root-fixing parent length ≤4k (matched-cost q=2 one-step at every scale). Relation `q1 q2² q1=q2 q1² q2` shows non-injectivity; mixed-alphabet iterability/open clique counts diagnostic. D55-4 cc lacks analogous 4-cycle (structural contrast). D55-5 identification to arXiv:0803.3555 groups: b = automaton4421 ~ group2423, cc=1554~866, quotient-size sequences match; no conjugacy-growth/type verdict there. Finite K/cycle-type diagnostics labeled COMPUTATIONAL. No exponential family proved; U3 type/conjugacy growth OPEN. |
@@ -69386,10 +72767,10 @@ REPAIRED F8: classify additional hypotheses (tight zero-excess, bounded states,
 | D17-3/D17-4 | PROVED lemma / COMPT CERTIFICATE | Finite section truncation: if all depth-r formal sections of word h freely reduce empty, h determined by level-r permutation and exact order equals level-r order. For a3_094aa47880: g depth9 sections empty, level9 order16 ⇒ exact ord(g)=16; u depth15 empty, level15 order128 ⇒ exact ord(u)=128. Refutes D16 infinite-order suspicion (finite plateau); w=(g,1) order16, R=(u,1) order128 in rist(0). |
 | D17-5 | PROVED lift / COMPT n≤6 | q_n=g(C^n g C^{-n}); w(A^n w A^{-n})=(q_n,1)∈rist_G(0) all n≥1. Exact section truncation n=1..6: support depth 2n+9 (deepest root-swap section CB^{-1} at 2n+8), q_n distinct n≤6; exact orders q1..q5=32,64,128,128,512 (q4=128 not256; q6 not computed). rist(0) has finite-order elements of order ≥512; unbounded q_n/infinite rist(0), G infinite/solvable/VF OPEN. |
 | D17-6 | PROVED formal / GOAL | Re-verified six Basilica C12-4 formal identities (all_ok). Multiset-wall obstruction and Basilica B′ infinite-index localization obstruction (B/B′≅Z²; no level stabilizer⊆B′) retained; no realizable exponential sphere-type family or general type-poor obstruction; D-C GOAL. |
-| D-A′ | GOAL | Finite rigid stabilizers => virtually free or virtually solvable. H wr Z test dead; remains open. |
+| D-A′ | **REFUTED (D63)** | Finite rigid stabilizers ⇒ virtually free or virtually solvable. Refuted even for binary finite-state level-transitive groups by `G=B(2,Z)⋉Z²` with the Nekrashevych–Sidki action: trivial discrete rigid stabilizers, non-VF (contains Z²), non-VS (virtual-free-non-elementary linear part B). T is not refuted because G has exponential conjugacy growth. Withdraw D-A′; replace by a class-exponential structural criterion. |
 | D-B | CLOSED (as D4) | Virtually solvable exponential growth => Breuillard–de Cornulier + finite-index transfer => exponential classes. |
 | D-C | GOAL | Infinite rigid stabilizers and not virtually solvable => type-rich. Conditional support route needs H1 linear support, H2 routing/Cover, H3 fractal, H4 effective Grigorchuk lemma, H5 exponential sphere type variety. |
-| Route D package | GOAL | D-A′ + D-C give S'', which with D3/D4/D6 gives T for level-transitive finite-state automaton groups; non-level-transitive case remains a separate gap. |
+| Route D package | **D-A′ REFUTED (D63); replacement gate D-E GOAL** | Old package D-A′ + D-C is invalid: D-A′ refuted by affine `B(2,Z)⋉Z²` (trivial rigid, non-VF/non-VS), D-C refuted by Basilica. D64 proves the affine/scale-invariant counterexample class (and all f.g. affine `A⋉Z^d`) is polynomial or exponential-class via BCLM/BC, so it is harmless for T. Replacement gate D-E: finite-rigid exponential finite-state groups exit via non-VS linear quotient (BCLM+D64-2), VS (BC), VF (D3), or residual genuinely non-linear non-VF/non-VS (OPEN, no known example). T remains OPEN. |
 
 ## 8. Open-gate board (one row per unproved premise)
 
@@ -69408,7 +72789,8 @@ REPAIRED F8: classify additional hypotheses (tight zero-excess, bounded states,
 | C-MH1′ | Metric access / saturation-avoiding levels. C31 proves λ monotonicity, depth10 separation exact |B8|=7545. C35 λ11∈[26,32], kernel entropy equivalence C35-5, conditional H_lift. C38 uses p-Basilica contraction λ=2/3,C=1 to prove λ_11=λ_12=32 ⇒ exact λ_n=L_n n≤12; λ13∈[47,64],λ14∈[56,64],λ15∈[69,128],λ16∈[83,128]; all-n exponential lower; explicit lifts W_k length C_{2k+1} giving β upper, H_lift open m≥9; kernel saturation untouched OPEN. | Route C | hourly loop |
 | C-MH2a | Ball-local fusion defect; C19-1 d_N≥|L∩C_N(A)|/[N:A]; C22 rates+center; C25 centralizer5/12 margin1/8; C34 mixed family ratio1/8,d_N5≥16; C37 PROVES C_n abelian all n and C^N_n self-centralizing, so A=C^N_n gives margin1/6 (denom rate1/4) and d_N5(L32)≥128; C37-2 reduces closure to any S⊂A4 |S|≥17 with all-n mean lift length ≤(1-η)2^n; N4 subgroup lattice unique optimal A4 ratio16; all-n centralizer-coset ball access/mean-lift OPEN. | Route C | hourly loop |
 | C-MH2b | Collision/chief-layer exponential term; second-derived route unavailable all-n; C13-1 fixed lower-central strata; C33-1 exact wreath uniserial factors; C33-2/C36-4 Q_s o=8 allows exponential inner defect with M_lc=8 and C12-1 bound ≤8s-10=O(R), so inner-defect/global factors alone insufficient; C36-1 ternary Basilica depth3 (corrected |G3'|=3^8) cannot realize C12-3 e=2; C36-2/3 tree-wreath coloring orbits give exponential classes under tree alignment + product cube with no outer-fusion bound (Sym(k) collapse; p-group towers central factors remain open); C12-3/C12-3-all-e tower realization, tree alignment/cube, deep strata for p-groups OPEN. | Route C | hourly loop |
-| D-A′ | Finite rigid stabilizers => VF or VS **within finite-state/self-similar/fixed-alphabet class**. RESOLVED for a2t_a15 (D27/28 VF). D30/D32 binary Goursat/Euler m=2|rist|, Bellaterra proper-K VF, K=G/trivial-rigid index2 endomorphism/χ=L²=0, profinite rigid criterion. D38 (literature arXiv:1212.0605): D-A′ PROVED UNDER LIT HYP for all ≤3-state binary automata with trivial Rist(1) (all 16 types VF or VS; none neither). D54-1 eliminates finite nontrivial `R_i` when `K_i=G` (so M2 is now only the trivial-rigid case); D54-2 gives conditional closure if `θ^n(G)` are normal (van Limbeek); D54-4 gives continuity criterion for L1 and finite Bellaterra evidence. Still OPEN: M1 proper `K_i` (infinite-index and non-VF finite-index), residual M2 non-normality escape, L1 general; binary ≥4 states, d≥3. a3_094 outside class; a3_cafed solvable. General theorem OPEN. | Route D | hourly loop |
+| D-E (replacement for D-A′; OPEN) | Finite-state level-transitive finite-rigid exponential-growth groups exit by (i) non-VS linear representation/quotient (BCLM Thm1.1/1.2 + D64-2), (ii) VS (BC/D4), (iii) VF non-elementary (D3), or (iv) residual genuinely non-linear non-VF/non-VS. Exits i–iii proved; emptiness of residual OPEN, no known certified example. | Route D finite-rigid branch | 30m loop |
+| D-A′ | **REFUTED by D63 (even binary finite-state level-transitive): `G=B(2,Z)⋉Z²` has trivial rigid stabilizers, is non-VF/non-VS, and has exponential classes via B.** Finite rigid stabilizers => VF or VS **within finite-state/self-similar/fixed-alphabet class**. RESOLVED for a2t_a15 (D27/28 VF). D30/D32 binary Goursat/Euler m=2|rist|, Bellaterra proper-K VF, K=G/trivial-rigid index2 endomorphism/χ=L²=0, profinite rigid criterion. D38 (literature arXiv:1212.0605): D-A′ PROVED UNDER LIT HYP for all ≤3-state binary automata with trivial Rist(1) (all 16 types VF or VS; none neither). D54-1 eliminates finite nontrivial `R_i` when `K_i=G` (so M2 is now only the trivial-rigid case); D54-2 gives conditional closure if `θ^n(G)` are normal (van Limbeek); D54-4 gives continuity criterion for L1 and finite Bellaterra evidence. D58 sweeps the 4-state binary trivial-Rist(1) stratum: of 7,276 minimal-4 canonical classes, 7,062 proved nontrivial Rist(1), 62 abelian, 29 bireversible with trivial Rist(1) (6 identified VF/VS,15 open) and 131 non-bireversible open; no counterexample; Caponi PDF inaccessible. D59 Stage2 reduces finite-rigid stratum: no level-transitivity needed for D54-1 under root action C2; 3,171 infinite-witness, 1,018 K_i=G infinite-rigid, 160 finite groups; 2,713 remain open; 44 finite groups close 4 Stage1 codes (146→142 open). D60 Stage3 3-state ternary exact screen: raw 4,251,528 →59,963 minimal-3 canonical classes; 44,630 proved nontrivial Rist(1), 611 exact abelian, 353 certified finite nonabelian, 14,369 open (128 bireversible); binary Prop3.9 not applied to ternary; D60 exact S_d word-identity/rigid-witness/abelianity/finite-group criteria reusable. D61 Stage4 2-state m-ary exact screen m=2/3/4: 9/141/2144 minimal-2 canonical classes; disjoint rigid/abelian/finite/open counts 0/6/0/3, 26/36/10/69, 241/219/116/1568; m=2 three computational survivors closed by classical six-group binary classification; activity dichotomy no extra elimination. D62 reduces M1 via finite-normal quotient Q=S/(R0R1) with VF/VS equivalence to G, finite-index subdichotomies, and exact K_i diagnostics (126 equal/69 proper/12 unresolved on 69 D61 open; 207 proper/177 unresolved on 128 D60 bireversible); quotient-extraction and normal-chain obstructions remain. **D63 REFUTES D-A′ unconditionally in binary finite-state level-transitive: `B(2,Z)⋉Z²` Nekrashevych–Sidki action has trivial rigid stabilizers and non-VF/non-VS, but exponential classes via linear quotient. T remains OPEN; D-A′ withdrawn; replacement class-exponential structural gate OPEN.** Still OPEN: proper-K M1 testbeds, residual M2 replaced note, L1; 4-state open remainders (2,713+142); ternary 14,369; 2-state m=3 open69/m=4 open1568; general m≥5 symbolic; a3_094; a3_cafed solvable. | Route D | 30m/ordered loop |
 | D-C | **REFUTED by D37; Basilica-like branch closed except d>1:** D42-D51 prior families disqualified/resolved; D49-D51 Bas_2(O_2²) obstructions/critical exponent; D52 PROVES every proper quotient of Bas_2(O_2²) virtually nilpotent (no quotient transfer to Basilica/exp-class group); D53 supplies universal cycle-product invariant + `δ–q` criterion and proves GS3/Hanoi section validity is a finite abelianization code; D56 formalizes class-level q=3 lift, shows class rotations beat exact diagonals (`bababa`), proves free-product cancellation-free entropy obstruction λ<1.70, but K-collapse/finite quotient merges and missing iterability leave U2 class growth OPEN; GS3 word growth is OPEN. D55 supplies exact binary-a3 section data, refutes natural regular-branch/abelian-code structures, proves a one-step matched-cost q=2 block lifting for `b` (iterability OPEN) and identifies the candidates with groups 2423/866 of arXiv:0803.3555; U3 class/type growth remains OPEN. D57 settles exact section-image validity for Bas_2(O_m^d) as a pure abelianization code, proves finite-index transfer/quotient reductions and the two-phase K-distinct lifting chain 17→132→516 is subcritical; U1 class growth/finite-index embedding open. Remaining open only Bas_s(O_m^d) d>1 restricted lifting/subgroup/class-poor; GS3/Hanoi/a3_094/U3 separate. No class-poor candidate. | Route D | refuted; d>1/U2/U3 |
 | D-intrans | Pro-2 quotients no LT; a2t_0a03 closures loop G; a2t_a15 RESOLVED as VF non-solvable ≅S3 *_<z> V4 (D28): infinite, ell≥5, trivial rigid all-n; finite kernels n3-5; D6-D/tame-vs-type-rich for other groups open. | Route D | hourly loop |
 | F8-H8 repair | **F8 universal REFUTED** (G1p); literal level-local m=1 F8-H8 also REFUTED by G1r A7 automaton (E_cl9). Must require m≥2 and/or global H8. H8 excludes D3 counterexamples/|P|≤11; G1r proves H8 only gives K∩B8=1 and |B8|≤|B4(P)|², not injective on B8; root screens E_P 6-9 possible. Global-H8 short-presentation criterion; safe R2 add E_P≥17⇒E_cl≥17. G1s: cyclic-section cycle-sum invariant; explicit global-H8 non-finite m=2 window lifts with delayed kernels (A9 E_P16 E_cl≥582, PSL2(11) E_P8 E_cl≥74) show branch (i) nonempty, non-tight, and still E_cl≥17; root pairs have infinite F/N8 so short-presentation criterion weak. Delayed/tight/E_P≤16 branches remain GOAL. | F8 repair / residual G1 | hourly loop |
@@ -69433,7 +72815,14 @@ Prove B-G2/B-G3 density or inverse-expectation bound along geometric radii, and 
 Prove C-MH1′ + C-MH2a or C-MH2b: geometric radii `R_j`, levels `n_j`, and one nonabelian screen term `>=e^{cR_j}` (equivalently SD `E_cl^{G_{n_j}}(B_{R_j})>=e^{cR_j}`). RC2-2/RC2/RC3-4 gives exponential classes at all large radii. Done.
 
 ### Recipe T-D (structure trichotomy)
-Prove corrected D-A′ (finite rigid stabilizers => VF or VS) and D-C (infinite rigid stabilizers + not VS => type-rich), giving S'' so every level-transitive exponential-growth group is VF, VS, or type-rich. VF uses D3, VS uses D4, type-rich uses D6. Non-level-transitive groups need separate handling. **WARNING (D37): D-C is REFUTED by Basilica B (type-poor exp-growth infinite-rigid non-VS); S''/T-D as stated cannot close T and needs replacement.**ng.
+Prove corrected D-A′ (finite rigid stabilizers => VF or VS) and D-C (infinite rigid stabilizers + not VS => type-rich), giving S'' so every level-transitive exponential-growth group is VF, VS, or type-rich. VF uses D3, VS uses D4, type-rich uses D6. Non-level-transitive groups need separate handling. **WARNING (D37): D-C is REFUTED by Basilica B (type-poor exp-growth infinite-rigid non-VS); S''/T-D as stated cannot close T and needs replacement. WARNING (D63): D-A′ is ALSO REFUTED even in binary finite-state level-transitive groups by `B(2,Z)⋉Z²`; Recipe T-D is dead as stated and must split off/class-rule affine scale-invariant finite-rigid groups (they have exponential classes via their virtually free linear quotient).**
+
+### Recipe T-D′ (renewed Route D plan; open)
+For a level-transitive finite-state exponential-growth group G:
+(a) **finite rigid stabilizers:** use Gate D-E: if G has a non-VS linear representation/quotient, BCLM (D64-5, D64-2) gives exponential classes; if G is VS, BC/D4 gives exponential classes; if G is non-elementary VF, D3 gives them. The only residual is a genuinely non-linear, non-VF, non-VS, finite-rigid group (OPEN; no known example; finite-rigid proper-K_i M1/L1 remain conditional subcases). D63's affine counterexample to D-A′ is harmless because D64-5 places it in the BCLM exit.
+(b) **infinite rigid stabilizers:** revised D-C′ direct class growth for type-poor groups (K_d/matched lifting; U1 Bas_s(O_m^d), U2 GS3/Hanoi/a3_094, U3 residual open).
+(c) non-level-transitive D-intrans remains separate.
+Even a proof of D-E does not close T unless (b) and D-intrans are also resolved. T remains OPEN.
 
 ### Recipe F8
 F8 as stated is **REFUTED** (G1p): no universal finite-window theorem of that form holds. A repaired F8 would need explicit extra hypotheses excluding the D3 two-reflection counterexamples, then G1-D′/G2/G3 conditional scopes. F8 alone never yields T; promote via Recipes T-A/B/C.
@@ -69462,7 +72851,8 @@ F8 as stated is **REFUTED** (G1p): no universal finite-window theorem of that fo
 | A10 numbering / RA37 | A10 uses `A10-RA34`, `A10-RA37` to avoid collision with A6 `RA29..RA34`; A10-RA37 infinity of `a2t_a15` is conditional on the unproved all-`k` root-permutation hypothesis (verified only to `k=6`). |
 | RB43 scope | Rate-gap exclusion of `W_1` and preference for `W_{D-1}/W_{D-2}` are proved/computed at the W4 R≤10 window (W1 exclusion asymptotic only when top word growth exponential and W1 bounded); other moving bottoms are not excluded asymptotically without rate-gap bounds. |
 | Route D Grigorchuk/GS3 growth labels | Earlier Route D/D2 table listing Grigorchuk group as exponential growth is withdrawn: Grigorchuk and Fabrykowski–Gupta have intermediate word growth. Corrected 2026-12-20: the D5/Route D status of **GS3 as an exponential bounded branch case is also withdrawn**: J. Bartholdi, arXiv:math/0201293 v3 (23 Nov 2017) is marked withdrawn and explicitly says it is open whether Gupta–Sidki growth is intermediate or exponential (confirmed via arXiv abstract page). Remaining exponential bounded branch cases: Basilica, Hanoi3 (subject to their existing sources) + Bellaterra VF; GS3 is an OPEN-growth probe, not a confirmed T instance. |
-| D-A′ domain | D-A′ is only a finite-state/self-similar/fixed-alphabet level-transitive claim. D9-3 shows the arbitrary f.g. level-transitive tree-action version is false (SL(3,Z) coset tree with trivial rigid stabilizers); do not cite D-A′ without finite-state/fixed-degree hypotheses. |
+| D-A′ domain / D63 refutation | D-A′ was only claimed for finite-state/self-similar/fixed-alphabet level-transitive groups; D9-3 refuted the arbitrary f.g. tree-action version via SL(3,Z). D63 now REFUTES even the binary finite-state level-transitive version by `B(2,Z)⋉Z²` with the Nekrashevych–Sidki action (trivial rigid stabilizers, non-VF, non-VS; exponential classes via linear quotient). Do not cite D-A′ as a theorem; use only its valid conditional lemmas (D32, D54-1, D54-3, D54-4, D62-1/3) and the D63 counterexample. |
+| D54-2 finite-intersection wording (D63) | D54-2's conditional van Limbeek closure is valid only when the self-copy chain is ambient-normal at EVERY step AND has finite intersection. D63 shows `R_i=1`, `K_i=G`, scale-invariance do not force the natural θ-chain to have finite intersection or normality: θ²(G)=(2Z)²⋊B is non-normal and ∩θ^n(G)={0}×B is infinite. Scale-invariance gives some (non-normal) finite-intersection chain, not the natural one. |
 | D6-7 parenthetical | Spine lemma is proved for d=3; the report's parenthetical about odd prime d is garbled/not valid as stated: for d=5, <(12),(345)> is intransitive with no fixed letter (and (12)(34) for d=4). Do not cite spine lemma for d≥4. |
 | RB46.2 general bound | `N_{D,D-2}≤min{N_{D,D-1},N_{D-1,D-2}}` is FALSE: composite fiber sums top fibers over lower-fiber points, so general bound is `N_{D-1,D-2}≤N_{D,D-2}≤N_{D,D-1}·N_{D-1,D-2}`; equality `N_{D,D-2}=N_{D-1,D-2}` holds only when top projection is injective on the ball. Collapse identity RB46.1 remains valid. |
 | C8-3 proof step | The claim `f(N)⊆pN ⇒ f=pB` for an endomorphism of an abelian p-group is FALSE with uneven exponents (e.g. N=Z/p⊕Z/p², f(x1)=p g2). The theorem's order bound and consequences remain valid via `f^k(N)⊆p^k N` and the binomial valuation argument; patch proof accordingly. |
@@ -69529,6 +72919,12 @@ F8 as stated is **REFUTED** (G1p): no universal finite-window theorem of that fo
 | F8-H8 level-local scope | Literal level-local F8-H8 at m=1 is REFUTED by G1r A7 3-state automaton (B8=554,ratio1.8,sat.22,E_cl9,non-finite; K1=1 makes H8 vacuous at m=1). F8-H8 must require m≥2 (conservatively m≥3 and/or global H8). Also H8 does NOT imply π injective on B8 or |B8|≤|P|; only K∩B8={1}, |B8|≤|B4(P)|². Safe repair R2 adds E_P(B8(P))≥17. |
 | D53 caveats (2026-12-20) | D53-2 `δ>q` impossibility must be read as no unbounded/iterable family above the fixed-point threshold (bounded/trivial protocols are not excluded). D53-4 GS3 syllable display `R=2m±1` omits `m=n`; correct `R=m+n=2m+ε, |ε|≤1`. Capacity argument uses only `m≤(R+1)/2`, so the `q≥3` conclusion is unaffected. No invalidating error; D53-3 regular-branch inputs are literature hypotheses. |
 | D51 raw clean-family count audit (D57) | D51-3 reported a 14-word clean family at composition `(2,2,2,2)` with raw local exponent `log84/log14≈1.6789`. D57-3 shows those 14 cyclic words collapse to only 5 `K_{12}` values and 5 `G_4` classes (same partition), so raw cyclic-word counts cannot certify 14 classes. D51-3 was already labeled diagnostic without a conjugacy invariant; use 5-class K-distinct counts if citing certified classes. |
+| D59-2 infinite-order proof correction | D59-2 infinite-order criterion is valid, but the report's repeated-path display `(u^{M^n})|_{v^n}=u^{r^n}` is not generally correct (section of a power at a fixed vertex multiplies section powers, not iterate exponent r^n). Correct proof: if u had finite order T=2^s, M even gives ord(u^M)≤T/2, hence `ord(section) | ord(u^M)≤T/2`; but section equals u^r with r odd, ord(u^r)=T, contradiction. Fixed-vertex requirement still essential; nonfixed section equality counterexample remains valid. |
+| D64 source/scope caveats | BCLM Theorem 1.1's theorem sentence omits “finitely generated”, supplied by §1 standing setup and Corollary1.3; apply only to f.g. groups. Nekrashevych–Pete Corollary1.2(3) omits the f.g. quantifier on A, though one-sided scale-invariant definition requires f.g. G; non-f.g. A gives non-f.g. G outside finite-state/T/BCLM. Characteristic-polynomial separation proves non-VS exponential class growth only; in VS non-VN case χ is polynomial and BC supplies exponential classes. D64-5 says “unless G virtually nilpotent”, not “unless A virtually solvable”, because A=⟨diag(2,1)⟩ gives G VS non-VN with exponential classes. D-E is a GOAL, not proved exhaustion; no known finite-state example in residual (iv). |
+| D62 authorship/literature scope corrections | Verified arXiv:2006.16121 / Izv. Math. 85(6) (2021) authors are Grigorchuk–Leemann–Nagnibeda (not Francoeur–Garrido); HAL hal-03058573 / arXiv:2011.13310 is Francoeur–Leemann (not Le Maître–Wesolek). Only general Goursat Lemma 3.1 transfers to arbitrary finite-state self-similar groups; just-infinite/subdirect, SIP, structure-lattice, branch-action, regular-branch results require branch/just-infinite/SIP hypotheses that fail for infinite finite-rigid groups. D62-1 finite-normal quotient Q is an abstract group without inherited tree action; do not reapply D54-1/branch theorems to it. |
+| D61 literature scopes and m=2 classical closure | Corrected scopes: Woryna's infinite-family statement for BIR_{2,3} is changing-alphabet, not fixed ternary; Reznykov B_m growth is automatic transformation semigroup growth, not invertible group growth; Klimann reversible 2-state classes finite-or-free concern semigroups and a free semigroup does not imply free group (Aleshin dual relation). The 3 m=2 classes left open by the D61 exact sieve are all within the classical 2-state binary automaton group list (trivial,C2,C2^2,Z,D∞,C2 wr Z), all VF/VS, so m=2 has no genuine open family (exact code-to-group mapping not performed). Capped BFS/finite-level caps remain inconclusive. No binary Prop3.7/3.9 transfer to m≥3. |
+| D60 local-filter capacity and bireversible-convention corrections | First D60 pass used reverse-adjacency arrays sized 3 while a d=3,|Q|=3 automaton can have indegree up to d|Q|=9, producing 263 false local rigid eliminations; verified 317 local candidates and found only 54 valid, reprocessed all 263 through the full cascade; final counts use corrected arrays. Correct bireversible definition requires both forward transition maps q↦q|_a bijective for every a and the combined map (q,a)↦(π_q(a),q|_a) bijective; one-sided combined-only test gave 556, corrected count 197. Capped word-identity/Schreier searches are always inconclusive, never proof. Binary Prop3.7/3.9 not transferred to ternary (Grigorchuk-Savchuk explicit nonbinary warning). Finite-level pre-filters/cert level-4 cap diagnostics only; finite-cert failure is not infiniteness. |
+| D58 sweep convention/citation caveats | 3-state calibration of D58 canonicalization gives 195 total minimal-symmetry classes versus literature 194 (exact minimal-3 count 184 matches; smaller-size count 11 vs10), so 4-state canonical class counts are a reproducible convention and not claimed equal to Caponi's. Caponi thesis PDF was inaccessible (Cloudflare403/meta only); finite/abelian tables were not used. Finite-level diagnostics (orders/section images/transitivity) are not all-n proofs. Bireversible⇒trivial Rist(1) uses binary finite-state Prop3.9+3.7 only. |
 | D57 root-degree correction | `Bas_2(O_2^2)` has root degree 2 and 4 generators (`ds=4`), not root degree 4; D57-1 uses this and reproduces D49–D52 recursions exactly. No prior conclusion changed. |
 | D54 caveat (2026-12-20) | D54-3(5) phrasing "G admits an injective index-2 self-embedding" in the proper-`K_i` case is inaccurate: when `R_i=1` and `[G:K_i]=m<∞`, D32-1 gives `S≅K_i` and `[G:S]=2`, i.e. two finite-index subgroups of indices `2` and `m` abstractly isomorphic, not a self-embedding `G→G` unless `K_i≅G`. The genuine index-2 self-embedding `θ` applies in M2 where `K_i=G`. The M1 scale-constraint conclusion is unaffected. |
 
@@ -69540,6 +72936,7 @@ F8 as stated is **REFUTED** (G1p): no universal finite-window theorem of that fo
 - Assembly recipes §9 are updated only when a proved/conditional premise changes; never insert a GOAL as a premise.
 - Keep this file, `docs/analytic_proof_worklog.md`, `docs/lemma_audit_2026-12-16.md`, `docs/proof_programme_status.md`, and `docs/no_automata_survives_dashboard.md` synchronized.
 
+---
 
 # FILE: docs/proof_programme_status.md
 
@@ -71635,6 +75032,42 @@ See `docs/agent_routeD57_report.md`.
 PROVED UNDER LIT HYP exact section image for Bas_2(O_m^d) as abelianization code (rank d(m+1)); root degree of Bas_2(O_2²) is2 not4; no finite-index regular-branch-over-itself subgroup. PROVED finite-index class transfer and quotient embedding reduction; one-sided C^m≤ψ(N) reservoir. COMPT K_n counts 1122 at length8; D51 clean14→5 K classes; K-distinct length8 graph exponent1.724, exact two-phase 17→132→516 subcritical 2.205<3.25. No exp/class-poor proof; U1 OPEN.
 
 
+## Route D58 4-state binary sweep report (2026-12-20)
+See `docs/agent_routeD58_report.md`.
+PROVED exact word-identity BFS, rigid-witness, abelianity certificates. Sweep of 1,048,576 raw 4-state binary automata →7,276 canonical minimal-4 classes; 7,062 proved nontrivial Rist(1); 62 abelian; 29 bireversible trivial Rist(1) (6 identified VF/VS, 15 open); 131 non-bireversible open (3 non-level-transitive). No counterexample; D-A′ OPEN. Caponi PDF inaccessible; 3-state calibration 195 vs194 convention caveat recorded.
+
+
+## Route D59 4-state finite-rigid Stage2 report (2026-12-20)
+See `docs/agent_routeD59_report.md`.
+PROVED D59-1 finite-normal exclusion without level-transitivity (root action C2 + K_i=G); D59-2 finite/infinite order tests (proof corrected via order divisibility); D59-3/4 exact K_i and finite-group certificates. Stage2 7,062: 3,171 infinite-witness, 1,018 K_i=G infinite-rigid, 160 finite groups; 2,713 remain open. D58 residual214: 44 finite groups close four codes; open146→142. No counterexample; D-A′ OPEN.
+
+
+## Route D60 ordered sweep Stage3 3-state ternary report (2026-12-20)
+See `docs/agent_routeD60_report.md`.
+PROVED exact S3 word-identity BFS, degree-3 rigid-witness, abelianity, Schreier-kernel finite-group criteria. Full exact enumeration: 4,251,528 raw → 59,963 minimal-3 canonical classes (plus 3+141 smaller classes). Partition: 44,630 proved nontrivial Rist(1), 611 exact abelian, 353 certified finite nonabelian, 14,369 OPEN (128 bireversible; root C2 1,865/C3 2,360/S3 10,144). Correct bireversible 197 (42 abelian,27 finite const,128 open); binary Prop3.7/3.9 not applied to ternary. Audit fixed reverse-adjacency capacity bug (263 false local eliminations reprocessed; 54 valid) and bireversible convention 556→197. No counterexample; D-A′ OPEN.
+
+
+## Route D61 ordered sweep Stage4 2-state m-ary report (2026-12-20)
+See `docs/agent_routeD61_report.md`.
+PROVED exact S_m word-identity, degree-m rigid witness, abelianity, finite-group criteria, minimal-2 criterion, and activity dichotomy (nonabelian 2-state m-ary ⇒ exponential activity). Enumeration m=2/3/4: 9/141/2144 minimal-2 classes; disjoint screen rigid/abelian/finite/open = 0/6/0/3, 26/36/10/69, 241/219/116/1568; bireversible 2/12/78 (open 0/2/19). Literature scopes corrected (Woryna changing alphabet; Reznykov semigroup; Klimann free semigroup); m=2 three computational survivors closed by classical six-group binary classification. No counterexample; D-A′ OPEN.
+
+
+## Route D62 D-A′ M1 quotient reduction and K_i diagnostics (2026-12-20)
+See `docs/agent_routeD62_report.md`.
+PROVED D62-1 finite-normal quotient Q=S/(R0R1)≅K_i/N_i with VF/VS equivalence to G; D62-2 finite-index proper-K dichotomies and normal-chain obstruction; D62-3 finite-level index divisibility e_n|m. Exact ternary K_i diagnostics: 69 D61 open classes → 126 exact equal/69 exact proper/12 unresolved; 128 D60 bireversible → 207 exact proper/177 unresolved. Bibliographic corrections: Grigorchuk–Leemann–Nagnibeda; Francoeur–Leemann; branch/SIP theorems inapplicable. No counterexample; M1/D-A′ OPEN.
+
+
+## Route D63 D-A′ REFUTED by affine scale-invariant counterexample (2026-12-20)
+See `docs/agent_routeD63_report.md`.
+**D-A′ is REFUTED even in binary finite-state level-transitive groups:** `G=B(2,Z)⋉Z²` with the Nekrashevych–Sidki binary action is f.g., finite-state (19-state closed section set; N–S 2004), faithful, all-level transitive, has all discrete vertex rigid stabilizers trivial, and is neither virtually free (contains Z²) nor virtually solvable (linear part B is virtually free non-elementary). The 4-ary sibling GL₂(Z)⋉Z² (15 states) also works. T is NOT refuted: projection to B separates conjugacy classes and B has exponential conjugacy growth. D62-1 remains valid; example lies in M2 (`K_i=G,R_i=1`); θ²(G)=(2Z)²⋊B nonnormal and ∩θ^n(G)={0}×B infinite, correcting D54-2 finite-intersection wording. D-A′ gate withdrawn; Route D replacement class-exponential gate OPEN; M1 proper-K remains open (five D58 bireversible codes exact strict index-2 K_i levels3/4).
+
+
+## Route D64 affine/linear repair and gate D-E (2026-12-20)
+See `docs/agent_routeD64_report.md`.
+PROVED UNDER LIT HYP (BCLM Thm1.1/1.2, BC Thm1.1): every f.g. affine `G=A⋉Z^d` with `A≤GL_d(Z)` is virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth. Thus D63 counterexample class and all N–P Cor1.2 examples are class-exponential or polynomial; D-A′ remains refuted but affine cases are harmless for T. Replacement gate **D-E** formulated: finite-rigid exponential groups exit via non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or genuinely nonlinear residual (OPEN; no known finite-state example). T remains OPEN; renewed plan drafted.
+
+---
+
 # FILE: docs/q_distortion_candidates.md
 
 ---
@@ -71708,6 +75141,7 @@ survivor has emerged yet.
 Files: `output/q_distortion_candidates.json/.csv`,
 `data/q_distortion_candidates.json`.
 
+---
 
 # FILE: docs/random_walk_graph_audit.md
 
@@ -71801,6 +75235,7 @@ a priori lower bound on `r_z(B)` or the affine-orbit graph expansion.
 - Earlier random-walk/automaton references checked in the worklog:
   arXiv:2503.12735, math/0612421, 0802.2837, hal-04152100.
 
+---
 
 # FILE: docs/relative_conjugacy_entropy_profile.md
 
@@ -71877,6 +75312,7 @@ Every existing bound is a shadow of one term: quotient monotonicity controls
 Kneser/sumset route is an attempt (currently too weak) to lower-bound the
 ball conditional entropy inside the abelian layer.
 
+---
 
 # FILE: docs/relative_entropy_tcoset_profile.md
 
@@ -71924,6 +75360,7 @@ convolution) is the concrete next step.
 In every tested example `H(O|D,V)=0` and the consistency count `V→O` is 0,
 confirming Lemma 15 empirically.
 
+---
 
 # FILE: docs/results.md
 
@@ -72048,6 +75485,7 @@ Note: GAP verification has 26 additional `TIMEOUT` rows (order bound 5000 exceed
 - Outputs: `output/profiles_3axis.{csv,json}`, `profiles_2axis.{csv,json}`, `region_boxes.{csv,json}`, `region_separation.{csv,json}`, `fibers.{csv,json}`, `projection_residuals.{csv,json}`, `generative_parameters.{csv,json}`, `non_automaton_records.{csv,json}`, `plot_2axis.png`, `plot_3axis.png`, `summary.json`.
 - Data: `data/extracted_datum.json`, `data/profiles_full.json`, `data/cloud_summary.json`, `data/gap_maximal_chains.json`, `data/step0_summary.json`, `data/writeback_summary.json`, `data/atlas_schema.json`.
 
+---
 
 # FILE: docs/round3_independent_validation.md
 
@@ -72099,6 +75537,7 @@ matches every stored value:
 Conclusion: no screening bug detected in the stage-1/stage-2 pass; these are
 verified proxy near-misses that fail the exact stage-4 class check.
 
+---
 
 # FILE: docs/round3_survivor_structure.md
 
@@ -72159,6 +75598,7 @@ the ball; cutoff `e^{-0.4}=0.67032` is just exceeded). Exact stage 4 at level
 Thus the 68% cycle-type fiber splits into dozens of genuine conjugacy
 classes: the stage-2 pass is a cycle-type proxy artifact, not class-poorness.
 
+---
 
 # FILE: docs/route_recovery_plan_2026-12-20.md
 
@@ -72244,11 +75684,11 @@ Purpose: reset each route after recent refutations (D37/C/D-C and A-O4/S'-NF; D4
 ---
 
 ## Route D recovery plan — direct exponential class growth for type-poor infinite-rigid groups
-**Why reset:** D-C type-richness is refuted by Basilica; D-A′ still open generally. But Basilica itself is now disqualified by D42 direct class growth. New route D′: classify finite/infinite rigid and prove exponential classes directly when not type-rich.
+**Why reset:** D-C type-richness is refuted by Basilica; **D-A′ is REFUTED by D63 (2026-12-20)** even for binary finite-state level-transitive groups (`B(2,Z)⋉Z²` with trivial rigid stabilizers, non-VF/non-VS, exponential classes via linear quotient). D64 proves every f.g. affine `A⋉Z^d` with `A≤GL_d(Z)` is VN/polynomial or exponential-class (BCLM/BC), so the affine counterexample class is harmless for T. Basilica is disqualified by D42 direct class growth. New route D′: classify finite/infinite rigid and prove exponential classes directly for all non-VF/non-VS groups.
 
 **Objectives**
 1. Prove revised D-C′: exponential-growth groups with infinite rigid stabilizers and not VS have exponentially many conjugacy classes (allowing type-poorness), using direct invariants like `K_d`/cycle-product/multiset lifting, or identify a genuine class-poor counterexample.
-2. Finish D-A′ general: M1 proper K_i, M2 non-VF non-solvable exclusion, L1 profinite rigid lifting; extend beyond binary ≤3-state trivial rigid.
+2. ~~Finish D-A′ general~~ **Gate D-E (replacement; OPEN)**: finite-rigid exponential finite-state groups exit via (i) non-VS linear representation/quotient (BCLM Thm1.1/1.2 + D64-2 quotient transfer), (ii) VS (BC/D4), (iii) VF non-elementary (D3), or residual (iv) genuinely nonlinear non-VF/non-VS. Exits i–iii proved; prove residual empty/class-exponential or construct example. Keep valid conditional lemmas D32/D54/D62 and M1 proper-K_i/L1 testbeds.
 3. Handle D-intrans (non-level-transitive pro-2 quotients) and specific groups GS3, Hanoi3, a3_094.
 
 **Literature reconnaissance**
@@ -72256,12 +75696,12 @@ Purpose: reset each route after recent refutations (D37/C/D-C and A-O4/S'-NF; D4
 
 **Attack sequence**
 - D1: Generalize D42 `K_d` + balanced lifting to regular branch/weakly branch groups with exponential growth (e.g. GS3, Hanoi3, a3_094); prove exponential conjugacy lower bounds or find obstruction.
-- D2: D-A′ M1/M2: classify finite-rigid binary/d-ary automaton groups; use D32 Goursat/Euler, D38 3-state classification, Bellaterra/`F_3`/`F_2×Z` countermodels; L1 profinite lifting via explicit compatible rigid elements or counterexample.
+- D2: finite-rigid Gate D-E: linear/affine class already killed by BCLM+D64-2; attack residual genuinely nonlinear finite-rigid groups, M1 proper-K_i quotient extraction/normal chain (D62-2), five D58 bireversible proper-K_i testbeds, d≥3 finite-rigid, L1 profinite lifting.
 - D3: `Bas_s(O_m^d)` d>1 restricted lifting critical exponent / class-poor; D52 structural transfer.
 - D4: Non-level-transitive `D-intrans` and pro-2 quotient bounds.
 
-**Gates targeted:** revised D-C′, D-A′ (M1/M2/L1), D-intrans, Basilica-like d>1.
-**Success/refutation:** prove revised D-C′+D-A′ for level-transitive exponential groups (closes T via Route D), or find genuine subexponential-class finite-state group.
+**Gates targeted:** revised D-C′, finite-rigid class-exponential replacement (D-A′ refuted by D63), D-intrans, Basilica-like d>1.
+**Success/refutation:** prove revised D-C′ + class-exponential theorem for all finite-rigid non-VF/non-VS groups (closes T via Route D), or find genuine subexponential-class finite-state group.
 
 ---
 
@@ -72281,6 +75721,14 @@ The following are the concrete unresolved automaton families/cases; every loop t
 - Current status: binary a3 candidates proved non-solvable/non-VF with all-`n` `ell(G_n)≥1+floor(n/2)` and D′-NF-compatible; D55 proves exact section image/Goursat obstructions (`G'×G'⊄L`, `H×H≤L`), refutes natural regular branching, gives exact 4-block one-step matched-cost q=2 lifting for candidate `b` (mixed-alphabet iterability open; `cc` lacks 4-cycle), and identifies them as groups 2423/866 of arXiv:0803.3555; type/class growth open. Ternary residual small-order cases unresolved though small screens show no exponential candidate; general finite-state automata are the target of Routes A–D.
 - Tasks: (a) extend direct conjugacy invariant `K_d`/lifting methods beyond single-ray/Basilica structures; (b) test type-poorness/type-richness on binary a3 candidates; (c) prove/refute general structural gates A-O3/D-A′/C-MH1′; (d) systematically screen remaining small-alphabet/small-state automata for class-poor/exponential clues.
 
+**Ordered \(n\)-state/\(m\)-alphabet sweep (user-directed, 2026-12-20):**
+1. **Stage 1 (D58 completed, reduced):** 4-state binary trivial-`Rist(1)` stratum. Raw `1,048,576` → `7,276` canonical minimal-4 classes. `7,062` proved nontrivial `Rist(1)` via exact rigid witnesses; `62` exact abelian; `29` bireversible (trivial `Rist(1)` under binary finite-state lit), of which `6` identified VF/VS, leaving `15` nonabelian bireversible open and `131` non-bireversible open (`3` non-level-transitive). No counterexample; exact word-identity/rigid-witness/abelianity criteria reusable. Caponi PDF inaccessible; 3-state calibration 195 vs194 convention caveat. Next focus within Stage1: resolve 15+131 open classes (higher-length rigid witnesses, finite presentations/group classification, D54 tests); Caponi full text if accessible.
+2. **Stage 2 (D59 completed, reduced):** 4-state binary finite-rigid / D-A′ survivors. Of 7,062 nontrivial-Rist(1) classes: 3,171 proved infinite-order rigid witnesses, 1,018 exact K_i=G ⇒ infinite rigid (D59-1), 160 proved finite groups (orders 8–512, proper K_i); **2,713 remain OPEN** (435 finite-witness: 242 proper + 193 surj5; 2,278 unresolved: 564 proper + 1,714 surj5). D58 residual 214: 44 proved finite groups orders4–16 (closing codes 3423/4074/14719/15339), so D58 open 146→142. D59-1 removes level-transitivity (root action C2); D59-2 proof corrected via order divisibility. Next: resolve 2,713 Stage2 open classes and 142 D58 open classes.
+3. **Stage 3 (D60 completed, reduced):** 3-state ternary exact screen. Raw `4,251,528` (`162^3`) → `59,963` minimal-3 canonical classes plus `3` size1 and `141` size2. Of 59,963: `44,630` proved nontrivial `Rist(1)` via exact degree-3 witnesses; `611` exact abelian; `353` certified finite nonabelian (orders 6–216; total finite remainder 784 incl 431 abelian); **`14,369` OPEN** (root C2 1,865/C3 2,360/S3 10,144; 128 bireversible). Correct bireversible count `197` (42 abelian+27 finite nonab+128 open); binary Prop3.7/3.9 NOT applied to ternary. Audit fixed reverse-adjacency capacity (3→9, 263 false local eliminations reprocessed) and bireversible convention (556→197). Next: resolve 128 open ternary bireversible and guarded K_i/longer searches on open codes.
+4. **Stage 4 (D61 completed, reduced):** 2-state \(m\)-ary exact screen (m=2,3,4) plus general-m activity dichotomy. Minimal-2 canonical classes: 9/141/2144. Disjoint rigid/abelian/finite/open: 0/6/0/3, 26/36/10/69, 241/219/116/1568; bireversible 2/12/78 (open 0/2/19). m=2 three computational survivors closed by classical six-group binary classification; no binary Prop3.7/3.9 transfer to m≥3. General m≥5 symbolic families remain open (m=5 raw 14,745,600 not enumerated). Next: resolve 2+19 open 2-state bireversible, 69 ternary open classes, and reversible/finite-certificate searches.
+5. **Stage 5 (in progress, D62/D63):** D62 reduces binary M1 via finite-normal quotient Q=S/(R0R1)≅K_i/N_i with VF/VS equivalence, finite-index subdichotomies, normal-chain obstruction, and exact K_i index sieve (e_n|m). Exact ternary diagnostics: 126 equal/69 proper/12 unresolved on 69 D61 open; 207 proper/177 unresolved on 128 D60 bireversible. **D63 REFUTES D-A′ even in binary finite-state level-transitive groups** via `B(2,Z)⋉Z²` (trivial rigid, non-VF/non-VS, 19-state N–S binary action); T unaffected because linear quotient B gives exponential classes. Stage5 replacement gate: class-rule finite-rigid non-VF/non-VS groups (affine/scale-invariant class via virtually-free quotient first) plus remaining proper-K M1 testbeds and L1. D-A′ must not be cited as open/true.
+Each stage must produce either a reusable structural criterion or a genuine counterexample/open candidate; finite classification data alone are labelled computational/literature.
+
 ---
 
 ## F8 repair plan (secondary, conditional)
@@ -72294,6 +75742,7 @@ The following are the concrete unresolved automaton families/cases; every loop t
 3. At most one focused agent; light single-threaded computation only; integrate any literature theorem as PROVED UNDER LITERATURE HYPOTHESES.
 4. Audit adversarially; integrate into the six shared docs; log corrections; report concisely with gate, literature found, proved/reduced/refuted, and exact open remainder.
 
+---
 
 # FILE: docs/schema_mapping.md
 
@@ -72387,6 +75836,7 @@ extended-DB notes.
   for every automaton record; this degeneracy is reported in
   `docs/results.md`, not hidden.
 
+---
 
 # FILE: docs/section_recursion_audit.md
 
@@ -72460,6 +75910,7 @@ and compare with the measured affine orbit sizes; vanishing classes should
 reduce to linear orbits, while nonvanishing classes account for the
 64-element affine orbits.
 
+---
 
 # FILE: docs/seed_format.md
 
@@ -72564,6 +76015,7 @@ Atlas additions-only tables (`writeback_seeds.py`): `seed_registry`, `seed_cloud
 - Treat `margin > 0` (with type-poorness) as a necessary boundary check; a candidate must survive exact stage-4 ball-class counts (the cycle-type proxy produced false positives such as `a2t_ef03468c01`).
 - New seeds are new constructions, not recoveries of atlas groups; all are clearly separated in the new tables.
 
+---
 
 # FILE: docs/shannon_class_entropy_rerank_audit.md
 
@@ -72588,6 +76040,7 @@ This extends the earlier atlas audit: uniform-ball Shannon entropy is the
 only current statistic that certifies all tested stage-1-unsaturated exact
 cores, though no a priori proof exists yet.
 
+---
 
 # FILE: docs/split_affine_orbit_audit.md
 
@@ -72662,6 +76115,7 @@ For `longrun_03` this gives `25 ≤ 37 = K(G)`, so the linear-algebraic
 formula already certifies a large total class number, though not yet the
 ball-restricted `E_cl(B_8) ≥ 17`.
 
+---
 
 # FILE: docs/stage2_near_miss_structure.md
 
@@ -72740,6 +76194,7 @@ That is a **2-state 3-group quotient saturation effect**, not evidence
 for a subexponential conjugacy-growth counterexample.  The exact class
 counts confirm the class-rich side at the next level.
 
+---
 
 # FILE: docs/state_ladder_results.md
 
@@ -72803,6 +76258,7 @@ deduplicated generators, 172 tasks, 34.0 s on 6 nice-19 workers.
 Files: `output/state_ladder_more_results.json/.csv`,
 `data/state_ladder_more_results.json`, `data/state_ladder_more_live.json`.
 
+---
 
 # FILE: docs/strategic_research_frame_2026-12-20.md
 
@@ -72869,7 +76325,7 @@ Use them as **tests of general mechanisms**, with explicit deliverables:
 Because A-O4/S′-NF and D-C are refuted as stated, current viable general paths are:
 1. **Route C** — C-MH1′ (kernel-ball entropy saturation/H_lift) + C-MH2a (centralizer-coset access) or C-MH2b (tree-aligned product cube).
 2. **Route B** — direct stable-limit shell inequality (B-G1) + superlinear girth/constant-chain (B-G2) + kernel product-sum (B-G3/B-G4).
-3. **Route D replacement** — direct exponential class growth for type-poor infinite-rigid groups (K_d/matched lifting generalization) + general D-A′ (M1/M2/L1).
+3. **Route D replacement** — direct exponential class growth for type-poor infinite-rigid groups (K_d/matched lifting generalization) + **D-A′ is REFUTED by D63** (`B(2,Z)⋉Z²` binary finite-state level-transitive: trivial rigid, non-VF/non-VS); D64 proves all f.g. affine `A⋉Z^d` are polynomial or exponential-class via BCLM/BC, so the affine counterexample class is harmless. New finite-rigid gate **D-E** (OPEN): exits via non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or nonlinear residual; valid conditional D32/D54/D62 lemmas retained. Quotient transfer D64-2 is a universal sieve: a T counterexample must have all quotients class-subexponential.
 4. **Route A replacement** — restricted S′-NF (finite-index regular branch/finite abelianization) + general D′-NF (A-O3).
 
 Each loop tick should name which universal gate/criterion it advances. Literature research must target that gate; audit must ask whether the result generalizes or only resolves a family.
@@ -72881,6 +76337,7 @@ Each loop tick should name which universal gate/criterion it advances. Literatur
 - If a tick produces only another family variant with no general criterion/lower bound, record it as closed and stop that line; do not repeat.
 - After each tick update six shared docs; mark gates CLOSED/REFUTED/OPEN; no re-litigating without new evidence.
 
+---
 
 # FILE: docs/two_axis_extrapolation_results.md
 
@@ -72925,6 +76382,7 @@ Run: `--workers 6 --seconds 300 --tag twoaxis5m`
   `h_exact=0.437, sat=0.013` for that core and `h_exact=0.425, sat=0.469`
   for A=4 09c7 family. No new exact class-poor candidate.
 
+---
 
 # FILE: docs/v2_results.md
 
@@ -73069,5 +76527,3 @@ Only `GuptaSidkiGroups(3)` and the global standard `GrigorchukGroup` expose K in
 - v2 outputs: `output/profiles_v2_3axis.{csv,json}`, `profiles_v2_2axis.{csv,json}`, `region_boxes_v2.{csv,json}`, `region_separation_v2.{csv,json}`, `fibers_v2.{csv,json}`, `projection_residuals_v2.{csv,json}`, `generative_parameters_v2.{csv,json}`, `projection_sensitivity_v2.{csv,json}`, `extrapolation_pilots.{csv,json}`, `realization_operator_pilot.{csv,json}`, `region_boxes_extended_v2.{csv,json}`, `region_separation_extended_v2.{csv,json}`, `fibers_extended_v2.{csv,json}`, `plot_2axis_v2.png`, `plot_2axis_extended_v2.png`, `summary_v2.json`.
 - v2 data: `data/minimal_automata.json`, `data/profiles_v2_full.json`, `data/cloud_summary_v2.json`, `data/pilots_full.json`, `data/pilot_generator_verification.json`, `data/cloud_summary_extended_v2.json`, `data/branch_subgroup_probe.json`, `data/writeback_v2_summary.json`.
 - Atlas write-back v2: status **success**; 13 new tables; backup `atlas_backup/atlas.sqlite` (sha256 `192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555`); modified db sha256 `156a886260b9d342175a4d850eae9a489ef450a7d15b0deb965107b7ee273fe7`; existing tables verified unchanged: 31. Details in `docs/atlas_writeback_v2.md`.
-
-
