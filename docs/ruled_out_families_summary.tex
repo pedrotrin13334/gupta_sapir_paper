@@ -1,0 +1,483 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\newcommand{\St}{\operatorname{St}}
+\newcommand{\Rist}{\operatorname{Rist}}
+\newcommand{\C}[1]{\mathbb{#1}}
+\newcommand{\fG}{f_G}
+\newcommand{\bG}{b_G}
+
+\title{Ruled-Out Families and Register of Proved Lemmas}
+\author{Internal summary of the no-automata-survives programme}
+\date{21 December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{Scope and status labels}
+
+Let $G$ be finitely generated with a finite symmetric generating set. Let $B_R(G)$ be its word ball and let
+\[
+  \fG(R)=\#\{[g]_G : g\in B_R(G)\}.
+\]
+Exponential conjugacy growth means $\fG(R)\ge e^{cR}$ for some $c>0$ and all large $R$. Subexponential conjugacy growth means $\fG(R)=e^{o(R)}$.
+
+The target theorem $T$ of the programme asserts that every finite-state Mealy automaton group of exponential word growth has exponential conjugacy growth. The Guba-Sapir conjecture asks for the same conclusion without the finite-state hypothesis. A counterexample to either statement must therefore have exponential word growth and subexponential conjugacy growth. Such a group is often also type-poor, meaning that its root cycle types or recursive conjugacy data have subexponential variety.
+
+This document lists families that have been rigorously excluded as counterexamples. Each sketch refers to entries in the internal ledger. The labels are PROVED, PROVED UNDER LITERATURE HYPOTHESIS, COMPUTATIONAL, and COMPUTATIONAL CERTIFICATE. Open families are not listed as ruled out.
+
+\paragraph{General quotient sieve.}
+Two elementary facts are used repeatedly.
+
+\begin{enumerate}[label=(\roman*)]
+\item If $H\le G$ has finite index, then every $G$-conjugacy class is a union of at most $[G:H]$ classes of $H$. Hence exponential conjugacy growth of $H$ implies exponential conjugacy growth of $G$. This is finite-index transfer D1.
+\item If $Q$ is a quotient of $G$, then images of $G$-classes lie in $Q$-classes, so $\fG(R)\ge f_Q(R)$ whenever the generating sets match or differ by bounded multiplicative constants. This is quotient transfer D64-2. Combined with finite-index transfer this gives the virtual quotient sieve D64-3.
+\end{enumerate}
+
+\section*{What the routes are and how the lemmas serve the programme}
+
+The programme has a shared foundation, four main routes A to D, a finite-window F8 repair track, and a separate alternating-tower track. The routes are complementary attacks on the same target T. The register in the appendix states the role of each proved lemma cluster in this architecture.
+
+\paragraph{Shared foundation.}
+The shared foundation supplies transfer and elimination tools that every route uses. Quotient and finite-index transfer move a class-growth lower bound between a group, its quotients, and finite-index subgroups. The virtually free, virtually solvable, and type-rich criteria eliminate algebraic classes whose class growth is already exponential. The finite-quotient screen toolkit converts information about a quotient into a lower bound on classes in the original group. Its purpose is to avoid reproving the same elementary cases in every route and to make every route compatible with quotient and finite-index operations.
+
+\paragraph{Route A: type-poor structural reduction.}
+Route A asks what a type-poor exponential-growth automaton group must look like. If the group is type-rich, D6 closes it immediately. If it is type-poor, Route A tries to prove that finite-level derived length, localization, Cover, or finite-quotient algebra forces the group to be virtually free or virtually solvable, where D3 and D4 apply. The lemmas in this route establish structural inequalities and exact derived-length formulas. They also show that some proposed structural closures fail. Basilica is type-poor and non-solvable with linear derived length, so D-C and A-O4 are false. Route A is therefore no longer a complete closure route. Its proved lemmas remain useful as screening tools and as structural input to the other routes.
+
+\paragraph{Route B: level-ball lifting and typical fibers.}
+Route B attacks T directly inside finite quotients of the tower. It compares the ball at one level with the ball at the previous level, tracks kernel elements, shell increments, class fibers, and centralizers, and tries to prove that the finite quotients already have exponentially many conjugacy classes in their word balls. The transfer lemmas justify passing from a finite quotient back to the ambient group. The kernel, girth, first-failure, and centralizer lemmas identify which levels contribute new classes and where collisions can occur. Some Route B lemmas are obstructions. The universal length-18 law and the free-deficit correction show that several naive free-word or girth arguments are impossible and force a direct stable-limit shell estimate.
+
+\paragraph{Route C: scaled diagonal and commutator mass.}
+Route C chooses geometric radii and growing quotient levels and tries to prove a finite-quotient class lower bound $e^{cR}$ in the ball. It splits into two tasks. C-MH1$'$ is metric access, meaning that enough short kernel or commutator elements can be represented inside the chosen ball. C-MH2a is centralizer fusion, meaning that small centralizers make conjugacy classes large. C-MH2b is collision and chief-layer fusion, meaning that nonabelian layers force many classes. The kernel-rank, contraction, centralizer, and lower-central lemmas in this route measure these two halves. The recent p-Basilica results D67 and D72 to D75 close the minimal-length half of metric access and reduce the remaining kernel-ball problem to a lifting or covering inequality.
+
+\paragraph{Route D: structural trichotomy and direct class growth.}
+Route D classifies finite-state level-transitive groups according to rigid stabilizers and type-poorness, and proves exponential class growth directly for type-poor families by cycle-product invariants. The original structure had two premises. D-A$'$ said finite rigid stabilizers force a virtually free or virtually solvable group. D-C said infinite rigid stabilizers and non-virtual-solvability force type-richness. D63 refutes D-A$'$ and D37 refutes D-C. The modern Route D therefore combines quotient and virtual quotient exits in Gate D-E, direct cycle-product invariants for Basilica-like and regular branch groups, and exact small-state screens that separate certified finite or abelian cases from genuine open candidates. The lemmas in this route either eliminate a concrete family, prove a reusable invariant, or isolate the exact residual hypotheses that remain open.
+
+\paragraph{Finite-window F8 track.}
+The F8 track studies small finite stages and fixed-radius class-poorness. It is secondary and does not imply T. Its purpose is to test local finite-state hypotheses and to repair false finite-window conjectures. Its lemmas record explicit refutations of the universal and literal level-local forms, the correct global H8 formulation, delayed-kernel examples, and a closed odd-prime slice.
+
+\paragraph{Alternating-tower track.}
+The alternating-tower track is a separate construction problem. It studies finitely generated dense subgroups of the inverse limit of the alternating tree wreath tower and asks for exponential word growth with subexponential conjugacy growth, without requiring finite presentability. Its lemmas do not feed the main automaton classification directly, but they test whether the residual-finiteness or profinite structure alone forces exponential class growth.
+
+\section{General structural exclusions}
+
+\subsection{Subexponential word growth}
+
+If $G$ has subexponential word growth, then
+\[
+  \fG(R)\le \bG(R)=e^{o(R)}.
+\]
+Such a group is outside both $T$ and the Guba-Sapir conjecture because the exponential word-growth hypothesis fails. This excludes finite groups, virtually nilpotent groups, polynomial-growth groups, and all intermediate-growth groups. Examples include the Grigorchuk group and its finite-index subgroups, the Fabrykowski-Gupta group, and the virtually abelian ternary automata discussed below.
+
+\subsection{Virtually free groups of exponential growth}
+
+Let $G$ be finitely generated and virtually free of exponential growth. Then $G$ has a finite-index free subgroup $H$ of rank at least $2$. Cyclic reduction in $H$ gives $\Theta(\lambda^R/R)$ conjugacy classes in the $R$-ball of $H$ for some $\lambda>1$. The finite-index transfer D1 then gives exponential conjugacy growth for $G$. This is D3.
+
+Consequently every virtually free exponential-growth group is disqualified. This includes non-elementary free products of finite groups, Aleshin's group, Bellaterra's group, and the virtually free groups appearing in the low-state automata classifications.
+
+\subsection{Virtually solvable groups of exponential growth}
+
+Breuillard and de Cornulier proved that a finitely generated solvable group is either virtually nilpotent, hence of polynomial word growth, or has exponential conjugacy growth. Finite extensions preserve this dichotomy by D1. This is D4. It excludes lamplighter groups such as $C_2\wr \C{Z}$, Baumslag-Solitar groups $BS(1,m)$ with $m\ge2$, and other solvable exponential-growth automaton groups.
+
+\subsection{Linear, affine, and virtually linear groups}
+
+Let $G$ be finitely generated and linear over a field of characteristic zero. By the Breuillard-Cornulier-Lubotzky-Meiri theorem, every non-virtually-solvable finitely generated linear group has exponential conjugacy growth. The virtually solvable non-virtually-nilpotent case is again covered by Breuillard-de Cornulier. Thus a finitely generated linear group is either virtually nilpotent and polynomial growth, or has exponential conjugacy growth. This is D64 under its stated literature hypotheses.
+
+For affine groups, write $G=A\ltimes \C{Z}^d$ with $A\le GL_d(\C{Z})$. The faithful linearization
+\[
+  (v,A)\longmapsto
+  \begin{pmatrix} A & v \\ 0 & 1\end{pmatrix}\in GL_{d+1}(\C{Z})
+\]
+reduces the question to the linear case. The linear part $A$ is either virtually unipotent, in which case $G$ is virtually nilpotent and has polynomial growth, or $G$ has exponential conjugacy growth. This is D64-5.
+
+Hence all affine groups and all Nekrashevych-Pete scale-invariant examples considered in the programme are excluded. In particular the finite-state binary group
+\[
+  G=B(2,\C{Z})\ltimes\C{Z}^2,\qquad
+  B(2,\C{Z})=\left\{\begin{pmatrix}a&2c\\ d&e\end{pmatrix}\in GL_2(\C{Z})\right\}
+\]
+from D63 is not a counterexample to T. It refutes the structural premise D-A$'$ about finite rigid stabilizers, but it projects onto the non-elementary virtually free group $B(2,\C{Z})$ and therefore has exponential conjugacy growth.
+
+More generally, by the virtual quotient sieve any group with a quotient or virtual quotient that has exponential conjugacy growth is disqualified. Thus every group with a non-virtually-nilpotent linear image, a non-virtually-nilpotent virtually solvable quotient, or a non-elementary virtually free quotient is ruled out.
+
+\subsection{Type-rich groups}
+
+Let $G$ act level-transitively on a rooted tree. If the number of distinct cycle types of elements of $B_R(G)$ at some level grows exponentially in $R$, then the conjugacy classes meeting $B_R(G)$ also grow exponentially, since conjugacy preserves cycle type on each finite level. This is D6.
+
+Type-richness therefore excludes a large class of automaton groups immediately. Type-poorness is not an exclusion and not a source of counterexamples. Basilica is type-poor and nevertheless has exponential conjugacy growth. The genuinely hard candidates are type-poor groups, which are treated below by direct cycle-product invariants.
+
+\section{Basilica, p-Basilica, generalized Basilica, and close relatives}
+
+\subsection{Basilica}
+
+Let $B$ be the Basilica group in its standard two-state binary action. D42 constructs a genuine $B$-conjugacy invariant $K_d$ recursively. At a root-fixing vertex, $K_d$ records the abelianized coordinate data together with the unordered multiset of child $K_{d-1}$ values. At a root-swapping vertex it records the $K_{d-1}$ value of the full cycle product around the root cycle. It never uses the abelianized section tree, so it is immune to the D41 root-swap coboundary error.
+
+Balanced dyadic lifting gives the key estimate. If $M$ distinct $K_d$ values are represented by balanced positive words of even length $L$, then unordered pairs of those values give at least $M(M+1)/2$ distinct $K_{d+1}$ values at length $2L$, with additive length cost. A finite certificate supplies eight distinct $K_6$ values among balanced words of length $8$. Iterating gives
+\[
+  f_B(R)\ge 2^{R/8}\qquad(R\ge8).
+\]
+Thus Basilica is disqualified. It is a key warning that type-poorness alone does not imply class-poorness.
+
+\subsection{p-Basilica groups}
+
+Let $G_p$ be the p-Basilica group for a prime $p\ge2$. Its cyclic orbit products give an invariant $K_d$ analogous to $K_d$ for Basilica. D43 supplies, for every $p\ge2$, two explicit nonconjugate base words
+\[
+  a^2b^p \quad\text{and}\quad aba\,b^{p-1}.
+\]
+Balanced p-ary multiset lifting replaces $M$ values by at least $\binom{M+p-1}{p}$ values at length multiplied by $p$. Iterating gives
+\[
+  f_{G_p}(R)\ge 2^{\delta_p R/[p^2(p+2)]}
+\]
+for all sufficiently large $R$, where $\delta_p>0$ is explicit. Hence every p-Basilica group is disqualified.
+
+\subsection{Generalized Basilica groups with d=1}
+
+Let $G=\mathrm{Bas}_s(\mathcal O_m)$ with $m\ge2$ and $s\ge2$. The pointer-section description gives an exact validity condition for positive section tuples. D44 constructs the two base words
+\[
+  w_1=x_0^m x_1^2 x_2\cdots x_{s-1},
+  \qquad
+  w_2=x_0^{m-1}x_1x_0x_1x_2\cdots x_{s-1}.
+\]
+Their first-level class multisets are respectively $\{0^{m-1},2\}$ and $\{0^{m-2},1,1\}$, so they are separated by the cycle-product invariant. Balanced m-ary multiset lifting at length cost $m$ gives
+\[
+  f_{\mathrm{Bas}_s(\mathcal O_m)}(R)\ge 2^{\delta_m R/[m^2(m+s)]}
+\]
+for an explicit $\delta_m>0$. This rules out all $d=1$ generalized Basilica groups for every $m\ge2$ and $s\ge2$.
+
+The case $d>1$, in particular $\mathrm{Bas}_2(\mathcal O_2^2)$, is not excluded by these results and remains open.
+
+\subsection{The F$_k$ families}
+
+For odd $k$, the group $F_k$ has power-modified two-state recursions. At every finite level of the Basilica tower there are automorphisms
+\[
+  \alpha_n:a\mapsto a^k,\quad b\mapsto b,
+  \qquad
+  \beta_n:a\mapsto a,\quad b\mapsto b^k.
+\]
+Odd powers preserve the relevant cyclic subgroups in the finite 2-groups. Schreier rewriting then yields natural level isomorphisms $B_n\cong F_{k,n}$, and these pass to the infinite action. Hence
+\[
+  F_k\cong B
+\]
+generator-preservingly for all odd $k$. D42 transfers to give $f_{F_k}(R)\ge 2^{R/8}$. All odd $F_k$ are therefore disqualified. Even $k$ gives the cyclic group $C_2$, which is outside the target by finite growth.
+
+\subsection{Small ternary families}
+
+D45 treats the root-degree-three family
+\[
+  a=(1,1,a)\sigma_3,\qquad b=(1,1,b)\sigma_3^2.
+\]
+The common-composition positive-section criterion says that a triple is admissible exactly when $u_0$ starts with $a$ or $u_1$ starts with $b$. The words $aabb$ and $abab$ have different root-fixing section-class multisets, hence distinct invariants. Ternary multiset lifting and length factor $3$ yield
+\[
+  f_G(R)\ge 2^{\delta R/36}
+\]
+for $R\ge12$ with $\delta>0$. The same argument excludes all four mirror families.
+
+A separate finite family of sixteen ternary automata with level orders $81$ and $2187$ was closed in D46 and D48. Twelve cases are virtually abelian, and the remaining four are proved virtually abelian as well. All sixteen therefore have polynomial word growth and are outside T.
+
+\section{Small-state classifications and exact finite-state screens}
+
+\subsection{Binary two-state automata}
+
+Every two-state binary invertible Mealy automaton group is one of the six classical types
+\[
+  1,\quad C_2,\quad C_2^2,\quad \C{Z},\quad D_\infty,\quad C_2\wr \C{Z}.
+\]
+The finite and cyclic cases have subexponential growth. $D_\infty$ is virtually free. $C_2\wr \C{Z}$ is virtually solvable of exponential growth. By D3 and D4 every two-state binary automaton group is excluded. This also closes the three m=2 survivors left by the D61 exact screen.
+
+\subsection{Binary three-state automata with trivial root rigid stabilizer}
+
+Grigorchuk and Savchuk classify the binary three-state automata with trivial first-level rigid stabilizer. There are sixteen isomorphism types, including finite groups, $\C{Z}$, $\C{Z}^2$, $D_\infty$, BS(1,$\pm3$), lamplighter-like groups, Aleshin's group, Bellaterra's group, $\C{Z}^2\rtimes C_2$, and a few further metabelian or virtually free types. Each is either virtually free or virtually solvable. D3 and D4 therefore exclude all sixteen. This is D38 under the cited classification hypothesis. It applies only to the binary three-state trivial-$\Rist(1)$ stratum. Finite nontrivial rigid stabilizers and larger alphabets are not covered by this statement.
+
+\subsection{What exhaustive finite-state sieving rules out}
+
+The exhaustive sweeps partition every enumerated automaton class into proved pieces. The candidate eliminations used in this summary are exactly the pieces certified as finite, abelian, or matched with a known virtually free or virtually solvable group. Classes with a certified nontrivial rigid stabilizer, and classes left unresolved by the current search caps, are not counted as ruled out.
+
+The reusable sieve criteria are proved in D58 to D61. They are the signed section word-identity test, the degree-$d$ rigid-witness test, the commutator abelianity test, the Schreier-kernel finite-group certificate, and the two-state activity dichotomy. The signed identity test determines when a candidate relation is an actual group identity at the current finite level. The rigid-witness test certifies a nontrivial rigid stabilizer from one identity section and one nontrivial finite-level section. The abelianity certificate closes commutators and verifies that the generated commutator subgroup is abelian. The Schreier certificate decides finiteness by computing a finite quotient kernel. These tests are exact and exhaustive within their stated caps.
+
+\subsection{Four-state binary sweep D58 and D59}
+
+The four-state binary sweep starts from $32^4=1{,}048{,}576$ raw automata and reduces them to $7{,}276$ canonical minimal-four classes.
+
+\begin{itemize}[leftmargin=1.4em]
+\item In D58, 62 classes are certified abelian and excluded by the growth and linear criteria.
+\item In D58, six nonabelian bireversible classes are matched computationally with published virtually free or virtually solvable groups and excluded by D3 and D4.
+\item In D59, 160 classes among the 7,062 classes with certified nontrivial rigid stabilizer are proved to be finite groups, with orders between $8$ and $512$, and are excluded.
+\item In D59, 44 further classes from the D58 residual are proved finite, with orders between $4$ and $16$. The four closing codes are 3423, 4074, 14719, and 15339.
+\end{itemize}
+
+The remaining classes include proved infinite-order rigid witnesses, groups with proper rigid quotient data, and unresolved cases. They are not excluded by this sieve.
+
+\subsection{Three-state ternary sweep D60}
+
+The three-state ternary sweep starts from $162^3=4{,}251{,}528$ raw automata and reduces them to $59{,}963$ canonical minimal-three classes plus the smaller sizes. The exact disjoint partition is:
+
+\begin{itemize}[leftmargin=1.4em]
+\item 44,630 classes with proved nontrivial first-level rigid stabilizer. These are not excluded as counterexamples to T.
+\item 611 exact abelian classes. These are excluded by the polynomial and linear growth criteria.
+\item 353 certified finite nonabelian classes, with orders between $6$ and $216$. These are excluded by finite growth.
+\item 14,369 open classes, including 128 bireversible classes. These are not excluded.
+\end{itemize}
+
+D60 also corrects two implementation hazards that affect reproducibility. The reverse-adjacency capacity is $d|Q|=9$ in the ternary case, not $3$. The bireversible convention requires both forward transition bijections and the combined transition bijection. The corrected bireversible count is 197 total, with 42 abelian, 27 finite nonabelian, and 128 open.
+
+\subsection{Two-state m-ary sweep D61}
+
+The two-state $m$-ary sweep uses the same exact tests and adds the activity dichotomy. A minimal two-state group has distinct root permutations. If both states are nontrivial, every section of every vertex is again a state, so every nonabelian two-state $m$-ary group has maximal Sidki activity $\alpha(n)=m^n$. Thus polynomial-activity arguments add no new elimination beyond the abelian and cyclic cases.
+
+The exact minimal-two counts and disjoint partitions are:
+
+\begin{itemize}[leftmargin=1.4em]
+\item $m=2$: 9 minimal-two classes, partitioned as 0 rigid, 6 abelian, 0 finite nonabelian, 3 open. The three open survivors are closed by the classical six-group classification of two-state binary automata, whose groups are finite, cyclic, virtually free, or the virtually solvable lamplighter group. Thus the whole binary two-state family is excluded.
+\item $m=3$: 141 minimal-two classes, partitioned as 26 rigid, 36 abelian, 10 finite, 69 open. The 46 abelian or finite classes are excluded.
+\item $m=4$: 2,144 minimal-two classes, partitioned as 241 rigid, 219 abelian, 116 finite, 1,568 open. The 335 abelian or finite classes are excluded.
+\end{itemize}
+
+The primitive one-state classes are finite cyclic groups and are also excluded. For $m\ge5$ no exhaustive enumeration is claimed.
+
+\subsection{How the exhaustive sieves feed the total programme}
+
+The sieves serve three roles. First, they provide finite candidate banks for Route D and for Gate D-E. Second, their certified finite and abelian subsets are eliminated by the general structural theory without any new asymptotic argument. Third, their correct open residuals prevent false closure claims. In particular, a certified nontrivial rigid stabilizer is structural data, not an exclusion from T. Only the finite, abelian, and matched virtually free or virtually solvable pieces enter the ruled-out list.
+
+\section{What is not ruled out}
+
+For clarity, the following remain open and are not excluded by the results summarized here.
+
+\begin{itemize}[leftmargin=1.4em]
+\item The finite-rigid nonlinear residual of Gate D-E, namely a finite-state level-transitive group with finite rigid stabilizers, no virtually free or virtually solvable structure, no non-virtually-nilpotent linear image, and exponential word growth.
+\item The Gupta-Sidki three-group, Hanoi towers group, and $a3_{094}$.
+\item The binary three-state candidates and the residual open ternary and two-state m-ary classes.
+\item $\mathrm{Bas}_2(\mathcal O_2^2)$ and more generally $\mathrm{Bas}_s(\mathcal O_m^d)$ with $d>1$.
+\item The open classes in the D58, D59, D60, and D61 exact screens.
+\end{itemize}
+
+No finite-state automaton group with exponential word growth and subexponential conjugacy growth is known. The target theorem $T$ and the Guba-Sapir conjecture therefore remain open.
+
+\section*{Ledger references}
+
+The main internal dependencies are D1, D3, D4, D6, D38, D41, D42, D43, D44, D45, D46, D47, D48, D58, D60, D61, D63, D64, D66, D72, D73, D74, and D75. External inputs used in the sketches are the Breuillard-Cornulier theorem for solvable groups, the Breuillard-Cornulier-Lubotzky-Meiri theorem for linear groups, the Grigorchuk-Savchuk three-state classification, and the Basilica and generalized Basilica group analyses cited in the route reports.
+
+\appendix
+\section{Register of proved lemmas and their roles}
+
+This appendix records the proved lemma clusters of the programme. It is organised by route. Unless stated otherwise the entries are PROVED. Items marked literature are proved under the cited literature hypothesis. Computational certificates are listed separately at the end of each route when they supply reusable exact criteria or exact base data. Corrections and refutations are included because later arguments depend on them.
+
+\subsection{Shared foundation and structural screens}
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Quotient and finite-index transfer.} \emph{Purpose: to move class-growth lower bounds between groups, quotients, and finite-index subgroups.} For a quotient $\pi\colon G\to Q$, $\pi(B_R(G))=B_R(Q)$ and every $Q$-conjugacy class met by the image is the image of a subset of $G$-classes. Thus $\fG(R)\ge f_Q(R)$. Finite-index conjugacy transfer is D1. These facts are the basis of the quotient and virtual quotient sieve.
+\item \textbf{VF, VS, and type-rich exclusions.} \emph{Purpose: to eliminate the three large algebraic classes whose class growth is already known to be exponential.} D2 proves that virtual freeness implies finite rigid stabilizers. D3 proves that virtually free exponential growth implies exponential conjugacy growth. D4 proves that virtually solvable exponential growth implies exponential conjugacy growth. D5 records that a group cannot be both virtually free and virtually solvable under exponential growth without violating the first two cases. D6 proves that exponential cycle-type variety implies exponential conjugacy growth.
+\item \textbf{Level-transitive and finite-rigid structural lemmas.} \emph{Purpose: to diagnose rigid stabilizers and to mark the exact limits of the original finite-rigid trichotomy.} D7 to D12 establish that abelian level-transitive actions have trivial rigid stabilizers, that lamplighter and related examples have no finite rigid-stabilizer description, and that Bellaterra has trivial discrete rigid stabilizers. They also isolate where the naive implication finite rigid stabilizers implies virtually free fails.
+\item \textbf{Sixteen ternary small-order cases.} \emph{Purpose: to close a complete small ternary family as polynomial growth and remove it from the candidate list.} D46 and D48 close all sixteen ternary automata with level orders $81$ and $2187$. Twelve are virtually abelian by D46, and the remaining four are proved virtually abelian in D48 via an abelian normal subgroup $K=\langle c_0,c_1,c_2\rangle$ of index at most $6$.
+\item \textbf{Exact finite-quotient screen toolkit.} \emph{Purpose: to test arbitrary finite quotients and obtain reusable class lower bounds or obstructions before route-specific analysis.} The shared foundation L1 to L71 and Theorems 58, 62, 64, 66, 67 give additive lift inequalities, normal-series and chief-series screens, class-fiber identities, abelian and nilpotent quotient bounds, the master quotient-family maximum, and the precise gap disjunction of Theorem 72. The corollaries 69 to 71 bound surviving abelian and nilpotent quotient types. These are reusable proved criteria although they do not close T by themselves.
+\item \textbf{Support-pattern limitations.} \emph{Purpose: to prevent invalid Route A and type-richness deductions from bounded section or support patterns.} D13 and D14 show that support patterns do not inject into cycle types and that bounded local type variety gives only $e^{O(\sqrt R)}$ colored-partition bounds. This prevents invalid type-richness inferences.
+\end{itemize}
+
+\subsection{Route A}
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Structural localization and balance.} \emph{Purpose: to supply the structural reduction machinery used to test type-poor groups.} RA1 to RA37 establish localization, multiset and support encodings, Coxeter and Fox module reductions, derived-series balance, Cover and Frattini reductions, and bounded-exponent obstructions through the restricted Burnside framework.
+\item \textbf{Effective congruence certificates.} \emph{Purpose: to certify exact congruence and derived-length inclusions that Route A and the finite quotient screens require.} A27 and A28 give Fox, Lyndon, and Reidemeister-Schreier certificates for GS3, the first Grigorchuk group, Fabrykowski-Gupta, and the binary three-state candidates, including explicit inclusions such as $\St(3)\le G''$, $\St(5)\le K'$, and $\St(4)\le G''$ in the relevant levels.
+\item \textbf{Binary a3 structure.} \emph{Purpose: to show that the binary three-state candidates are genuine non-virtually-free test cases and to bound their derived length.} A29 proves that the two binary three-state candidates are infinite, level-transitive at every level, contain $\mathbb Z^2$, and are not virtually free. A34 and A36 prove all-level derived-length inequalities, in particular $\ell(G_n)\ge 1+\lfloor n/2\rfloor$ for both candidates. Both candidates are non-solvable.
+\item \textbf{Basilica derived length.} \emph{Purpose: to show that a type-poor non-solvable tower can have optimal linear derived length and to calibrate Route A hypotheses.} A31 and A37 prove exact all-level derived-length formulas for Basilica, including
+\[
+  \ell(B_n)=\left\lceil\frac{2n}{3}\right\rceil,
+  \qquad
+  \delta_B(k)=\left\lfloor\frac{3k}{2}\right\rfloor+1.
+\]
+The proof uses the parity lemma for commutators and exact section-image equalities.
+\item \textbf{Type-poorness of Basilica and refutation of D-C and A-O4.} \emph{Purpose: to refute the proposed Route A closures and to force the programme toward direct conjugacy invariants.} D35 to D37 prove the unique-ray section budget, descriptor decomposition, and the decreasing potentials $\Psi$ and $\Phi$. The final estimate is
+\[
+  T_B(R)\le \exp(O(\log^3 R))=e^{o(R)}.
+\]
+Thus Basilica is type-poor, has exponential word growth, is non-virtually-free, non-solvable, and satisfies the linear derived-length condition. This refutes D-C and A-O4 as stated and also shows that linear D$'$-NF cannot repair S$'$-NF.
+\item \textbf{Classical derived-length bounds.} \emph{Purpose: to provide benchmarks for general D-prime Normal Form and to compare branch group level quotients.} Classical finite-state towers have proved linear derived-length bounds. Grigorchuk satisfies $\delta\le 5t+1$, while GS3 and Fabrykowski-Gupta satisfy $\delta\le 3t+1$.
+\end{itemize}
+
+\subsection{Route B}
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Transfer and inverse-fiber framework.} \emph{Purpose: to reduce class growth of the group to shell and fiber counts in finite quotients.} RB1 to RB24 establish quotient transfer, ball-local lifting, the inverse-fiber identity, the corrected tower sandwich with parameters $\Lambda_i$, shell increments, and class-fiber factorization. RB37 separates new-class, lift, and split terms into M1, M2, and M3. RB39 gives the centralizer-orbit lower bound.
+\item \textbf{Exact small-shell and finite-level data.} \emph{Purpose: to calibrate the shell, fiber, and centralizer mechanisms and to identify exact finite-level behavior.} RB41, RB42, RB47, RB50, RB65, RB69, RB75, RB79 to RB91, RB94, and RB100 to RB112 provide exact shell and centralizer data for the finite Basilica quotients $W_D$. The proved all-depth centralizer-extension surjectivity RB91 gives
+\[
+  |C_{W_D}(X_D)|
+  =3\prod_{j=2}^{D}\left(\frac{3(m_j-3)!}{2}\left(\frac{m_j!}{2}\right)^{c(X_{j-1})-1}\right),
+\]
+with $m_j=j+4$, $c_1=3$, and $c_j=m_jc_{j-1}-2$. This is an exact centralizer formula for all finite levels.
+\item \textbf{Support localization and kernel-layer bounds.} \emph{Purpose: to control short kernel words, kernel girths, and moving-level depth, which are the main Route B parameters.} RB94, RB97, RB103, and RB107 to RB112 prove that short kernel words have bounded exceptional and support sets, that the kernel girth satisfies $g_j\le 3^{j-1}$, and that at prime-power levels the order $L_j$ of $Y_{j-1}$ gives
+\[
+  g_j\le L_j,\qquad \limsup_R D_\delta(R)^{1/R}\le e,
+  \qquad D_\delta(R)\ge (1-o(1))\ln(2R).
+\]
+\item \textbf{Universal length-18 law.} \emph{Purpose: to record a permanent short relator at every level and to prevent false girth-based proofs.} RB113 proves that
+\[
+  r_0=X^3YXYXY^{-2}X^{-3}Y^2X^{-1}Y^{-1}X^{-1}Y^{-1}=1
+\]
+in every finite quotient $W_j$. The proof reduces all ten hit blocks to five local words that are freely trivial in every alternating group, and the remaining mask word is a free-group identity. RB116 shows that the short kernel relators found up to the stated cutoffs are consequences of this law.
+\item \textbf{First-failure and exact-depth machinery.} \emph{Purpose: to bound first-failure depth, kernel girth, and the radius at which higher levels cease to affect moving fibers.} RB117 proves same-parity stability in alternating groups with $m>2\ell+4$, the nested hit-mask refinement, and the bound $J(w)\le 4L+4$ for every non-law reduced word of length $L$. RB121 sharpens the same-parity stability threshold to $m>l+5$. B41 proves the suffix-cost recurrence, giving $m(d)\ge d-2$, $J(w)\le 2|w|+3$, $g_j\ge \lceil(j-3)/2\rceil$, and $D_\delta(R)\le 4R+3$. B43 proves the post-drop suffix bound: strict top-drop exact-depth words have length at least $2d-8$ or $2d-6$.
+\item \textbf{Free-class correction.} \emph{Purpose: to refute naive free-class saturation and to force a direct estimate for the stable class limit.} B42 proves the constant-fraction deficit of the stable class limit. The length-18 law identifies the cyclic words $A_8=X^3YXYXY^{-1}$ of length $8$ and $C_{10}=B_{10}^{-1}$ of length $10$ in every $W_j$ although they are distinct free classes. Left multiplication gives
+\[
+  c_R(F_2)-L(R)\ge \varepsilon c_R(F_2)
+\]
+for a fixed $\varepsilon>0$. This corrects RB62 and shows that free saturation cannot be transferred to the stable class limit.
+\item \textbf{Centralizer filtration and high-height collapse.} \emph{Purpose: to reduce centralizer ball control to kernel product sums and to show high levels collapse above a linear height.} B40 proves
+\[
+  |C_D(R)|\le |C_1(R)|\prod_{j=2}^{D}|K_j^\alpha\cap B_{2R}|
+\]
+and, for $D\ge 8R+12$,
+\[
+  |C_D(R)|=|C_{8R+12}(R)|.
+\]
+RB120 proves that the RB118 conjugate-family product sum is $o(R)$, which is an upper bound on that specific expression and not on arbitrary kernel words.
+\item \textbf{Non-translation of external girth results.} \emph{Purpose: to rule out an invalid transfer from external girth theory and to isolate the fixed-level kernel problem.} B43 proves that the infinite-girth and marked finite-quotient criterion of the cited literature does not bound the fixed-generator layer girth $g_j$ or $D_\delta$, because the universal relator $r_0$ has length $18$ in every $W_j$.
+\end{itemize}
+
+\subsection{Route C}
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{Exact finite Basilica quotient data.} \emph{Purpose: to certify exact low-level metric and class data and to validate the contraction recursion.} C18 and C31 prove that the depth-$10$ separation by $\lambda_{11}>16$ certifies
+\[
+  |B_8(B)|=7545.
+\]
+They also give the monotonicity of $\lambda_n$, the explicit kernel words $w_{2k}=b^{2^{k-1}}$ and $w_{2k+1}=a^{2^k}$, and the abelianization lower bounds.
+\item \textbf{Centralizer structure and fusion margins.} \emph{Purpose: to quantify fusion defects and centralizer sizes so that large classes can be proved once metric access is available.} C25, C26, C34, and C37 prove the two-coset and mixed-family centralizer recursions, the centralizer size formulas, and the rate $5/12$. C37 proves that $C_n=C_{G_n}(A_n)$ is abelian for all $n$, that $C_n^N$ is self-centralizing, and that taking $A=C_n^N$ improves the fusion margin to $1/6$ bits per radius. C37 also records the exact level-5 lower bound $d_{N_5}(L_{32})\ge 128$.
+\item \textbf{Contraction and exact $\lambda$ ranges.} \emph{Purpose: to give metric access lower bounds and exact kernel-layer lengths in the low and medium ranges.} C38 derives from the contraction $\lambda=2/3$, $C=1$ the recursion
+\[
+  \lambda_n\ge \max\left\{\lambda_{n-1},
+    \left\lceil\frac{3(\lambda_{n-2}-1)}{2}\right\rceil\right\}.
+\]
+It proves $\lambda_n=L_n=2^{\lfloor(n-1)/2\rfloor}$ for $n\le 12$, including exact values $\lambda_{11}=\lambda_{12}=32$, gives the intervals for $n=13,14,15,16$, and gives the all-level exponential lower bound
+\[
+  \lambda_n\ge
+  \left\lceil 3+29\left(\frac{3}{2}\right)^{\lfloor(n-11)/2\rfloor}\right\rceil.
+\]
+It also gives explicit lifts $W_k=[b,a^{2^k}]$ whose sections are $(1,[a,b^{2^{k-1}}])$ and whose displayed lengths equal $C_{2k+1}$.
+\item \textbf{Kernel entropy equivalence.} \emph{Purpose: to identify the required kernel-ball mass with the H2 fusion hypothesis and make it the target of C-MH1-prime.} C35 proves the kernel-ball recursion and the equivalence, up to a factor $4$ in radius, between H2-$o$ and
+\[
+  \log_2|K_n\cap B_{C2^{n-1}}|=r_n-o(2^n).
+\]
+It also proves the nonzero root-section lower bound and the conditional all-level formula $\lambda_n=L_n$ under the one-coordinate lifting hypothesis.
+\item \textbf{Wreath and chief-layer terms.} \emph{Purpose: to test the chief-layer collision route and to show that inner defect alone cannot supply the required exponential mass.} C33 and C36 compute lower-central strata in wreath products, show that $Q_s=D_{2^s}\wr C_2$ has $o_{Q'}=8$ and exponential inner defect but only linear stratified bound, and prove the tree-wreath coloring lemma under tree alignment and a ball-addressable two-colour product cube. They also show why inner-defect size alone is insufficient.
+\item \textbf{p-Basilica kernel layers.} \emph{Purpose: to describe the algebraic layer coordinates and ranks on which kernel-ball and lifting arguments operate.} D67 proves for every prime $p$ that the first-level section image is the equal-$\alpha$ subset, that
+\[
+  \sum_i\alpha(g_i)=\beta(g),
+  \qquad
+  \sum_i\beta(g_i)=\alpha(g),
+\]
+and that $K_n$ is elementary abelian with ranks
+\[
+  r_n=
+  \begin{cases}
+  p\,r_{n-1},& n\text{ even},\\
+  p\,r_{n-1}-(p-1),& n\text{ odd},
+  \end{cases}
+  \qquad r_1=1.
+\]
+Closed forms are
+\[
+  r_{2m}=\frac{p(p^{2m-1}+1)}{p+1},
+  \qquad
+  r_{2m+1}=\frac{p(p^{2m}-1)}{p+1}+1.
+\]
+It proves the visible abelianization bound $L_n=p^{\lfloor(n-1)/2\rfloor}$ and the nonzero-$\beta$ bound $C_n=2p^{\lfloor(n-1)/2\rfloor}+2$.
+\item \textbf{All-prime kernel minimal lengths.} \emph{Purpose: to close the minimal-length half of metric access and to verify that the support-cost lower bound is sharp.} D72 proves the Support Cost Lemma
+\[
+  N_b(w)\ge N_a(u)+(p-1)M(u)
+\]
+for $\beta(w)=0$ and a free-reduced root section $u$ with $\alpha(u)=0$, where $M(u)=N_a(u)-2$ in the special starts-$a$ ends-$A$ case and $M(u)=N_a(u)$ otherwise. It proves the mutual letter-count bounds E$_r$ and D$_r$, and then proves H1 and H2 for every prime and odd level. Consequently
+\[
+  \mu_n=C_n=2p^{\lfloor(n-1)/2\rfloor}+2,
+  \qquad
+  \lambda_n=L_n=p^{\lfloor(n-1)/2\rfloor}
+\]
+for all $n\ge2$, with explicit commutator witnesses. This closes the $\lambda$ and H-lift half of C-MH1$'$.
+\item \textbf{Kernel-ball lift criteria.} \emph{Purpose: to reduce kernel-ball saturation to a precise lifting or covering inequality and to give a conditional closure theorem.} D73 proves the single-support routing construction of word length at most $p|u|$, the section-sum lower bound
+\[
+  |w|_G\ge \sum_i |x_i|_{G_{m-1}},
+\]
+and the conditional theorem that the pointwise lift bound
+\[
+  |w|_G\le p\max_i|x_i|+C_p
+\]
+for all admissible kernel tuples implies $D_m^K\le (p+C_p/(p-1))p^{m-1}$, a linear quotient diameter, and $q_m(C_*p^{m-1})=1$. It isolates the open remainder as this pointwise bound or the weaker cover inequality.
+\item \textbf{Two-support routing and representative freedom.} \emph{Purpose: to sharpen the limits of lifting arguments, to correct a spelling-dependent false obstruction, and to direct the remaining quotient lift problem.} D74 proves the alignment-penalty lemma $M(u_0)-E_0-E_1\le \operatorname{LCS}(\Gamma_0,T_1)$ for fixed free-word spellings and constructs the opposite-skeleton exact-word obstruction. D75 proves the winding constraints, the commuting-support identities
+\[
+  b a^k B A^k=A^k b a^k B,
+  \qquad
+  B A^k b a^k=a^k B A^k b
+\]
+in the group at minimal length, and the explicit aligned lift
+\[
+  W_{p,k}=B^{p-2}AB^{pk}aBa b^{pk}Ab^{p-1}
+\]
+of length $p(2k+2)+2$ with root sections $(v_0,u_1,1,\dots,1)$. This refutes the proposed near-minimal skeleton rigidity and shows that the D74 pair is not a quotient obstruction.
+\end{itemize}
+
+\subsection{Route D}
+
+\begin{itemize}[leftmargin=1.4em]
+\item \textbf{General structural exclusions.} \emph{Purpose: to provide the common elimination base repeated inside Route D.} D1 to D6 prove the finite-index transfer, virtual-freeness and virtual-solvability exclusions, and the type-richness criterion. These are the foundation for every exclusion below.
+\item \textbf{The a2t\_a15 test case.} \emph{Purpose: to resolve a sharp finite-rigid test case and to show that the virtually free exit can occur.} D18 and D27 and D28 resolve the test group positively. D28 proves $\Gamma$-transitivity on all classes at all levels, and the map from $S_3*_{C_2}V_4$ to the group is injective. Hence $G$ is virtually free non-elementary and non-solvable. D18 supplies exact relations including $u^2=1$, $z^2=1$, and $[z,y]^3=1$, while D17's HNN injectivity claim is corrected.
+\item \textbf{Binary finite-rigid structural formulas.} \emph{Purpose: to constrain finite-rigid binary groups and to supply structural diagnostics for M1 and Bellaterra-type cases.} D30 proves that binary section-surjective finite-rigid groups cannot be non-elementary virtually free. D32 proves the Goursat and Euler formula $[G:K_i]=2|\mathrm{rist}(1-i)|$, the Bellaterra index-$2$ model, the vanishing Euler characteristic when $K_i=G$, and the finite-level rigid stabilizer criteria. D33 gives the level-transitive residually-$2$ coset-tree construction and proves that the Basilica commutator subgroup $B'$ is $3$-generated and bilipschitz in $B$.
+\item \textbf{Three-state classification and root-swap correction.} \emph{Purpose: to eliminate all binary three-state trivial-rigid groups and to enforce the full cycle-product rule in later invariants.} D38 applies the Grigorchuk-Savchuk classification to the sixteen binary three-state automata with trivial root rigid stabilizer, all of which are virtually free or virtually solvable. D41 refutes the abelianized section-tree invariant by the explicit pair $ab\sim ba$ with unequal trees and identifies full cycle products as the required conjugacy data.
+\item \textbf{Basilica and p-Basilica invariants.} \emph{Purpose: to eliminate the central type-poor test family and to provide the template for direct cycle-product class bounds.} D42 constructs the genuine invariant $K_d$ and proves the lower bound
+\[
+  f_B(R)\ge 2^{R/8}
+\]
+for $R\ge8$. D43 gives the cyclic-orbit cycle-product invariant for p-Basilica and proves exponential class growth for every prime $p$ with explicit positive rate. It also states the matched-cost criterion comparing branching exponent and length factor.
+\item \textbf{Generalized Basilica and close relatives.} \emph{Purpose: to extend the direct invariant method to nearby parameter families and to close all their small relatives.} D44 proves exponential class growth for every $\mathrm{Bas}_s(\mathcal O_m)$ with $d=1$ and classifies the binary two-state single-ray groups. D45 proves the ternary $(27,3^8)$ family has exponential class growth and excludes all four mirrors. D46 and D47 prove $F_k\cong B$ for every odd $k$ and transfer the Basilica lower bound, while even $k$ gives $C_2$. D48 closes the remaining ternary small-order cases as virtually abelian.
+\item \textbf{The $d>1$ Basilica obstructions.} \emph{Purpose: to narrow the U1 open family, to block quotient shortcuts, and to delimit exact section-code constraints.} D49 to D52 prove the exact root-stabilizer section constraints for $\mathrm{Bas}_2(\mathcal O_2^2)$, the weighted cycle composition $T^4=8I$, the failure of full binary multiset lifting, the exact cyclic gap criterion, the segment compatibility criterion, the zero-coordinate obstruction, and the tail-support disjointness condition. D52 proves that every proper quotient of $\mathrm{Bas}_2(\mathcal O_2^2)$ is virtually nilpotent and that no epimorphism to Basilica exists. D57 identifies the exact abelianization code for the first-level section image and proves that no finite-index subgroup of this form is regularly branch over itself.
+\item \textbf{General lifting criteria and class-level obstructions.} \emph{Purpose: to supply universal matched-cost tests, congruence obstructions, and class-level invariants for branch candidates.} D53 constructs the general finite-depth cycle-product invariant $K_n$, proves the $\delta$ versus $q$ lifting criterion, and records the GS3 and Hanoi abelianization-code obstructions. D54 proves finite-normal exclusion in binary $K_i=G$ cases, the normal-chain obstruction, and the profinite rigid-lifting continuity criterion. D55 proves the binary a3 Goursat obstructions and the one-sided four-block lifting template. D56 formalizes class-level $q=3$ lifting, proves the Hanoi exact length identity
+\[
+  |w|_H=\sum_i |s_i|_H+2c(w),
+\]
+proves the GS3 syllable bound, and gives the free-product entropy obstruction with certified Perron rate below $1.70$.
+\item \textbf{Four-state binary sieve D58 and D59.} D58 proves the signed word-identity BFS, the rigid-witness certificate, the commutator abelianity certificate, and the exact canonical reduction to 7,276 minimal-four classes. It certifies 62 abelian classes and six matched nonabelian bireversible classes as excluded. D59 proves 160 finite groups of orders between 8 and 512 inside the 7,062 rigid-stabilizer classes and 44 finite groups of orders between 4 and 16 in the residual, with closing codes 3423, 4074, 14719, and 15339. \emph{Purpose: to supply a complete exact filter of the four-state binary universe and to eliminate every certified finite, abelian, or matched virtually free or virtually solvable class while keeping the genuine open survivors.}
+\item \textbf{Three-state ternary sieve D60.} D60 proves the signed $S_3$ word-identity algorithm, the degree-three rigid-witness criterion, the commutator abelianity test, and the Schreier-kernel finite-group certificate. It reduces the 4,251,528 raw ternary triples to 59,963 minimal classes and partitions them into 44,630 proved nontrivial rigid stabilizers, 611 exact abelian classes, 353 finite nonabelian classes of orders 6 to 216, and 14,369 open classes. It also corrects the reverse-adjacency capacity and bireversible convention. \emph{Purpose: to give a complete exact screen for three-state ternary automata and to eliminate the certified finite and abelian pieces.}
+\item \textbf{Two-state m-ary sieve D61.} D61 proves the signed $S_m$ identity test, the degree-$m$ rigid witness, the abelianity and Schreier certificates, and the two-state activity dichotomy. The minimal-two partitions are 9 classes for $m=2$, 141 for $m=3$, and 2,144 for $m=4$, with certified finite and abelian pieces excluded. The three $m=2$ survivors are closed by the classical six-group binary classification. \emph{Purpose: to screen the two-state $m$-ary universe, to close $m=2$ completely, and to isolate the open $m=3$ and $m=4$ classes without claiming exhaustive results for larger alphabets.}
+\item \textbf{Exact small-state certificate rules.} The sign rules, parity rules for $A_m$ splitting, Schreier kernel calculations, and finite-level rigid tests in D58 to D61 are reusable for arbitrary finite-state screens. \emph{Purpose: to make every exhaustive sieve independently checkable and to prevent capped searches from being promoted to proofs.}
+\item \textbf{M1 and the finite-rigid reduction.} \emph{Purpose: to reduce proper-K finite-rigid groups to quotient structure and to formulate the modern replacement for D-A-prime.} D62 proves the finite-normal quotient reduction
+\[
+  Q=S/F\cong K_0/N_0\cong K_1/N_1,
+\]
+with $G$ virtually free iff $Q$ is virtually free and virtually solvable iff $Q$ is virtually solvable. It proves the finite-index formulas, the normal-chain obstruction, and the finite-level index sieve $e_n\mid [G:K_i]$. D63 constructs the binary finite-state affine counterexample $B(2,\mathbb Z)\ltimes\mathbb Z^2$ and refutes D-A$'$. D64 proves the affine and linear class-exponential dichotomy and the quotient and virtual-quotient transfer criteria. D66 sharpens the residual Gate D-E by requiring every linear image and every linear image of finite-index subgroups to be virtually nilpotent.
+\item \textbf{GS3 and Hanoi progress.} \emph{Purpose: to test the direct-invariant and matched-cost programme on the main branch candidates and to identify the remaining obstruction.} D69 proves the exact GS3 cyclic-rotation and conjugator-code criterion under the regular-branch hypothesis, proves the burst bound
+\[
+  |w|_G\ge \ell(s_0)+\ell(s_1)+\ell(s_2)-2,
+\]
+and shows that matched $q=3$ is sharp while $q<3$ is impossible. It constructs the 24-state defect DFA with Perron root $1+\sqrt5$ and proves the generic liftable-triple fraction decays to zero and the absolute $G$ bound $O(\mathrm{poly}(L)\,5.821^L)$.
+\item \textbf{U1 and the Fink audit.} \emph{Purpose: to constrain the d>1 Basilica family and to give a general closure and dilation criterion for regular branch groups.} D70 proves the phase-specific critical comparison for $\mathrm{Bas}_2(\mathcal O_2^2)$, the phase-cycle product budget, the tail-sum edge cap, and the K-certified alternating-tail chain $7\to28\to231$ with certified lower bounds at the next phase. D71 audits Fink's theorem, repairs its proof by counting $G$-classes in the finite-index branching subgroup and using a Schreier generating set, and proves the intrinsic dilation criterion: additive unit dilation $D=1$ attained on an iterable family gives exponential classes, while $D>1$ gives only $e^{n^\sigma}$. It also proves the varying-cost cumulative-product criterion.
+\item \textbf{Representative and quotient corrections.} \emph{Purpose: to protect the lifting route from spelling and quotient errors and to isolate the true open inequality.} D73 to D75 prove the single-support routing bound, the section-sum lower bound, the conditional RU$_p$ diameter implication, the alignment penalty for fixed free-word spellings, and the aligned-lift correction showing that the D74 pair is not a quotient obstruction.
+\item \textbf{Bellaterra GL3 conditional lemma.} \emph{Purpose: to settle a conditional proper-K and profinite-rigidity test while recording the exact model hypothesis.} D68 proves, under the explicit unrefereed M\"obius model hypothesis, that the generator swap satisfies a depth-Lipschitz bound with constant $3$ and that Bellaterra has $\widehat R(0)=\widehat R(1)=1$. The unrefereed status of the model data is part of the statement and is not hidden.
+\end{itemize}
+
+\subsection{Finite-window and structural F8 results}
+
+\begin{itemize}[leftmargin=1.4em]
+\item G1p refutes the universal F8 statement using eight explicit three-state $D_3$ two-reflection counterexamples. \emph{Purpose: to show that the original finite-window conjecture cannot serve as a surrogate for T.}
+\item G1r refutes the literal level-local $m=1$ form of F8 using a three-state $A_7$ automaton. \emph{Purpose: to force any repaired finite-window statement to use the global H8 hypothesis rather than a purely level-local condition.}
+\item Global H8 implies that root-kernel words of length at most $8$ vanish, that $K\cap B_8=1$, and that $|B_8|\le |B_4(P)|^2$. The safe repair R2 adds $E_P(B_8(P))\ge17$. \emph{Purpose: to state the correct conditional finite-window target and the exact small-ball constraints it imposes.}
+\item G1s gives the cyclic-section level-$2$ invariant and explicit delayed-kernel lifts at lengths $9$ and $11$, including an $A_9$ lift with $E_P=16$ and a $PGL_2(11)$ lift with $E_P=8$. These show that the repaired H8 branch is nonempty and non-tight without giving a counterexample. \emph{Purpose: to test the repaired branch and to prove that its surviving cases are genuine rather than vacuous.}
+\item The odd-prime branch of G1-D$'$ is closed for $m\ge17$, with computational certificates at $m=11$ and $13$. \emph{Purpose: to eliminate a whole slice of the finite-window programme and reduce its remaining casework.}
+\end{itemize}
+
+\subsection{Explicit computational certificates used in proofs}
+
+The following finite computations are labelled COMPUTATIONAL CERTIFICATE and enter the proved lemmas above only as exact base data, not as asymptotic assertions.
+
+\begin{itemize}[leftmargin=1.4em]
+\item The seven base counts and lifting tables for D42, including the eight distinct $K_6$ values among balanced length-$8$ words. \emph{Purpose: to supply the exact induction base for the proved exponential lower bound for Basilica.}
+\item The exact finite-level group orders, abelianizations, and derived-length tables in D45, D46, D48, D58, D59, D60, and D61. \emph{Purpose: to certify the small-state eliminations and to validate the exact screen algorithms.}
+\item The exact small-level kernel ball, centralizer, and diameter data in D67, D70, D72, D73, and D75. In particular the $p=2$, $n=4$ and $p=3$, $n=3$ kernel distance histograms and the $A^*$ minimal lift tables are finite diagnostics only. \emph{Purpose: to calibrate the metric-access route and to test the lift bounds that remain open.}
+\item The exact 70-word and 24-word finite residues, the 625-state three-letter residue check, the 120-state root-permutation automaton check, and the $R\le19$ depth-two collision diagnostics in the alternating-tower track. These are reported in the alternating-tower plan and reports rather than in the main route ledger. \emph{Purpose: to supply finite residue certificates for the separate alternating-tower track without turning finite data into asymptotic class-growth claims.}
+\end{itemize}
+
+\section*{Final status}
+
+The list above contains the proved structural results, exact criteria, and finite certificates obtained by the programme. None of them supplies a finite-state exponential-growth automaton group with subexponential conjugacy growth. The target theorem $T$, the Guba-Sapir conjecture, the residual Gate D-E family, U1 to U3, and the open class-growth problem for the alternating tower remain open.
+
+\end{document}
