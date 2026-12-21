@@ -7997,3 +7997,90 @@ File: `docs/agent_routeD64_report.md`.
 - **D64-5 (PROVED UNDER LIT HYP):** every f.g. `G=A⋉Z^d` with `A≤GL_d(Z)` is virtually nilpotent (polynomial, outside T) or has exponential conjugacy growth. Direct proof via linear embedding + BCLM Thm1.1; split non-VS (Thm1.2 χ) vs VS non-VN (BC). Important subtle case A VN not virtually unipotent (`diag(2,1)`) still G VS non-VN exp classes.
 - **D64-6 applications:** D63 `B(2,Z)⋉Z²` both actions, `GL2(Z)⋉Z²`, all f.g. N–P Cor1.2 examples (`F wr Z`, `BS(1,m)`, `A⋉Z^d`) polynomial or exponential classes; affine D-A′ counterexample class harmless for T.
 - **Gate D-E (replacement for D-A′; OPEN/GOAL):** finite-rigid exponential finite-state groups exit via (i) non-VS linear representation/quotient (BCLM+D64-2), (ii) VS (BC/D4), (iii) VF non-elementary (D3), or residual (iv) genuinely non-linear non-VF/non-VS; no certified finite-state example in (iv), sweep classes candidate only. T remains OPEN.
+
+
+## 2026-12-20 Route D65 binary a3 mixed-alphabet cliques and K-collapse (audited)
+File: `docs/agent_routeD65_report.md`.
+- **D65-1 (PROVED):** for `b=4421~2423`, at mixed alphabet `P0={q0,q1}`, every pair of equal-weight binary words of length k starting/ending 0 and avoiding `11` lifts by greedy peel rule; family size C(k-m-1,m) exponential for m~αk (0<α<1/2); dual no-`00` high-weight family. Thus exponential mixed-alphabet cliques exist and one-step matched-cost q=2 lifting (parent ≤4k=2·2k) holds on exponentially large subfamilies at every scale; D55 finite-clique obstruction not total.
+- **Block algebra/phase law (PROVED):** q0=q2^-1,q3=q1^-1; q1q2²q1=q2q1²q2 induces q0²q1q0q1q0²=q1q0⁵q1; four-phase weight complement p→1-p→p with block length ×16.
+- **K-distinctness obstruction (PROVED + COMPT):** distinct q1²q2 vs q1q2q1 (and q1q2² vs q2q1q2) have identical free cycle products and abelianizations ⇒ equal K_n all n (conjugacy open); coarsened quotient/cycle-type K collapses explicit clique (10→1, 56→4-5) despite distinct depth6/7 images. Naive all-parent closure compatibility density drops finite windows (0.306→0.119; all-path sampled0.057) — diagnostics not obstruction. `cc`: no direct root-swapping recursive block through length5 (COMPT); finite quotient class counts b 2,5,11,25,124 vs cc 2,5,11,41,200.
+- **Verdict/audit:** no exponential class lower bound or subexponential upper bound; U3 and T OPEN. Exact missing: constant-density all-level compatible family across four phases plus genuine nonconjugacy/finer invariant, or all-level density/class-collapse obstruction. Greedy proof checked; caps/finite data labelled; no overclaim.
+
+
+## 2026-12-21 Route D66 Gate D-E residual sharpened (audited)
+File: `docs/agent_routeD66_report.md`.
+- **D66-1 (PROVED correction/sharpening):** residual cannot merely have all linear images VS; infinite VS non-VN linear image gives exponential classes (BCLM Thm1.1/Cor1.3 + BC) and transfers via D64-2/D64-3. Residual (iv′): exponential finite-rigid G not VF/VS, nonlinear over every field, **all linear images of G and finite-index subgroups virtually nilpotent**, all VS quotients VN, all VF quotients virtually cyclic. Finite quotients VN/VS cannot decide. Known families all exit (Bellaterra VF; lamplighter/BS VS; affine linear/polynomial; Grigorchuk/GS3/Hanoi/Basilica infinite rigid; N-P explicit examples abelian H); D58-D61 open classes uncertified.
+- **D66-2 (PROVED):** N–P coset-tree G=A⋉H with first index [H:H1]≥3 has all non-root discrete rigid stabilizers trivial (fixing condition α(x)=x h^-1 outside H1; triple product outside H1 forces h=1; ∩Hn=1 gives α=id). Index2 existence not automatic/unclassified. No verified finite-state nonabelian-H N-P example.
+- **Obstructions isolated:** sharpest binary A: R_i=1,K_i=G (M2), nonlinear, all linear images VN, non-VF/VS (D63 matches all except nonlinear/no-linear-quotient); proper-K B loses self-similarity on Q; finite nontrivial rigid and d≥3 separate. No emptiness proof/counterexample.
+- **D54-B:** global GL3 |depth(τ(w))-depth(w)|≤3 reduces D54-B all-n; verified exactly all reduced words length≤10 (3070 words; max loss3), exact obstruction τ not tree conjugation and all-n τ(St(n+3))⊆St(n) open. No all-n proof; T remains OPEN.
+
+
+## 2026-12-21 Route D67 p-Basilica C-MH1′ reduction (audited)
+File: `docs/agent_routeD67_report.md`.
+- **Literature verified:** p-Basilica paper arXiv:2105.12443 / Mediterr. J. Math. 19 (2022) 275: St(n)'=Rist(n), ψ_n(St(n)')=(G')^{p^n}, quotient orders/abelianizations, layer formula, contraction λ=2/3, p-CSP vs no CSP/no weak CSP. No diameter/kernel-ball bounds; D'Angeli-Rodaro arXiv:2611.14127 finite generation of B_p' only.
+- **D67-1..4 PROVED:** exact section image ψ(St(1)) α-equal plus sum identities; all-p kernel layers K_n elementary abelian ranks r_n recursion/closed forms (~p/(p+1)p^{n-1}); visible abelianization bound L_n=p^{floor((n-1)/2)} with explicit powers; all-p nonzero-β branch |w|≥C_n=2p^{floor((n-1)/2)}+2.
+- **D67-5 conditional:** H1 (one-coordinate) + H2 (multi-support) at odd levels ⇒ μ_n≥C_n and λ_n=L_n all n. Binary comparison 2C_{n-1}≥C_n fails for p≥3 (p≥5 at n=3; p=3 at n=5), so H2 genuinely separate; H_lift alone insufficient.
+- **D67-6:** H2-o equivalent to kernel-ball entropy `log_p|K_n∩B_{Cp^{n-1}}|=r_n-o(p^{n-1})`. C-MH2a independent (K4≠C4^N). Finite certs p3 G3 order3^11 diam24 λ3=3 μ3=8 kernel fractions; p3 depth5 MITM μ5=20 H1 at5; p5 depth≤10 none, [a,b5] length12. H_lift/H2 and kernel saturation OPEN; no all-n proof/counterexample.
+
+
+## 2026-12-21 Route D68 Bellaterra GL3/D54-B (audited)
+File: `docs/agent_routeD68_report.md`.
+- **D68-1 (PROVED UNDER UNREFEREED EXPLICIT MÖBIUS MODEL HYPOTHESIS):** GL3 `|depth(τ(w))-depth(w)|≤3` all reduced w, via 2-adic Möbius coding M_s∈I4(Z2), depth=1+min v(M_g(y)-y), J=[[2,ζ+1],[4ζ,-2]] swapping M_b,M_c and fixing M_a up to scalar, J(Z2)=1/2+Z2, displacement valuation preserved, and quadratic valuation lemma |min_{Z2}v(P)-min_{1/2+Z2}v(P)|≤3 for A∈4Z2,B∈2Z2. Model data from unrefereed preprints KV/Ferudun; identities checked by agent, closure theorem not used; strict caveat logged.
+- **D68-2:** all-n D54-B `β(St(m))⊂St(m-3)` m≥4, sharp; Bellaterra L1 `\hat R(0)=\hat R(1)=1` via D54-4. Finite corroboration length≤16 196,605 words max Δ3 and GAP homomorphisms G_{n+3}→G_n n=5..9; not used for all-n. General L1, D62/M1 non-VF proper-K, residual (iv′), T OPEN.
+
+
+## 2026-12-21 Route D69 GS3 conjugator code and burst-defect obstruction (audited)
+File: `docs/agent_routeD69_report.md`.
+- **Literature/status verified:** Bartholdi arXiv:math/0201293 v3 explicitly withdraws earlier proof claims, so GS3 word growth intermediate-vs-exponential is OPEN; Garrido arXiv:1310.0493 (commensurability/subgroup induction) and Francoeur–Leemann arXiv:2011.13310v3 (torsion GGS subgroup induction) give no conjugacy-growth theorem; Fink arXiv:1409.8222 Thm4.2 only exp(n^σ) lower bound and Thm5.8/5.9 bounded conjugacy width. No GS3 class-growth theorem found.
+- **D69-1 (PROVED UNDER D53-3 HYP):** GS3 root image C3 and a has trivial sections, so every h∈G has sections in L=preimage(W3) (no root coset shift). Root-fixing g,g' are G-conjugate iff a cyclic rotation π plus h_i satisfy g'_{π(i)}=h_i g_i h_i^{-1} and (v(h_i))∈W3. Hence cyclic ordering of child classes up to rotation is invariant (stronger than unordered multiset); fixed ordered triple has ≤|G³/L|=27 parents; transposed parents with same multiset can be nonconjugate. Exact finite counts separate free cyclic, K_n, and G-class lifting.
+- **D69-2 (PROVED):** reduced root-fixing word with m t/T syllables has symbolic section lengths l0+l1+l2≤2m+1, hence `|w|_G≥Σℓ(s_i)−2`. Equal child minimal length L forces parent ≥3L−2 (≥3L−1 when L even): matched q=3 is sharp; fixed q<3 impossible asymptotically. Defect D=2m+1−Σl_i; D=1 iff a single zero a-block and terminal.
+- **D69-3/4 (PROVED with exact spectral certificate):** 24-state zero-defect DFA has Perron ρ=1+√5 (charpoly factor; integer vector 4A0v≤13v). Bound C_D poly(m)ρ^m gives generic free-product triple fraction O(poly(L)0.7277^L)→0 and absolute G liftable-triple bound O(poly(L)5.821^L). **Important caveat:** sparse self-selected iterable families are not excluded; actual W3-class fraction needs GS3 word-growth lower bound OPEN.
+- **D69-5 finite reduction:** any q=3 class-level protocol with overhead C0 is confined to defect D≤C0+2; C0=0 even L forces D=1 terminal zero block. Exact L=4/6 certs: 10/24 free cyclic classes →10/18 G3 classes; 6/112 valid triples; all minimal parents 12/18=3L; D56 formula 0 mismatches; four nonconjugate G3 pairs share K5/K6. 368 exact G-equality classes ≤12 incl `(at)^5=(TA)^4` (10=8). U2, D-C′, GS3 growth remain OPEN; no new exponential/subexp class result.
+
+
+## 2026-12-21 Route D70 U1 Bas_2(O_2²) critical audit and alternating-tail chain (audited)
+File: `docs/agent_routeD70_report.md`.
+- **Literature boundary verified:** Petschick–Rajeev arXiv:2103.05452 / Groups Geom. Dyn. 17 (2023) 331–384 (Bas_s(O_m^d) strongly fractal, contracting, weakly regular branch over G', exp growth, abelianization Z^{ds}, Hausdorff dimension); Rajeev–Thillaisundaram arXiv:2109.12503 / Glasgow Math. J. 2024 (d=1 maximal subgroups; d>1 length reduction open); Francoeur arXiv:2004.01696; Garrido–Uria-Albizuri arXiv:1709.03899. No class-growth/d>1 metric theorem.
+- **D70-1 (PROVED audit/correction):** weighted map T(c)=(2c1,2c2,c3,2c0), T^4=8I, Perron λ=8^{1/4}; one-phase class-density ratio σ_{k+1}/σ_k=δ_k/q_k with q_k=L_{k+1}/L_k phase-specific, not λ. All five D57 length-8 seeds lose density after one lift (δ1=1.723<q1=1.875 etc.); D57 two-phase budget 2.205<3.25 remains correct. Raw cyclic/signature counts diagnostic; K-certified counts used for class lower bounds (clean14→5 K12/G4 classes).
+- **D70-2 (COMPUTATIONAL/CERTIFICATE):** alternating-tail K-distinct chain from c0=(1,1,2,4), L=8: 7→28→231→≥5434 (deterministic) and ≥13184 with fixed-seed random reps at L=8→12→22→40; densities .243→.278→.247→≥.237. Phase-4 sample of 80 K15 classes gives 0/3240 compatible pairs, 170/180 signatures tail t>8 (diagnostic, not all-representative).
+- **D70-3 (PROVED partial obstruction):** (a) phase-cycle density budget: ∏q=8, ∏δ<8 loses density, ∏δ>8 per cycle impossible by M≤4^L; (b) tail-sum edge cap t_i+t_j≤m for compatible pairs, zero edges if all t>m/2, low-tail edge bound; (c) all-positive/clean/zero-coordinate constraints; (d) under D57-1 lit hyp positive-word/tail obstructions are distortion-only. No universal upper bound, no finite-index embedding/d>2 result; U1 OPEN.
+
+
+## 2026-12-21 Route D71 Fink recursion audit and intrinsic branching dilation (audited)
+File: `docs/agent_routeD71_report.md`.
+- **Source verification + correction:** arXiv:1409.8222v3 has Lemma4.2/Theorem4.3 (no Thm4.2); recurrence `f(dMn)≥(1/(T K_Fink)) f(n)^d`, σ=log d/log(dM), no polynomial p(n)/K^{-2} form in v3. Printed proof conflates all G-classes f(n) with H-sections and X-length with H-generator length; theorem repairable.
+- **D71-1/2 (PROVED repair):** count `F_H(n)` = G-classes in H meeting X-ball n; choose Schreier Z with `|h|_Z≤|h|_X`; `F_H(d M_Z n)≥binom(F_H(n)+d−1,d)≥F_H(n)^d/d!` ⇒ `f_G(n)≥exp(c n^σ)`, σ=log d/log(dM_Z). Distinct unordered section class multisets yield distinct parent G-classes (D56-1/D41-safe).
+- **D71-3/4 (PROVED criterion):** intrinsic dilation `D_H(X)=inf{q: |ψ⁻¹(k_i)|_X≤qΣ|k_i|_X+C0}` finite and ≥1; D=1 attained ⇒ exponential classes; D>1 ⇒ exp(n^σ), σ=log d/log(dD); inf=1 alone not enough. Compatible Schreier `M_Z≥2` and `C_br≥2` for infinite H; M=1 not intrinsic (metric-incompatible enlargement would imply Grigorchuk exponential classes).
+- **D71-5 (PROVED varying cost closure):** `D_k=q_k/d`, `P_k=∏D_i`; bounded P along subsequence ⇒ exponential classes; `D_i≥1+ε` length-tight ⇒ only exp(Θ(R^σ)), σ=log d/log(d(1+ε)); D_k=1 at infinitely many isolated levels insufficient (alternating counterexample).
+- **D71-6 applications:** GS3/Hanoi d=3, q≥3/D≥1; D=1 OPEN, D<1 REFUTED, standard-generator M≥2; GS3 q=3 bounded-defect sparse iterability open; Grigorchuk intermediate growth forces D≥2^{1/0.767−1}≈1.2344; Fink recursion failure not a group class-poor bound. D-C′/U2/T OPEN; no new exponential-class theorem.
+
+
+## 2026-12-21 Route D72 all-prime H1/H2 and exact p-Basilica kernel lengths (audited)
+File: `docs/agent_routeD72_report.md`.
+- **Definitions audited:** `K_n=St(n−1)/St(n)`; `G'∩K_n` must be read as `K_n^{G'}` image; root-section support counts nonzero classes in `K_{n−1}`, not nonidentity elements of G. Exact H1/H2 inequalities fixed.
+- **D72-2 Support Cost Lemma (PROVED):** for w with exact β(w)=0 and free-reduced root section u with α(u)=0, `N_b(w)≥N_a(u)+(p−1)M(u)`, M=N_a−2 in special starts-a/ends-A case else N_a. Closed β-walk routing on C_p, e-crossing vs complement path length p−1; checks valid.
+- **D72-3 mutual induction (PROVED):** E_r gives `N_a≥2p^{r−1}` for St(2r−1)\St(2r) with α=0; D_r gives `N_b≥2p^{r−1}` for St(2r−2)\St(2r−1) with β=0. Base E1 from b^p∈St2; steps use Support Cost and β-charge sum zero.
+- **D72-5/6 (PROVED all primes/all levels):** H1 (r=1) and H2 (r≥2) for all odd m; all-G' branch gives |w|≥2r+2p^k, so r=1 gives C_m and r≥2 gives C_m+2. D67-5 unconditional: `μ_n=C_n=2p^{floor((n−1)/2)}+2`, `λ_n=L_n=p^{floor((n−1)/2)}` for all n≥2, explicit witness commutators [b,a^{p^{k−1}}] and [a,b^{p^k}]. Closes λ/H_lift half of C-MH1′ for p-Basilica; finite p5/p3 certs computational only.
+- **Open:** kernel-ball entropy saturation `log_p|K_n∩B_{Cp^{n−1}}|=r_n−o(p^{n−1})` (D67-6) remains OPEN; C-MH2a/b independent/open. No implication from exact minimal lengths to ball mass. T OPEN.
+
+
+## 2026-12-21 Route D73 kernel-ball saturation and joint lift bound (audited)
+File: `docs/agent_routeD73_report.md`.
+- **Audits/caveats:** D72 routing is lower-bound only; D72's parenthetical μ_n equivalence to quotient K_n^{G′} geodesics is not automatic (coset reps may include St(n) visible part); D72 H1/H2/λ unaffected. Single-support D73-1 stronger equality |w|_G=... not proved; valid word-length upper bound ≤p|u| and single-active RU_p.
+- **D73-1/2 (PROVED construction):** explicit closed β-walk for geodesic u∈G′ gives reduced sections (u,1,...,1) and w word length N_b(u)+N_a(u)+(p−1)M(u)≤p|u|; refutes naive additive sum+O(1) sparse lift. Single-active K_m class lift length≤p|x|_{G_{m−1}}.
+- **D73-3 (PROVED):** any lift w of admissible tuple (x_i) satisfies |w|_G≥Σ|x_i|_{G_{m−1}}.
+- **D73-4 (PROVED UNDER RU_p):** RU_p |w|≤p max|x_i|+C_p ⇒ D_m^K≤pD_{m−1}^K+C_p ⇒ D_m^K≤(p+C_p/(p−1))p^{m−1}, diam(G_m)=O_p(p^{m−1}), q_m(C_*p^{m−1})=1; closes D67-6 and constant-fraction H2. Exact open remainder RU_p or cover inequality. Finite diagnostics p2 n4 (K4 diam16/excess≤2), p3 n3 full BFS (diam24, K3 histogram, excess≤6) computational only. SK/Bradford doesn't transfer to weak branch over infinite-index G′. T OPEN.
+
+
+## 2026-12-21 Route D74 two-support alignment obstruction (audited)
+File: `docs/agent_routeD74_report.md`.
+- **D74-1 (PROVED):** alignment-penalty lemma `M(u0)−E0−E1≤LCS(Γ0,T1)`, where B_i=N_a+(p−1)M, E_i=N_b−B_i, Γ0 forced complement direction sequence for e0, T1 surviving a/A skeleton of u1; sharing requires matching orientation/order; gives `N_b≥(M(u0)+B0+B1−LCS)/2`.
+- **D74-2 (PROVED obstruction):** u0=b a^k B A^k, u1=B A^k b a^k ∈G′ length2k+2; M=2k,B_i=2pk; Γ0∈{F^kB^k,BF^kB^{k−1}}, T1=B^kF^k, LCS≤k+1 ⇒ N_b≥2pk+ceil((k−1)/2), |w|≥2pk+4+ceil((k−1)/2), excess over p max|u|=2pk+2p is Ω(k). Refutes exact-section two-support RU for all primes.
+- **D74-3 (PROVED p=3,k=3^r):** u0=[b,a^k] D72 minimal witness, u1 rotation conjugate; quotient norms 2k+2; (x0,x1,0,…) admissible in ψ(K_{2r+3}). Finite diagnostics p3 k1..3 and p2 k1..2 computational; **quotient-level RU_p and cover inequality NOT refuted**, sparse pairs don't affect entropy. C-MH1′ kernel saturation OPEN; T OPEN.
+
+
+## 2026-12-21 Route D75 representative freedom and aligned quotient lift (audited)
+File: `docs/agent_routeD75_report.md`.
+- **D75-1 (PROVED audit):** p=3,k=3^r lift w∈St(2r+2) of (x0,x1,0) has sections s_i=g_i h_i with h_i∈St(2r+2), hence α(s_i),β(s_i)∈3kZ, β(w)∈9kZ, α(w)∈3kZ; nonzero winding costs ≥9k > fixed budget + large k.
+- **D75-2 (PROVED identity / REFUTES rigidity):** b a^k B=(a b^k A,1,..) supported coord0 commutes with A^k coord p−1, so u0=b a^k B A^k=v0=A^k b a^k B in G and u1=v1=a^k B A^k b; minimal length2k+2; skeletons a^kA^k and A^ka^k both occur. Γ(v0)=B^kF^k=T(u1) LCS=2k, so D74 near-minimal skeleton rigidity false.
+- **D75-3/4 (PROVED):** W_{p,k}=B^{p−2} A B^{pk} a B a b^{pk} A b^{p−1} reduced length p(2k+2)+2, α=β=0, raw sections (v0,u1,1,…). For p=3,k=3^r, W∈G'∩St(2r+2)\St(2r+3) lifts (x0,x1,0) with length3(2k+2)+2; quotient RU₃ holds on D74 tuple with C=2. D74-2 remains literal for fixed free-word spellings only, not spelling/group/quotient invariant. Finite A* diagnostics match formula. Global RU_p/cover/kernel saturation OPEN; T OPEN.

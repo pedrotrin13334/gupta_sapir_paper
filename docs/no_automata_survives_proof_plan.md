@@ -37,11 +37,11 @@ scaled/uniform-in-R promotion and diagonal transfer (Route C).
 
 ### Current universal sieve (apply before any new proof attempt)
 1. **Growth:** finite/polynomial/intermediate word growth ⇒ outside T.
-2. **Quotient transfer (D64-2):** if any f.g. quotient has exponential conjugacy growth, G does. In particular, any **non-VS linear representation/quotient** gives exponential classes by BCLM (Thm 1.1/1.2) with explicit rate `c(d)`; any virtually solvable non-VN quotient gives them by BC; any non-elementary virtually free quotient gives them by D3. A T-counterexample must have **all quotients class-subexponential**.
+2. **Quotient / virtual-quotient transfer (D64-2/D66):** if any quotient of G or of a finite-index subgroup has exponential conjugacy growth, G does. In particular, any **non-virtually-nilpotent linear image** (including VS non-VN) gives exponential classes by BCLM Thm1.1/1.2; any VS non-VN quotient by BC; any non-elementary VF quotient by D3. A T-counterexample must have **all quotients/virtual quotients class-subexponential**, every linear image (and of finite-index subgroups) virtually nilpotent, every VS quotient VN, every VF quotient virtually cyclic.
 3. **Type-rich:** exponential cycle-type variety ⇒ exponential classes (D6).
 4. **Disqualified families/sweeps:** VF exponential (D3), VS exponential (D4/BC), type-rich (D6), Basilica/p-Basilica/Bas_s(O_m^d d=1)/odd F_k/ternary (81,2187) closed; D58–D62 exact small-state strata reduced as recorded in the dashboard/log. Do not reopen without a new invariant.
 5. **Survivor partition (the renewed Route D):**
-   - **Finite rigid stabilizers:** use **Gate D-E** (replacement for refuted D-A′): exits are (i) non-VS linear representation/quotient (BCLM + D64-2), (ii) virtually solvable (BC/D4), (iii) virtually free non-elementary (D3), or (iv) **residual: genuinely non-linear, non-VF, non-VS, finite-rigid**. Prove residual empty or class-exponential; no certified finite-state example is known in (iv). Conditional tools: D62-1 `Q=S/(R0R1)` VF/VS reduction, D62-2 proper-`K_i` normal-chain obstructions, D54-1 finite-normal exclusion, M1 proper-`K_i` testbeds, L1 profinite lifting.
+   - **Finite rigid stabilizers:** use **Gate D-E** (replacement for refuted D-A′). Exits: (i) non-VN linear image/virtual quotient (BCLM + D64-2/D64-3; includes VS non-VN linear images), (ii) VS quotient VN/non-VN (BC/D4), (iii) VF non-elementary quotient (D3), or (iv′) **residual: nonlinear over every field, all linear images of G and finite-index subgroups virtually nilpotent, all VS quotients VN, all VF quotients virtually cyclic, not VF/VS, finite-rigid**. Prove residual empty or class-exponential; no certified finite-state example is known in (iv′). Conditional tools: D62-1 `Q=S/(R0R1)` VF/VS reduction, D62-2 proper-`K_i` normal-chain obstructions, D54-1 finite-normal exclusion, M1 proper-`K_i` testbeds, L1 profinite lifting; D66-2 N–P index≥3 trivial rigid; sharpest binary obstruction A (M2 nonlinear/all-linear-VN).
    - **Infinite rigid stabilizers:** if type-rich, D6. If type-poor, need **revised D-C′**: direct exponential class growth via `K_n`/cycle-product matched-cost lifting (D42–D57), or construction of a genuine class-poor counterexample. Open probes U1 `Bas_s(O_m^d) d>1`, U2 GS3/Hanoi/a3_094 (GS3 word growth OPEN), U3 binary a3/residual ternary/minimal-2 open classes.
    - **Non-level-transitive:** D-intrans separate; pro-2/Bellaterra constraints and congruence quotients.
 
@@ -52,7 +52,7 @@ scaled/uniform-in-R promotion and diagonal transfer (Route C).
 - **F8:** universal F8 refuted; F8-H8 conditional repair secondary and never sufficient alone for T.
 
 ### Renewed priority order for loop ticks
-1. **Gate D-E residual (new finite-rigid frontier):** test whether finite-rigid finite-state non-VF/non-VS groups necessarily have a non-VS linear quotient / VS / VF, or construct a residual example; also push the concrete proper-`K_i` testbeds (five D58 bireversible 4-state codes `16307,24429,48018,53722,56140`, D62 ternary proper-`K_i` classes) and L1.
+1. **Gate D-E residual (new finite-rigid frontier):** test whether finite-rigid finite-state non-VF/non-VS groups necessarily have a non-VN linear quotient/virtual quotient, VS quotient, VF quotient, or construct a residual (iv′) example (nonlinear, all linear images VN); also push the concrete proper-`K_i` testbeds (five D58 bireversible 4-state codes `16307,24429,48018,53722,56140`, D62 ternary proper-`K_i` classes), binary M2 obstruction A, and L1/GL3.
 2. **U2/U1/U3 infinite-rigid type-poor class growth:** iterable `K_n`/matched-cost q=3 families, critical-exponent lifting, distortion obstructions; settle growth/type when needed.
 3. **Route B/C closed gates:** alternate pushing B-G1–G4 and C-MH1′/MH2a/b, since either can close T without the finite-rigid/infinite-rigid split.
 4. **Route A gates** and **D-intrans**.
@@ -1005,4 +1005,37 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 - **Route D63 D-A′ REFUTED (2026-12-20):** `G=B(2,Z)⋉Z²` Nekrashevych–Sidki binary action (19-state, faithful, level-transitive, trivial rigid stabilizers) is non-VF and non-VS; D-A′ withdrawn. T NOT refuted: projection to linear part B gives exponential conjugacy growth. D62-1 valid; M2 normal-chain behavior: θ²(G) nonnormal, intersection infinite; correction to D54-2 finite intersection; Route D replacement criterion OPEN.
 
 
-- **Route D64 affine/linear repair (2026-12-20):** BCLM Thm1.1/1.2 + BC: every f.g. `A⋉Z^d` (`A≤GL_d(Z)`) is VN/polynomial or exponential-class; D64-2 quotient transfer; D64-4 VN iff A virtually unipotent. D63 counterexample class and all f.g. N–P Cor1.2 examples harmless for T. Replacement gate **D-E**: finite-rigid exponential groups exit by non-VS linear quotient (BCLM+D64-2), VS (BC/D4), VF (D3), or genuinely nonlinear residual OPEN (no known finite-state example). Renewed plan inserted above; T remains OPEN.
+- **Route D64 affine/linear repair (2026-12-20):** BCLM Thm1.1/1.2 + BC: every f.g. `A⋉Z^d` (`A≤GL_d(Z)`) is VN/polynomial or exponential-class; D64-2 quotient transfer; D64-4 VN iff A virtually unipotent. D63 counterexample class and all f.g. N–P Cor1.2 examples harmless for T. Replacement gate **D-E** sharpened by D66: exits by non-VN linear image/virtual quotient, VS quotient, VF non-elementary quotient, or residual (iv′) nonlinear/all-linear-images-VN; no known finite-state example. Renewed plan inserted above; T remains OPEN.
+
+
+- **Route D65 binary a3 iterability (2026-12-20):** PROVED exponential mixed-alphabet cliques C(k-m-1,m) and matched-cost q=2 one-step lifting on them for b=2423; four-phase weight complement; exact K-collapse pairs; no all-level iterability/density or class lower/upper bound; U3 OPEN.
+
+
+- **Route D66 Gate D-E residual (2026-12-21):** sharpened residual (iv′): nonlinear over every field, all linear images of G and finite-index subgroups virtually nilpotent, all VS quotients VN, VF quotients virtually cyclic, not VF/VS (VS non-VN linear images already kill via BCLM/BC+D64-2). D66-2 N–P coset action index≥3 trivial rigid. No known finite-state residual example; sharpest binary obstruction A (M2, nonlinear/all-linear-VN); D54-B GL3 finite length≤10 only; T OPEN.
+
+
+- **Route D67 p-Basilica C-MH1′ (2026-12-21):** PROVED K_n ranks r_n~p/(p+1)p^{n-1}, nonzero-β bound C_n, conditional H1+H2⇒λ_n=L_n; binary comparison fails p≥3 (H2 separate); H2-o↔kernel-ball entropy r_n-o(p^{n-1}); C-MH2a independent; finite certs p3/p5; H_lift/H2/kernel saturation OPEN.
+
+
+- **Route D68 Bellaterra GL3/D54-B (2026-12-21):** PROVED UNDER UNREFEREED MÖBIUS MODEL HYPOTHESIS: |depth(τ(w))-depth(w)|≤3 all w; β(St(m))⊂St(m-3) all m≥4; Bellaterra L1 \hat R(0)=\hat R(1)=1; finite checks length≤16/GAP n≤9 only; general L1/T OPEN.
+
+
+- **Route D69 GS3 q=3 lifting (2026-12-21):** PROVED UNDER D53-3 HYP exact GS3 root-fixing conjugacy via cyclic rotation + W3 conjugator code; ≤27 parent classes per ordered child triple; unordered multiset not complete. PROVED burst bound |w|_G≥Σℓ(s_i)−2 ⇒ equal child length L parent≥3L−2 (≥3L−1 even L), q=3 sharp/q<3 impossible. Defect D=1 terminal-zero-block + 24-state DFA Perron 1+√5: generic triple fraction 0.7277^L→0, absolute G bound 5.821^L; sparse self-selected iterative family NOT excluded. GS3 growth, U2, D-C′, T OPEN.
+
+
+- **Route D70 U1 Bas_2(O_2²) (2026-12-21):** PROVED critical audit: T^4=8I; compare phase δ_k to phase-specific q_k=L_{k+1}/L_k, not λ=8^{1/4}; all five D57 length-8 seeds lose density after one lift. COMPUTATIONAL/CERT K-distinct chain 7→28→231→≥5434/13184 at L=8→12→22→40 for c0=(1,1,2,4); phase-4 sample 0/3240 tail-explosion diagnostic. PROVED phase-cycle budget ∏δ vs 8 and tail-sum edge cap t_i+t_j≤m (zero edges if all t>m/2); positive obstructions distortion-only under D57-1. No class bound/finite-index/d>2; U1/T OPEN.
+
+
+- **Route D71 Fink recursion / D-C′ dilation (2026-12-21):** SOURCE AUDIT: Fink v3 Lemma4.2/Thm4.3, recurrence `f(dMn)≥(1/(TK))f(n)^d`, σ=log d/log(dM); printed H-membership/metric-conversion gap repaired via F_H and Schreier Z (`F_H(dM_Z n)≥binom(F_H(n)+d−1,d)`) giving exp(cn^σ). PROVED intrinsic dilation D_H(X)≥1; D=1 attained ⇒ exponential classes, D>1 ⇒ exp(n^σ), inf=1 insufficient; compatible M≥2/C_br≥2; M=1 not intrinsic. Cumulative product P_k=∏(q_i/d) criterion; isolated D_k=1 insufficient; D_i≥1+ε length-tight only exp(Θ(R^σ)). GS3/Hanoi D=1 OPEN, D<1 refuted; Grigorchuk D≥1.2344. D-C′/T OPEN.
+
+
+- **Route D72 p-Basilica H1/H2 / C-MH1′ λ-half CLOSED (2026-12-21):** PROVED Support Cost Lemma `N_b(w)≥N_a(u)+(p−1)M(u)` (exact β(w)=0, section α=0) and E_r/D_r letter-count induction; H1/H2 all primes/odd levels; D67-5 unconditional ⇒ `μ_n=C_n=2p^{floor((n−1)/2)}+2`, `λ_n=L_n=p^{floor((n−1)/2)}` all n≥2 with commutator witnesses. Quotient-level reading `K_n^{G'}` and root-section classes in `K_{n−1}` audited. Kernel-ball entropy saturation remains OPEN; C-MH2a/b independent; T OPEN.
+
+
+- **Route D73 C-MH1′ kernel-ball saturation reduction (2026-12-21):** AUDIT D72 μ quotient caveat; PROVED single-support lift word length ≤p|u| (equality caveat), section-sum lower |w|≥Σ|x_i|; PROVED UNDER RU_p (`|w|≤p max|x_i|+C_p`) diameter `D_m^K≤(p+C_p/(p−1))p^{m−1}`, diam G_m O(p^{m−1}), q_m(C_*p^{m−1})=1 ⇒ D67-6 + constant-fraction H2. RU_p or weaker cover inequality OPEN; finite p2/p3 diagnostics only; SK/Bradford doesn't transfer. T OPEN.
+
+
+- **Route D74 two-support obstruction (2026-12-21):** PROVED alignment penalty `M(u0)−E0−E1≤LCS(Γ0,T1)`; REFUTED exact-section two-support RU for all primes by u0=b a^k B A^k, u1=B A^k b a^k (N_b≥2pk+ceil((k−1)/2), excess Ω(k)); p=3,k=3^r admissible K_{2r+3} tuple. Quotient-level RU_p/cover inequality OPEN; C-MH1′ kernel saturation/T OPEN.
+
+
+- **Route D75 representative freedom / aligned lift (2026-12-21):** PROVED u0=v0, u1=v1 in G at minimal length with reversed skeletons (REFUTES D74 near-minimal rigidity/LCS conclusion for group sections); aligned lift W_{p,k}=B^{p−2} A B^{pk} a B a b^{pk} A b^{p−1} length p(2k+2)+2 sections (v0,u1,1,…), giving quotient RU₃ on D74 tuple with C=2. D74-2 remains literal fixed-spelling only. Global RU_p/cover/kernel saturation OPEN; T OPEN.
